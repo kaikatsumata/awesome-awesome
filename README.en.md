@@ -6,7 +6,7 @@
 
 It covers all areas including CV / CG / NLP / RL, and also includes non-`awesome-` survey repositories (e.g. [quad-meshing-survey](https://github.com/Bigger-and-Stronger/quad-meshing-survey)) and model-specific example collections such as `awesome-nanobanana-pro`.
 
-**901 entries** across 33 fields — 🟢 429 active, 🟡 176 moderate (auto-generated from GitHub metadata as of 2026-11-23).
+**901 entries** across 33 fields — 🟢 429 active, 🟡 176 moderate (auto-generated from GitHub metadata as of 2026-11-30).
 
 ## Legend / Inclusion criteria
 
@@ -65,14 +65,14 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 ## 🧠 Machine Learning & Deep Learning
 
 - 🟢 [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) — Classic curated list of ML frameworks/libraries organized by language `awesome` ⭐74.9k · 📅2026-11
-- 🟢 [awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) — Tools and resources to support paper writing and editing for AI research `awesome` ⭐36.3k · 📅2026-08
+- 🟢 [awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) — Tools and resources to support paper writing and editing for AI research `awesome` ⭐36.4k · 📅2026-08
 - 🟢 [awesome-datascience](https://github.com/academic/awesome-datascience) — Classic resource collection for learning and applying data science to real problems `awesome` ⭐30.4k · 📅2026-11
 - 🟢 [anomaly-detection-resources](https://github.com/yzhao062/anomaly-detection-resources) — Classic list covering books, papers, videos, and toolboxes on anomaly detection `awesome` ⭐9.5k · 📅2026-03
 - 🟢 [kaggle-solutions](https://github.com/faridrashidi/kaggle-solutions) — Collection of Kaggle competition solutions and ideas `awesome` ⭐6.6k · 📅2026-11
 - 🟢 [awesome-python-data-science](https://github.com/krzjoa/awesome-python-data-science) — Curated list of Python data science software `awesome` ⭐3.7k · 📅2026-04
 - 🟢 [awesome-deeplearning-resources](https://github.com/endymecy/awesome-deeplearning-resources) — DL and deep RL papers and code organized chronologically `paper-list` ⭐3k · 📅2026-11
-- 🟢 [paperlists](https://github.com/papercopilot/paperlists) — Paper Copilot's formatted data; large cross-venue JSON coverage by year, continuously updated `paper-list` ⭐970 · 📅2026-11
-- 🟢 [ai-deadlines](https://github.com/huggingface/ai-deadlines) — Deadline countdown for major AI conferences (current mainstream successor to the paperswithcode version) `awesome` ⭐351 · 📅2026-09
+- 🟢 [paperlists](https://github.com/papercopilot/paperlists) — Paper Copilot's formatted data; large cross-venue JSON coverage by year, continuously updated `paper-list` ⭐972 · 📅2026-11
+- 🟢 [ai-deadlines](https://github.com/huggingface/ai-deadlines) — Deadline countdown for major AI conferences (current mainstream successor to the paperswithcode version) `awesome` ⭐352 · 📅2026-09
 - 🟢 [ai_papers_scrapper](https://github.com/george-gca/ai_papers_scrapper) — Scraper for PDFs, authors, and abstracts of major AI conferences (since 2017) by venue × year `paper-list` ⭐52 · 📅2026-09
 - 📑 [awesome-AI-tutorials-surveys](https://github.com/qingsongedu/awesome-AI-tutorials-surveys) — Tutorials and surveys on DL/ML/DM/CV/NLP/speech from top AI conferences `survey` ⭐170 · 📅2023-02
 - 🟡 [awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning) — Classic list of DL tutorials, projects, and communities `awesome` ⭐29.2k · 📅2025-05
@@ -101,7 +101,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🔴 [Open-L2O](https://github.com/VITA-Group/Open-L2O) — The first comprehensive benchmark and paper organization of L2O methods `paper-list` ⭐299 · 📅2023-06
 - 🔴 [awesome-deep-neuroevolution](https://github.com/Alro10/awesome-deep-neuroevolution) — Resources on Deep Neuroevolution applying evolutionary computation to deep learning `awesome` ⭐229 · 📅2021-04
 - 🔴 [Awesome-ScalingLaws](https://github.com/RZFan525/Awesome-ScalingLaws) — Resources focused on scaling laws for LLMs `awesome` ⭐85 · 📅2023-04
-- 🔴 [awesome-bayesian-optimization](https://github.com/materials-data-facility/awesome-bayesian-optimization) — Software, papers, and tutorials on Bayesian optimization for materials science/chemistry `awesome` ⭐54 · 📅2024-04
+- 🔴 [awesome-bayesian-optimization](https://github.com/materials-data-facility/awesome-bayesian-optimization) — Software, papers, and tutorials on Bayesian optimization for materials science/chemistry `awesome` ⭐55 · 📅2024-04
 - 🔴 [MLT-Papers](https://github.com/guoji-fu/MLT-Papers) — Papers on machine learning theory (generalization bounds, optimization, math of DL) `paper-list` ⭐10 · 📅2022-02
 
 ## 🎲 Probabilistic / Bayesian / Causal / Uncertainty
@@ -109,12 +109,12 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [awesome-causality-algorithms](https://github.com/rguo12/awesome-causality-algorithms) — Index of reproducible causal inference/causal ML methods (with survey papers) `awesome` ⭐3.3k · 📅2026-11
 - 🟢 [awesome-normalizing-flows](https://github.com/janosh/awesome-normalizing-flows) — Representative list of normalizing flow papers, implementations (PyTorch/JAX/Julia), and videos `awesome` ⭐1.6k · 📅2026-07
 - 🟢 [awesome-conformal-prediction](https://github.com/valeman/awesome-conformal-prediction) — Rich list of videos, papers, and libraries on distribution-free uncertainty quantification (CP) `awesome` ⭐1.3k · 📅2026-11
-- 🟢 [awesome-uncertainty-deeplearning](https://github.com/ENSTA-U2IS-AI/awesome-uncertainty-deeplearning) — Active list covering surveys, papers, and code on predictive uncertainty estimation in DL `awesome` ⭐829 · 📅2026-10
+- 🟢 [awesome-uncertainty-deeplearning](https://github.com/ENSTA-U2IS-AI/awesome-uncertainty-deeplearning) — Active list covering surveys, papers, and code on predictive uncertainty estimation in DL `awesome` ⭐829 · 📅2026-11
 - 🟢 [awesome-flow-matching](https://github.com/dongzhuoyao/awesome-flow-matching) — Active list of flow matching and stochastic interpolant research `awesome` ⭐702 · 📅2026-04
 - 🟢 [awesome-ebm](https://github.com/yataobian/awesome-ebm) — Active list of EBM papers, libraries, and tutorials organized chronologically `awesome` ⭐402 · 📅2026-04
 - 📑 [Diffusion-Models-Papers-Survey-Taxonomy](https://github.com/YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy) — Paper taxonomy for an ACM CSUR survey on diffusion/score-based/SDE generative models `survey` ⭐3.4k · 📅2025-09
 - 🟡 [awesome-neural-ode](https://github.com/Zymrael/awesome-neural-ode) — Coverage of the intersection of Neural ODE/SDE/CDE, dynamical systems, control, and numerical solvers `awesome` ⭐1.6k · 📅2024-09
-- 🟡 [Awesome-GFlowNets](https://github.com/zdhNarsil/Awesome-GFlowNets) — Central list of GFlowNet foundational papers, applications, and tutorials `awesome` ⭐503 · 📅2024-10
+- 🟡 [Awesome-GFlowNets](https://github.com/zdhNarsil/Awesome-GFlowNets) — Central list of GFlowNet foundational papers, applications, and tutorials `awesome` ⭐505 · 📅2024-10
 - 🟡 [Awesome-Optimal-Transport-in-Deep-Learning](https://github.com/changwxx/Awesome-Optimal-Transport-in-Deep-Learning) — Aggregated papers, code, and resources on optimal transport in deep learning `awesome` ⭐354 · 📅2024-05
 - 🟡 [Awesome-VQVAE](https://github.com/wenhaochai/Awesome-VQVAE) — Papers and resources on Vector Quantized VAE (VQ-VAE) and its applications `awesome` ⭐333 · 📅2025-01
 - 🔴 [Awesome-VAEs](https://github.com/matthewvowels1/Awesome-VAEs) — About 900 papers on VAEs, disentanglement, representation learning, and generative models `paper-list` ⭐845 · 📅2021-07
@@ -127,12 +127,12 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 ## 🏗️ New Architectures (SSM/Mamba/KAN/SNN/Quantum ML)
 
 - 🟢 [awesome-kan](https://github.com/mintisan/awesome-kan) — De facto standard list covering KAN libraries, implementations, papers, and tutorials `awesome` ⭐3.3k · 📅2026-10
-- 🟢 [Awesome-Spiking-Neural-Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks) — Continuously updated SNN papers and code from top venues `paper-list` ⭐861 · 📅2026-11
+- 🟢 [Awesome-Spiking-Neural-Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks) — Continuously updated SNN papers and code from top venues `paper-list` ⭐862 · 📅2026-11
 - 🟢 [Awesome-Mamba-Collection](https://github.com/XiudingCai/Awesome-Mamba-Collection) — Representative curation of Mamba papers, tutorials, and implementations across fields `paper-list` ⭐773 · 📅2026-08
 - 🟢 [Mamba_State_Space_Model_Paper_List](https://github.com/Event-AHU/Mamba_State_Space_Model_Paper_List) — Application-organized paper list accompanying a Mamba survey `paper-list` ⭐754 · 📅2026-09
-- 🟢 [Awesome-Hyperbolic-Representation-and-Deep-Learning](https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning) — Actively updated papers on hyperbolic embeddings, models, and applications `paper-list` ⭐636 · 📅2026-11
-- 🟢 [Awesome-state-space-models](https://github.com/radarFudan/Awesome-state-space-models) — Theory-leaning papers on state space models from S4 to Mamba `paper-list` ⭐622 · 📅2026-10
-- 🟢 [awesome-snn-conference-paper](https://github.com/AXYZdong/awesome-snn-conference-paper) — List of SNN papers and code implementations from competitive venues `paper-list` ⭐475 · 📅2026-10
+- 🟢 [Awesome-Hyperbolic-Representation-and-Deep-Learning](https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning) — Actively updated papers on hyperbolic embeddings, models, and applications `paper-list` ⭐637 · 📅2026-11
+- 🟢 [Awesome-state-space-models](https://github.com/radarFudan/Awesome-state-space-models) — Theory-leaning papers on state space models from S4 to Mamba `paper-list` ⭐621 · 📅2026-10
+- 🟢 [awesome-snn-conference-paper](https://github.com/AXYZdong/awesome-snn-conference-paper) — List of SNN papers and code implementations from competitive venues `paper-list` ⭐474 · 📅2026-11
 - 🟢 [Awesome-Efficient-Arch](https://github.com/weigao266/Awesome-Efficient-Arch) — Large-scale survey of efficient architectures for LLMs (linear attention, SSM, RWKV, etc.) `survey` ⭐412 · 📅2025-11
 - 🟢 [Efficient_Attention_Survey](https://github.com/attention-survey/Efficient_Attention_Survey) — Survey classifying efficient attention by hardware efficiency, sparsity, linearity, etc. `survey` ⭐313 · 📅2025-12
 - 🟢 [Awesome_Mamba](https://github.com/xmindflow/Awesome_Mamba) — List corresponding to a comprehensive survey of SSMs in medical image analysis `survey` ⭐271 · 📅2026-11
@@ -142,12 +142,12 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [KAN-Papers](https://github.com/RamtinMoslemi/KAN-Papers) — Complete list of KAN papers extracted from arXiv `paper-list` ⭐13 · 📅2026-05
 - 🟡 [awesome-quantum-machine-learning](https://github.com/krishnakumarsekar/awesome-quantum-machine-learning) — Large-scale collection of QML fundamentals, algorithms, materials, and projects `awesome` ⭐3.7k · 📅2024-05
 - 🟡 [awesome-quantum-ml](https://github.com/artix41/awesome-quantum-ml) — Curation of papers and resources on ML algorithms running on quantum devices `paper-list` ⭐530 · 📅2024-06
-- 🟡 [Awesome-LLM-Reasoning-with-NeSy](https://github.com/LAMDA-NeSy/Awesome-LLM-Reasoning-with-NeSy) — List tracking the latest in neuro-symbolic learning in the LLM era `paper-list` ⭐334 · 📅2025-06
+- 🟡 [Awesome-LLM-Reasoning-with-NeSy](https://github.com/LAMDA-NeSy/Awesome-LLM-Reasoning-with-NeSy) — List tracking the latest in neuro-symbolic learning in the LLM era `paper-list` ⭐335 · 📅2025-06
 - 🟡 [awesome-deeplogic](https://github.com/ccclyu/awesome-deeplogic) — Neural-symbolic AI papers centered on NLP applications `paper-list` ⭐302 · 📅2024-08
 - 🟡 [Awesome-RWKV-in-Vision](https://github.com/Yaziwel/Awesome-RWKV-in-Vision) — List of RWKV papers applied to computer vision `paper-list` ⭐247 · 📅2025-06
-- 🟡 [awesome-snn](https://github.com/coderonion/awesome-snn) — Collection of public SNN implementations (e.g., Spike-Driven-Transformer) `model` ⭐242 · 📅2024-10
+- 🟡 [awesome-snn](https://github.com/coderonion/awesome-snn) — Collection of public SNN implementations (e.g., Spike-Driven-Transformer) `model` ⭐243 · 📅2024-10
 - 📦 [awesome-fast-attention](https://github.com/Separius/awesome-fast-attention) — Classic comprehensive list of efficient attention modules `awesome` ⭐1k · 📅2021-08
-- 🔴 [awesome-capsule-networks](https://github.com/sekwiatkowski/awesome-capsule-networks) — Major capsule network papers and implementations (Dynamic Routing, EM Routing, etc.) `awesome` ⭐974 · 📅2020-02
+- 🔴 [awesome-capsule-networks](https://github.com/sekwiatkowski/awesome-capsule-networks) — Major capsule network papers and implementations (Dynamic Routing, EM Routing, etc.) `awesome` ⭐973 · 📅2020-02
 - 🔴 [awesome-neuromorphic-hw](https://github.com/open-neuromorphic/awesome-neuromorphic-hw) — Papers on neuromorphic hardware for SNNs (ASIC/FPGA, etc.) `paper-list` ⭐227 · 📅2023-11
 - 🔴 [Neural-Symbolic-and-Probabilistic-Logic-Papers](https://github.com/thuwzy/Neural-Symbolic-and-Probabilistic-Logic-Papers) — Curation of neural-symbolic and probabilistic logic papers `paper-list` ⭐138 · 📅2023-09
 
@@ -156,7 +156,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [awesome-self-supervised-learning](https://github.com/jason718/awesome-self-supervised-learning) — Classic curated list of self-supervised learning methods `awesome` ⭐6.4k · 📅2026-02
 - 🟢 [Awesome-Foundation-Models](https://github.com/uncbiag/Awesome-Foundation-Models) — Curated list of foundation models for vision and language tasks `paper-list` ⭐1.2k · 📅2026-09
 - 🟢 [awesome-self-supervised-multimodal-learning](https://github.com/ys-zong/awesome-self-supervised-multimodal-learning) — Resources on self-supervised multimodal learning (linked to T-PAMI) `paper-list` ⭐280 · 📅2026-11
-- 🟢 [Awesome-LLM-VLM-Foundation-Models](https://github.com/srebroa/Awesome-LLM-VLM-Foundation-Models) — Curated list of LLMs, VLMs, and foundation models `awesome` ⭐9 · 📅2026-10
+- 🟢 [Awesome-LLM-VLM-Foundation-Models](https://github.com/srebroa/Awesome-LLM-VLM-Foundation-Models) — Curated list of LLMs, VLMs, and foundation models `awesome` ⭐9 · 📅2026-11
 - 🟡 [awesome-contrastive-self-supervised-learning](https://github.com/asheeshcric/awesome-contrastive-self-supervised-learning) — Papers on contrastive self-supervised learning (SimCLR/VICReg, etc.) `paper-list` ⭐1.3k · 📅2024-09
 - 🔴 [Awesome-SSL4TS](https://github.com/qingsongedu/Awesome-SSL4TS) — Papers, code, and data on self-supervised learning for time series (SSL4TS) `paper-list` ⭐388 · 📅2024-04
 
@@ -168,10 +168,10 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [Awesome-Out-Of-Distribution-Detection](https://github.com/huytransformer/Awesome-Out-Of-Distribution-Detection) — Benchmarks, papers, and libraries on OOD detection and generalization `awesome` ⭐1k · 📅2026-04
 - 🟢 [Awesome-LongTailed-Learning](https://github.com/YifanZhang07/Awesome-LongTailed-Learning) — For a TPAMI 2023 survey; organized by class rebalancing/information augmentation/module improvement `survey` ⭐1k · 📅2025-11
 - 🟢 [awesome-multi-task-learning](https://github.com/thuml/awesome-multi-task-learning) — Aggregated MTL datasets, codebases, and papers (Tsinghua THUML) `awesome` ⭐843 · 📅2026-03
-- 🟢 [awesome-active-learning](https://github.com/baifanxxx/awesome-active-learning) — Papers, tools, and benchmarks on active learning `awesome` ⭐810 · 📅2026-03
+- 🟢 [awesome-active-learning](https://github.com/baifanxxx/awesome-active-learning) — Papers, tools, and benchmarks on active learning `awesome` ⭐811 · 📅2026-03
 - 🟢 [Awesome-Domain-Generalization](https://github.com/junkunyuan/Awesome-Domain-Generalization) — Papers, code, and datasets on domain generalization `awesome` ⭐544 · 📅2026-11
 - 🟢 [Awesome-Multi-Task-Learning](https://github.com/WeihongLi-ac/Awesome-Multi-Task-Learning) — Latest multi-task learning papers organized chronologically `paper-list` ⭐379 · 📅2026-03
-- 🟢 [Awesome-Out-Of-Distribution-Detection](https://github.com/shuolucs/Awesome-Out-Of-Distribution-Detection) — Paper list for an ACM CSUR 2025 task-oriented OOD detection survey `survey` ⭐174 · 📅2026-01
+- 🟢 [Awesome-Out-Of-Distribution-Detection](https://github.com/shuolucs/Awesome-Out-Of-Distribution-Detection) — Paper list for an ACM CSUR 2025 task-oriented OOD detection survey `survey` ⭐175 · 📅2026-01
 - 📑 [Awesome-Noisy-Labels](https://github.com/songhwanjun/Awesome-Noisy-Labels) — Paper list corresponding to a survey on learning with noisy labels `survey` ⭐574 · 📅2023-02
 - 📑 [Awesome-OOD-VLM](https://github.com/AtsuMiyai/Awesome-OOD-VLM) — List for a survey on generalized OOD detection in the VLM era (TMLR 2025) `survey` ⭐103 · 📅2025-06
 - 🟡 [transferlearning](https://github.com/jindongwang/transferlearning) — One of the largest transfer learning repos covering papers, code, and datasets `paper-list` ⭐14.4k · 📅2025-02
@@ -180,9 +180,9 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟡 [awesome-source-free-test-time-adaptation](https://github.com/YuejiangLIU/awesome-source-free-test-time-adaptation) — Paper list on test-time adaptation, test-time training, and source-free domain adaptation `paper-list` ⭐548 · 📅2024-06
 - 🔴 [Awesome-Meta-Learning](https://github.com/sudharsan13296/Awesome-Meta-Learning) — Classic list covering meta-learning papers, code, books, videos, and datasets `awesome` ⭐1.6k · 📅2020-11
 - 🔴 [awesome_OpenSetRecognition_list](https://github.com/gary23ai/awesome_OpenSetRecognition_list) — Classic list of papers on open-set, OOD, and open-world recognition `paper-list` ⭐1.2k · 📅2024-03
-- 🔴 [awesome-zero-shot-learning](https://github.com/sbharadwajj/awesome-zero-shot-learning) — Curated papers, code, and resources on zero-shot learning `awesome` ⭐936 · 📅2021-07
+- 🔴 [awesome-zero-shot-learning](https://github.com/sbharadwajj/awesome-zero-shot-learning) — Curated papers, code, and resources on zero-shot learning `awesome` ⭐935 · 📅2021-07
 - 🔴 [awesome-curriculum-learning](https://github.com/Openning07/awesome-curriculum-learning) — Curriculum learning papers tagged by detection/segmentation/classification/transfer/RL `awesome` ⭐251 · 📅2022-08
-- 🔴 [Awesome-Weak-Supervision](https://github.com/JieyuZ2/Awesome-Weak-Supervision) — Papers and resources on programmatic/rule-based weak supervision `awesome` ⭐196 · 📅2023-03
+- 🔴 [Awesome-Weak-Supervision](https://github.com/JieyuZ2/Awesome-Weak-Supervision) — Papers and resources on programmatic/rule-based weak supervision `awesome` ⭐197 · 📅2023-03
 - 🔴 [awesome-distribution-shift](https://github.com/weitianxin/awesome-distribution-shift) — Papers on distribution shift and benchmarks `awesome` ⭐131 · 📅2023-08
 - 🔴 [awesome-few-shot-learning](https://github.com/indussky8/awesome-few-shot-learning) — Curation of few-shot learning papers with comparison results on standard datasets `paper-list` ⭐126 · 📅2021-10
 - 🔴 [Awesome-Zero-Shot-Learning](https://github.com/WilliamYi96/Awesome-Zero-Shot-Learning) — List of the latest advances in zero-shot learning papers and datasets `paper-list` ⭐84 · 📅2022-08
@@ -203,35 +203,35 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [SAM4MIS](https://github.com/YichiZhang98/SAM4MIS) — Summaries of papers and OSS on applying SAM to medical image segmentation `paper-list` ⭐1.1k · 📅2026-11
 - 🟢 [Awesome-Open-Vocabulary](https://github.com/jianzongwu/Awesome-Open-Vocabulary) — Companion to TPAMI 2024 "Towards Open Vocabulary Learning: A Survey" `survey` ⭐1k · 📅2026-05
 - 🟢 [ICCV-2023-25-Papers](https://github.com/DmitryRyumin/ICCV-2023-25-Papers) — Curation of ICCV 2023-2025 accepted papers `paper-list` ⭐971 · 📅2025-11
-- 🟢 [Awesome-Open-Vocabulary-Semantic-Segmentation](https://github.com/Qinying-Liu/Awesome-Open-Vocabulary-Semantic-Segmentation) — Paper list on open-vocabulary/zero-shot semantic segmentation `paper-list` ⭐910 · 📅2026-05
-- 🟢 [top-cvpr-2025-papers](https://github.com/SkalskiP/top-cvpr-2025-papers) — Curated collection of notable CVPR 2025 papers `paper-list` ⭐899 · 📅2026-04
+- 🟢 [Awesome-Open-Vocabulary-Semantic-Segmentation](https://github.com/Qinying-Liu/Awesome-Open-Vocabulary-Semantic-Segmentation) — Paper list on open-vocabulary/zero-shot semantic segmentation `paper-list` ⭐909 · 📅2026-05
+- 🟢 [top-cvpr-2025-papers](https://github.com/SkalskiP/top-cvpr-2025-papers) — Curated collection of notable CVPR 2025 papers `paper-list` ⭐898 · 📅2026-04
 - 🟢 [Awesome-Referring-Image-Segmentation](https://github.com/MarkMoHR/Awesome-Referring-Image-Segmentation) — Papers and datasets on referring image segmentation `awesome` ⭐834 · 📅2026-01
-- 🟢 [Awesome-Skeleton-based-Action-Recognition](https://github.com/firework8/Awesome-Skeleton-based-Action-Recognition) — Monthly-updated list of skeleton-based action recognition papers `paper-list` ⭐733 · 📅2026-11
+- 🟢 [Awesome-Skeleton-based-Action-Recognition](https://github.com/firework8/Awesome-Skeleton-based-Action-Recognition) — Monthly-updated list of skeleton-based action recognition papers `paper-list` ⭐735 · 📅2026-11
 - 🟢 [Awesome-Scene-Graph-Generation](https://github.com/ChocoWu/Awesome-Scene-Graph-Generation) — Active scene graph generation list covering LLM/non-LLM, 2D/3D/video methods `awesome` ⭐731 · 📅2026-11
-- 🟢 [Awesome-CVPR2026-CVPR2025-ICCV2025-CVPR2024-ECCV2026-ECCV2024-AIGC](https://github.com/Kobaayyy/Awesome-CVPR2026-CVPR2025-ICCV2025-CVPR2024-ECCV2026-ECCV2024-AIGC) — Aggregation of AIGC papers and code from major conferences `paper-list` ⭐677 · 📅2026-09
+- 🟢 [Awesome-CVPR2026-CVPR2025-ICCV2025-CVPR2024-ECCV2026-ECCV2024-AIGC](https://github.com/Kobaayyy/Awesome-CVPR2026-CVPR2025-ICCV2025-CVPR2024-ECCV2026-ECCV2024-AIGC) — Aggregation of AIGC papers and code from major conferences `paper-list` ⭐679 · 📅2026-09
 - 🟢 [Awesome-Temporal-Action-Detection-Temporal-Action-Proposal-Generation](https://github.com/zhenyingfang/Awesome-Temporal-Action-Detection-Temporal-Action-Proposal-Generation) — Cross-collection of temporal action detection, proposal generation, and weak supervision `paper-list` ⭐597 · 📅2026-11
 - 🟢 [Awesome-Image-Harmonization](https://github.com/bcmi/Awesome-Image-Harmonization) — Active papers, code, and resources on image harmonization `awesome` ⭐536 · 📅2026-11
 - 🟢 [Awesome-Video-Object-Segmentation](https://github.com/gaomingqi/Awesome-Video-Object-Segmentation) — Latest VOS papers, datasets, and projects `awesome` ⭐525 · 📅2026-07
-- 🟢 [awesome-camouflaged-object-detection](https://github.com/visionxiang/awesome-camouflaged-object-detection) — Curated resources on camouflaged/concealed object detection `awesome` ⭐501 · 📅2026-09
+- 🟢 [awesome-camouflaged-object-detection](https://github.com/visionxiang/awesome-camouflaged-object-detection) — Curated resources on camouflaged/concealed object detection `awesome` ⭐503 · 📅2026-09
 - 🟢 [Awesome-Face-Restoration](https://github.com/TaoWangzj/Awesome-Face-Restoration) — List of papers and repos on face restoration methods `paper-list` ⭐481 · 📅2026-03
 - 🟢 [Awesome-Object-Pose-Estimation](https://github.com/CNJianLiu/Awesome-Object-Pose-Estimation) — Project page for the IJCV 2026 survey "Deep Learning-Based Object Pose Estimation" `survey` ⭐462 · 📅2026-01
-- 🟢 [awesome-ocr-resources](https://github.com/ZumingHuang/awesome-ocr-resources) — Resource collection of OCR papers and datasets `awesome` ⭐444 · 📅2026-11
-- 🟢 [Awesome-FAS](https://github.com/RizhaoCai/Awesome-FAS) — Comprehensive collection of face anti-spoofing/PAD/liveness papers `paper-list` ⭐397 · 📅2026-06
+- 🟢 [awesome-ocr-resources](https://github.com/ZumingHuang/awesome-ocr-resources) — Resource collection of OCR papers and datasets `awesome` ⭐445 · 📅2026-11
+- 🟢 [Awesome-FAS](https://github.com/RizhaoCai/Awesome-FAS) — Comprehensive collection of face anti-spoofing/PAD/liveness papers `paper-list` ⭐398 · 📅2026-06
 - 🟢 [awesome-described-object-detection](https://github.com/Charles-Xie/awesome-described-object-detection) — Papers on described/open-vocabulary object detection and referring expression comprehension `paper-list` ⭐362 · 📅2026-10
 - 🟢 [awesome-concealed-object-segmentation](https://github.com/ChunmingHe/awesome-concealed-object-segmentation) — Resources on concealed object segmentation `awesome` ⭐354 · 📅2026-01
 - 🟢 [Awesome-Visual-Grounding](https://github.com/linhuixiao/Awesome-Visual-Grounding) — TPAMI 2025 survey covering REC/phrase grounding/grounding MLLMs (active) `survey` ⭐333 · 📅2026-11
 - 🟢 [Awesome-3D-Visual-Grounding](https://github.com/liudaizong/Awesome-3D-Visual-Grounding) — Active list specialized in 3D visual grounding papers `paper-list` ⭐288 · 📅2026-01
+- 🟢 [awesome-temporal-action-segmentation](https://github.com/nus-cvml/awesome-temporal-action-segmentation) — Active papers and datasets on temporal action segmentation `paper-list` ⭐264 · 📅2026-10
 - 🟢 [Awesome-Multimodal-Referring-Segmentation](https://github.com/henghuiding/Awesome-Multimodal-Referring-Segmentation) — List on multimodal referring segmentation `awesome` ⭐263 · 📅2026-09
-- 🟢 [awesome-temporal-action-segmentation](https://github.com/nus-cvml/awesome-temporal-action-segmentation) — Active papers and datasets on temporal action segmentation `paper-list` ⭐262 · 📅2026-10
-- 🟢 [awesome-3D-scene-graphs](https://github.com/dennisrotondi/awesome-3D-scene-graphs) — List specialized in 3D scene graphs, including robotics applications `awesome` ⭐184 · 📅2026-11
+- 🟢 [awesome-3D-scene-graphs](https://github.com/dennisrotondi/awesome-3D-scene-graphs) — List specialized in 3D scene graphs, including robotics applications `awesome` ⭐185 · 📅2026-11
 - 🟢 [awesome-video-self-supervised-learning](https://github.com/Malitha123/awesome-video-self-supervised-learning) — Papers on self-supervised learning methods for video `paper-list` ⭐176 · 📅2026-11
 - 🟢 [awesome-3d-anomaly-detection](https://github.com/M-3LAB/awesome-3d-anomaly-detection) — Survey repository on point cloud and multimodal 3D anomaly detection `awesome` ⭐155 · 📅2026-11
 - 🟢 [Event_Camera_in_Top_Conference](https://github.com/Event-AHU/Event_Camera_in_Top_Conference) — Collection of event/spike camera papers from top international conferences `paper-list` ⭐128 · 📅2026-04
-- 🟢 [TPAMI26-Awesome-MLLMs-for-Video-Temporal-Grounding](https://github.com/iLearn-Lab/TPAMI26-Awesome-MLLMs-for-Video-Temporal-Grounding) — Latest papers, code, and data on video temporal grounding with MLLMs (VTG-LLM) `paper-list` ⭐109 · 📅2026-11
+- 🟢 [TPAMI26-Awesome-MLLMs-for-Video-Temporal-Grounding](https://github.com/iLearn-Lab/TPAMI26-Awesome-MLLMs-for-Video-Temporal-Grounding) — Latest papers, code, and data on video temporal grounding with MLLMs (VTG-LLM) `paper-list` ⭐111 · 📅2026-11
 - 🟢 [Awesome-MultiModal-Visual-Object-Tracking](https://github.com/Zhangyong-Tang/Awesome-MultiModal-Visual-Object-Tracking) — Survey of multimodal visual object tracking (RGBT/RGBD/RGBE, etc.) `survey` ⭐90 · 📅2026-09
 - 🟢 [Awesome-Temporal-Video-Grounding](https://github.com/Tangkfan/Awesome-Temporal-Video-Grounding) — Paper list on VMR/TVG/TSGV `paper-list` ⭐49 · 📅2026-11
 - 🟢 [awesome-captioning-evaluation](https://github.com/aimagelab/awesome-captioning-evaluation) — Papers on image captioning evaluation in the MLLM era `paper-list` ⭐37 · 📅2025-11
-- 📑 [Awesome-3D-Object-Detection-for-Autonomous-Driving](https://github.com/PointsCoder/Awesome-3D-Object-Detection-for-Autonomous-Driving) — IJCV 2023 survey systematizing LiDAR/camera/multimodal 3D detection `survey` ⭐615 · 📅2023-05
+- 📑 [Awesome-3D-Object-Detection-for-Autonomous-Driving](https://github.com/PointsCoder/Awesome-3D-Object-Detection-for-Autonomous-Driving) — IJCV 2023 survey systematizing LiDAR/camera/multimodal 3D detection `survey` ⭐616 · 📅2023-05
 - 📑 [Awesome-Image-Prior](https://github.com/yunfanLu/Awesome-Image-Prior) — Survey of priors in deep image restoration/enhancement `survey` ⭐86 · 📅2025-05
 - 📑 [360_Survey](https://github.com/vlislab22/360_Survey) — Comprehensive survey of omnidirectional vision (depth estimation, 3D reconstruction, segmentation) `survey` ⭐23 · 📅2024-12
 - 🟡 [Awesome-Transformer-Attention](https://github.com/cmhungsteve/Awesome-Transformer-Attention) — Extremely comprehensive paper list covering ViT/Attention `paper-list` ⭐5k · 📅2024-07
@@ -243,10 +243,10 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟡 [Awesome-Edge-Detection-Papers](https://github.com/MarkMoHR/Awesome-Edge-Detection-Papers) — A collection of edge/contour/boundary detection papers and toolboxes `paper-list` ⭐1.6k · 📅2024-12
 - 🟡 [Awesome-person-re-identification](https://github.com/bismex/Awesome-person-re-identification) — Large-scale paper list covering supervised/unsupervised/cross-modal ReID `awesome` ⭐1.4k · 📅2024-06
 - 🟡 [awesome-point-cloud-registration](https://github.com/XuyangBai/awesome-point-cloud-registration) — Point cloud registration papers organized by matching strategy `paper-list` ⭐952 · 📅2024-07
-- 🟡 [HOI-Learning-List](https://github.com/DirtyHarryLYL/HOI-Learning-List) — Active HOI learning list covering datasets, benchmarks, and papers `awesome` ⭐720 · 📅2025-10
-- 🟡 [Awesome-Optical-Flow](https://github.com/hzwer/Awesome-Optical-Flow) — Paper list on optical flow and related research `awesome` ⭐649 · 📅2024-11
-- 🟡 [awesome-diffusion-models-in-low-level-vision](https://github.com/ChunmingHe/awesome-diffusion-models-in-low-level-vision) — Diffusion model papers for low-level vision (super-resolution, inpainting, etc.) `paper-list` ⭐562 · 📅2025-02
-- 🟡 [Awesome-Gaze-Estimation](https://github.com/cvlab-uob/Awesome-Gaze-Estimation) — Curated list of gaze estimation papers `awesome` ⭐540 · 📅2025-06
+- 🟡 [HOI-Learning-List](https://github.com/DirtyHarryLYL/HOI-Learning-List) — Active HOI learning list covering datasets, benchmarks, and papers `awesome` ⭐719 · 📅2025-10
+- 🟡 [Awesome-Optical-Flow](https://github.com/hzwer/Awesome-Optical-Flow) — Paper list on optical flow and related research `awesome` ⭐648 · 📅2024-11
+- 🟡 [awesome-diffusion-models-in-low-level-vision](https://github.com/ChunmingHe/awesome-diffusion-models-in-low-level-vision) — Diffusion model papers for low-level vision (super-resolution, inpainting, etc.) `paper-list` ⭐564 · 📅2025-02
+- 🟡 [Awesome-Gaze-Estimation](https://github.com/cvlab-uob/Awesome-Gaze-Estimation) — Curated list of gaze estimation papers `awesome` ⭐539 · 📅2025-06
 - 🟡 [CVPR-2023-24-Papers](https://github.com/DmitryRyumin/CVPR-2023-24-Papers) — CVPR 2023/2024 accepted papers organized by topic `paper-list` ⭐451 · 📅2024-07
 - 🟡 [Awesome_Long_Form_Video_Understanding](https://github.com/ttengwang/Awesome_Long_Form_Video_Understanding) — Papers and datasets focused on long-form video `paper-list` ⭐390 · 📅2025-10
 - 🟡 [Awesome-Segment-Anything](https://github.com/Vision-Intelligence-and-Robots-Group/Awesome-Segment-Anything) — Papers and projects related to the Segment Anything Model (SAM) `paper-list` ⭐370 · 📅2024-12
@@ -272,11 +272,11 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🔴 [awesome-tiny-object-detection](https://github.com/kuanhungchen/awesome-tiny-object-detection) — Papers and resources on tiny object detection `paper-list` ⭐1.6k · 📅2023-10
 - 🔴 [awesome-human-pose-estimation](https://github.com/wangzheallen/awesome-human-pose-estimation) — Papers on 2D/3D human pose estimation `paper-list` ⭐1.4k · 📅2020-08
 - 🔴 [awesome-image-captioning](https://github.com/zhjohnchan/awesome-image-captioning) — Image captioning and related resources organized by year `awesome` ⭐1.1k · 📅2023-03
-- 🔴 [activityrecognition](https://github.com/jindongwang/activityrecognition) — Resources, code, and datasets on activity recognition `paper-list` ⭐930 · 📅2019-08
+- 🔴 [activityrecognition](https://github.com/jindongwang/activityrecognition) — Resources, code, and datasets on activity recognition `paper-list` ⭐929 · 📅2019-08
 - 🔴 [awesome-face](https://github.com/polarisZhao/awesome-face) — Curation of face-related algorithms, datasets, and papers `awesome` ⭐916 · 📅2019-08
-- 🔴 [Awesome-Face-Forgery-Generation-and-Detection](https://github.com/clpeng/Awesome-Face-Forgery-Generation-and-Detection) — Papers and code on face forgery generation and detection `paper-list` ⭐783 · 📅2022-11
+- 🔴 [Awesome-Face-Forgery-Generation-and-Detection](https://github.com/clpeng/Awesome-Face-Forgery-Generation-and-Detection) — Papers and code on face forgery generation and detection `paper-list` ⭐782 · 📅2022-11
 - 🔴 [Awesome-Computer-Vision-Paper-List](https://github.com/yarkable/Awesome-Computer-Vision-Paper-List) — Paper list for cross-searching accepted papers from top conferences `paper-list` ⭐768 · 📅2024-04
-- 🔴 [Awesome-Temporal-Action-Localization](https://github.com/Alvin-Zeng/Awesome-Temporal-Action-Localization) — Papers and benchmarks on temporal action localization/detection/proposal `paper-list` ⭐589 · 📅2022-09
+- 🔴 [Awesome-Temporal-Action-Localization](https://github.com/Alvin-Zeng/Awesome-Temporal-Action-Localization) — Papers and benchmarks on temporal action localization/detection/proposal `paper-list` ⭐590 · 📅2022-09
 - 🔴 [awesome-metric-learning](https://github.com/qdrant/awesome-metric-learning) — Curation of practical metric learning and its applications `awesome` ⭐525 · 📅2023-04
 - 🔴 [Awesome-Image-Matting](https://github.com/wchstrife/Awesome-Image-Matting) — Curated list of deep learning-based matting papers and code `awesome` ⭐435 · 📅2023-11
 - 🔴 [Awesome-Visual-Captioning](https://github.com/forence/Awesome-Visual-Captioning) — Papers focused on image/video captioning and Seq2Seq learning `paper-list` ⭐410 · 📅2022-11
@@ -306,28 +306,28 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 
 ## 🎨 Computer Graphics / 3D / Rendering
 
-- 🟢 [awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting) — Comprehensive list of 3DGS papers, implementations, viewers, and tools `awesome` ⭐9k · 📅2026-10
+- 🟢 [awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting) — Comprehensive list of 3DGS papers, implementations, viewers, and tools `awesome` ⭐9k · 📅2026-11
 - 🟢 [awesome-neural-rendering](https://github.com/weihaox/awesome-neural-rendering) — Resources on neural rendering and differentiable rendering `awesome` ⭐2.4k · 📅2026-07
 - 🟢 [awesome-NeRF-and-3DGS-SLAM](https://github.com/3D-Vision-World/awesome-NeRF-and-3DGS-SLAM) — Papers on SLAM using implicit representations, NeRF, and 3DGS `paper-list` ⭐2.2k · 📅2026-11
 - 🟢 [awesome-digital-human](https://github.com/weihaox/awesome-digital-human) — Comprehensive collection of 2D/3D/4D human modeling and avatar generation `awesome` ⭐2k · 📅2026-04
 - 🟢 [Awesome-Talking-Head-Synthesis](https://github.com/Kedreamix/Awesome-Talking-Head-Synthesis) — Broad resource collection on talking-face synthesis `awesome` ⭐1.6k · 📅2026-11
 - 🟢 [awesome-3d-diffusion](https://github.com/cwchenwang/awesome-3d-diffusion) — Papers on diffusion models for 3D generation `paper-list` ⭐1.3k · 📅2026-10
 - 🟢 [awesome-point-cloud-processing](https://github.com/mmolero/awesome-point-cloud-processing) — Collection of point cloud processing libraries, software, and resources `awesome` ⭐806 · 📅2025-11
-- 🟢 [awesome-dust3r](https://github.com/ruili3/awesome-dust3r) — Tracker of DUSt3R-family geometric foundation model papers and resources `model` ⭐801 · 📅2025-11
+- 🟢 [awesome-dust3r](https://github.com/ruili3/awesome-dust3r) — Tracker of DUSt3R-family geometric foundation model papers and resources `model` ⭐800 · 📅2025-11
 - 🟢 [Awesome-AIGC-3D](https://github.com/hitcslj/Awesome-AIGC-3D) — Papers on AIGC 3D (generation, texturing, materials) `awesome` ⭐788 · 📅2026-11
-- 🟢 [awesome-ray-tracing](https://github.com/dannyfritz/awesome-ray-tracing) — List of ray tracing papers, courses, and implementations `awesome` ⭐658 · 📅2026-10
+- 🟢 [awesome-ray-tracing](https://github.com/dannyfritz/awesome-ray-tracing) — List of ray tracing papers, courses, and implementations `awesome` ⭐659 · 📅2026-10
 - 🟢 [Awesome-Text-to-3D](https://github.com/yyeboah/Awesome-Text-to-3D) — Curation of Text-to-3D/Diffusion-to-3D research `paper-list` ⭐616 · 📅2026-11
-- 🟢 [awesome-graphics-libraries](https://github.com/jslee02/awesome-graphics-libraries) — Curation of 3D graphics libraries `awesome` ⭐550 · 📅2026-11
-- 🟢 [Awesome-4D-Spatial-Intelligence](https://github.com/yukangcao/Awesome-4D-Spatial-Intelligence) — Survey of 4D spatial intelligence reconstruction from video `survey` ⭐534 · 📅2026-09
-- 🟢 [awesome-simulation](https://github.com/Housz/awesome-simulation) — Organized resources on physics simulation in CG `awesome` ⭐398 · 📅2026-06
-- 🟢 [awesome-gaussians](https://github.com/longxiang-ai/awesome-gaussians) — 3DGS paper tracker auto-updated daily from arXiv `paper-list` ⭐375 · 📅2026-11
+- 🟢 [awesome-graphics-libraries](https://github.com/jslee02/awesome-graphics-libraries) — Curation of 3D graphics libraries `awesome` ⭐551 · 📅2026-11
+- 🟢 [Awesome-4D-Spatial-Intelligence](https://github.com/yukangcao/Awesome-4D-Spatial-Intelligence) — Survey of 4D spatial intelligence reconstruction from video `survey` ⭐537 · 📅2026-09
+- 🟢 [awesome-simulation](https://github.com/Housz/awesome-simulation) — Organized resources on physics simulation in CG `awesome` ⭐397 · 📅2026-06
+- 🟢 [awesome-gaussians](https://github.com/longxiang-ai/awesome-gaussians) — 3DGS paper tracker auto-updated daily from arXiv `paper-list` ⭐376 · 📅2026-11
 - 🟢 [Awesome-Transformer-based-SLAM](https://github.com/KwanWaiPang/Awesome-Transformer-based-SLAM) — Paper collection for surveying Transformer-based SLAM `survey` ⭐317 · 📅2026-11
-- 🟢 [Awesome-3DGS-SLAM](https://github.com/KwanWaiPang/Awesome-3DGS-SLAM) — Paper collection for surveying 3DGS SLAM `survey` ⭐300 · 📅2026-02
-- 🟢 [Awesome-InverseRendering](https://github.com/tkuri/Awesome-InverseRendering) — Paper list on intrinsic decomposition and inverse rendering `paper-list` ⭐236 · 📅2026-10
-- 🟢 [Awesome-Learning-based-VO-VIO](https://github.com/KwanWaiPang/Awesome-Learning-based-VO-VIO) — Paper collection for surveying learning-based visual odometry (VO/VIO) `survey` ⭐221 · 📅2026-11
+- 🟢 [Awesome-3DGS-SLAM](https://github.com/KwanWaiPang/Awesome-3DGS-SLAM) — Paper collection for surveying 3DGS SLAM `survey` ⭐301 · 📅2026-02
+- 🟢 [Awesome-InverseRendering](https://github.com/tkuri/Awesome-InverseRendering) — Paper list on intrinsic decomposition and inverse rendering `paper-list` ⭐237 · 📅2026-10
+- 🟢 [Awesome-Learning-based-VO-VIO](https://github.com/KwanWaiPang/Awesome-Learning-based-VO-VIO) — Paper collection for surveying learning-based visual odometry (VO/VIO) `survey` ⭐222 · 📅2026-11
 - 🟢 [awesome-geometry-processing](https://github.com/zishun/awesome-geometry-processing) — Collection of geometry processing libraries, tools, and resources `awesome` ⭐178 · 📅2026-03
 - 🟢 [Awesome-SIGGRAPH-Computational-Optics](https://github.com/zhaoguangyuan123/Awesome-SIGGRAPH-Computational-Optics) — Reading list of computational optics papers from SIGGRAPH `paper-list` ⭐109 · 📅2026-07
-- 🟢 [Awesome-3D-Reconstruction-and-Generation](https://github.com/PolySummit/Awesome-3D-Reconstruction-and-Generation) — Papers and datasets on 3D reconstruction and generation `paper-list` ⭐99 · 📅2026-03
+- 🟢 [Awesome-3D-Reconstruction-and-Generation](https://github.com/PolySummit/Awesome-3D-Reconstruction-and-Generation) — Papers and datasets on 3D reconstruction and generation `paper-list` ⭐100 · 📅2026-03
 - 🟢 [quad-meshing-survey](https://github.com/Bigger-and-Stronger/quad-meshing-survey) — Papers, code, and projects related to quad meshing `survey` ⭐97 · 📅2026-11
 - 🟢 [awesome-dynamic-NeRF](https://github.com/pdaicode/awesome-dynamic-NeRF) — Papers on NeRF for dynamic scenes `paper-list` ⭐69 · 📅2026-04
 - 🟢 [awesome-brep-reconstruction](https://github.com/Bigger-and-Stronger/awesome-brep-reconstruction) — Regularly updated papers and OSS projects on B-rep (boundary representation) reconstruction `survey` ⭐45 · 📅2026-10
@@ -344,7 +344,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟡 [3D-Machine-Learning](https://github.com/timzhang642/3D-Machine-Learning) — Resource repository on 3D machine learning (point clouds/meshes/voxels/SDF, etc.) `awesome` ⭐10.2k · 📅2024-07
 - 🟡 [awesome-NeRF](https://github.com/awesome-NeRF/awesome-NeRF) — Classic curated list of Neural Radiance Fields papers `awesome` ⭐6.8k · 📅2025-01
 - 🟡 [Awesome-Talking-Face](https://github.com/JosephPai/Awesome-Talking-Face) — Curation specialized in talking-face `awesome` ⭐1.5k · 📅2024-12
-- 🟡 [awesome-taichi](https://github.com/taichi-dev/awesome-taichi) — Collection of Taichi-based simulation apps (fluids, cloth, etc.) `awesome` ⭐695 · 📅2024-06
+- 🟡 [awesome-taichi](https://github.com/taichi-dev/awesome-taichi) — Collection of Taichi-based simulation apps (fluids, cloth, etc.) `awesome` ⭐694 · 📅2024-06
 - 🟡 [awesome-4d-generation](https://github.com/cwchenwang/awesome-4d-generation) — Paper list on 4D generation (e.g., text-to-4D) `paper-list` ⭐327 · 📅2024-10
 - 🟡 [Awesome-Inverse-Rendering](https://github.com/ingra14m/Awesome-Inverse-Rendering) — Papers on inverse rendering based on neural fields `paper-list` ⭐262 · 📅2024-12
 - 🟡 [awesome-3dgs](https://github.com/pdaicode/awesome-3dgs) — Curation of 3DGS-related papers `paper-list` ⭐121 · 📅2024-08
@@ -357,16 +357,16 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🔴 [awesome-slam](https://github.com/kanster/awesome-slam) — Collection of SLAM tutorials, projects, and communities `awesome` ⭐1.7k · 📅2020-07
 - 🔴 [awesome-point-cloud-analysis-2023](https://github.com/NUAAXQ/awesome-point-cloud-analysis-2023) — Daily-updated list of point cloud analysis papers since 2017 `paper-list` ⭐1.6k · 📅2024-04
 - 🔴 [awesome-3D-generation](https://github.com/justimyhxu/awesome-3D-generation) — Curated list of 3D generation papers `awesome` ⭐1.2k · 📅2023-03
-- 🔴 [awesome-graphics](https://github.com/ericjang/awesome-graphics) — Comprehensive list of CG tutorials and papers `awesome` ⭐1.1k · 📅2020-02
 - 🔴 [Awesome-SLAM](https://github.com/SilenceOverflow/Awesome-SLAM) — Continuously updated list of SLAM papers `paper-list` ⭐1.1k · 📅2023-10
+- 🔴 [awesome-graphics](https://github.com/ericjang/awesome-graphics) — Comprehensive list of CG tutorials and papers `awesome` ⭐1.1k · 📅2020-02
 - 🔴 [awesome-computer-graphics](https://github.com/luisdnsantos/awesome-computer-graphics) — Books, courses, and resources for learning CG `awesome` ⭐1.1k · 📅2021-07
 - 🔴 [3D-Reconstruction-with-Deep-Learning-Methods](https://github.com/natowi/3D-Reconstruction-with-Deep-Learning-Methods) — List of 3D reconstruction projects using deep learning `paper-list` ⭐1k · 📅2023-05
-- 🔴 [awesome-3d-reconstruction-papers](https://github.com/bluestyle97/awesome-3d-reconstruction-papers) — 3D reconstruction papers from the deep learning era `paper-list` ⭐907 · 📅2023-12
-- 🔴 [awesome-3dbody-papers](https://github.com/3DFaceBody/awesome-3dbody-papers) — Papers on 3D human body (e.g., SMPL) `paper-list` ⭐665 · 📅2024-01
+- 🔴 [awesome-3d-reconstruction-papers](https://github.com/bluestyle97/awesome-3d-reconstruction-papers) — 3D reconstruction papers from the deep learning era `paper-list` ⭐908 · 📅2023-12
+- 🔴 [awesome-3dbody-papers](https://github.com/3DFaceBody/awesome-3dbody-papers) — Papers on 3D human body (e.g., SMPL) `paper-list` ⭐664 · 📅2024-01
 - 🔴 [Awesome-Learning-MVS](https://github.com/XYZ-qiyh/Awesome-Learning-MVS) — List of learning-based MVS papers `paper-list` ⭐637 · 📅2023-11
 - 🔴 [Awsome_Deep_Geometry_Learning](https://github.com/subeeshvasu/Awsome_Deep_Geometry_Learning) — Resources on deep learning solutions for 3D shapes `paper-list` ⭐367 · 📅2021-08
-- 🔴 [awesome-mvs](https://github.com/krahets/awesome-mvs) — Collection of MVS tutorials, papers, and software `awesome` ⭐282 · 📅2022-08
-- 🔴 [Awesome-Avatars](https://github.com/pansanity666/Awesome-Avatars) — Latest advances in human avatar generation, reconstruction, and editing `paper-list` ⭐277 · 📅2024-04
+- 🔴 [awesome-mvs](https://github.com/krahets/awesome-mvs) — Collection of MVS tutorials, papers, and software `awesome` ⭐281 · 📅2022-08
+- 🔴 [Awesome-Avatars](https://github.com/pansanity666/Awesome-Avatars) — Latest advances in human avatar generation, reconstruction, and editing `paper-list` ⭐278 · 📅2024-04
 - 🔴 [awesome-pbr](https://github.com/neil3d/awesome-pbr) — Comprehensive collection of PBR resources, slides, and papers `awesome` ⭐121 · 📅2021-01
 - 🔴 [awesome-Implicit-NeRF-SLAM](https://github.com/Taeyoung96/awesome-Implicit-NeRF-SLAM) — Papers on SLAM/robotics applications of implicit representations and NeRF `paper-list` ⭐13 · 📅2023-11
 - 🔴 [awesome-dynamic-scene-representations](https://github.com/yklcs/awesome-dynamic-scene-representations) — Resources on dynamic scene representations `paper-list` ⭐7 · 📅2024-04
@@ -379,12 +379,12 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [Image-Fusion](https://github.com/Linfeng-Tang/Image-Fusion) — "Deep Learning-based Image Fusion" survey, covering infrared-visible/medical/multi-exposure `survey` ⭐1.2k · 📅2026-08
 - 🟢 [Awesome-Image-Colorization](https://github.com/MarkMoHR/Awesome-Image-Colorization) — Deep learning-based image/video colorization papers (active through 2025-2026) `awesome` ⭐1.2k · 📅2026-11
 - 🟢 [Awesome-High-Dynamic-Range-Imaging](https://github.com/rebeccaeexu/Awesome-High-Dynamic-Range-Imaging) — HDR papers (multi/single-frame, HDRTV, HDR video, tone mapping) `awesome` ⭐250 · 📅2026-08
-- 🟢 [Awesome-Video-Frame-Interpolation](https://github.com/CMLab-Korea/Awesome-Video-Frame-Interpolation) — IEEE TCSVT'26 VFI survey systematizing 250+ papers (active) `survey` ⭐172 · 📅2026-11
+- 🟢 [Awesome-Video-Frame-Interpolation](https://github.com/CMLab-Korea/Awesome-Video-Frame-Interpolation) — IEEE TCSVT'26 VFI survey systematizing 250+ papers (active) `survey` ⭐173 · 📅2026-11
 - 🟢 [Awesome-Image-Restoration](https://github.com/TaoWangzj/Awesome-Image-Restoration) — Accompanies the "Deep Image Restoration" survey, covering denoise/deblur/SR/dehaze/derain `survey` ⭐23 · 📅2025-11
-- 🟢 [Awesome-Deblurring-Resources](https://github.com/kawchar85/Awesome-Deblurring-Resources) — Active image/video deblurring papers and datasets organized by year `paper-list` ⭐14 · 📅2026-09
+- 🟢 [Awesome-Deblurring-Resources](https://github.com/kawchar85/Awesome-Deblurring-Resources) — Active image/video deblurring papers and datasets organized by year `paper-list` ⭐15 · 📅2026-09
 - 🟡 [Awesome-Shadow-Removal](https://github.com/GuoLanqing/Awesome-Shadow-Removal) — Active papers, code, datasets, and metrics on shadow removal `awesome` ⭐402 · 📅2025-04
-- 🟡 [Awesome-Deep-Learning-Based-Video-Compression](https://github.com/ppingzhang/Awesome-Deep-Learning-Based-Video-Compression) — Paper list on deep learning-based video compression `paper-list` ⭐302 · 📅2025-09
-- 🟡 [awesome-computational-photography](https://github.com/visionxiang/awesome-computational-photography) — Computational photography via deep learning (image matching, alignment, stitching, stabilization) `paper-list` ⭐190 · 📅2025-07
+- 🟡 [Awesome-Deep-Learning-Based-Video-Compression](https://github.com/ppingzhang/Awesome-Deep-Learning-Based-Video-Compression) — Paper list on deep learning-based video compression `paper-list` ⭐301 · 📅2025-09
+- 🟡 [awesome-computational-photography](https://github.com/visionxiang/awesome-computational-photography) — Computational photography via deep learning (image matching, alignment, stitching, stabilization) `paper-list` ⭐191 · 📅2025-07
 - 🟡 [awesome-video-enhancement](https://github.com/liuzhen03/awesome-video-enhancement) — Papers across video super-resolution, interpolation, denoising, deblurring, and inpainting `paper-list` ⭐158 · 📅2024-08
 - 🟡 [awesome-reflection-removal](https://github.com/ChenyangLEI/awesome-reflection-removal) — Collection of reflection removal methods (single image/flash/polarization/interactive) `awesome` ⭐157 · 📅2024-12
 - 🟡 [UIE](https://github.com/YuZhao1999/UIE) — Resource list on underwater image enhancement `paper-list` ⭐122 · 📅2024-05
@@ -393,7 +393,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🔴 [DerainZoo](https://github.com/nnUyi/DerainZoo) — Methods, datasets, and code on rain removal (single image/video) `paper-list` ⭐518 · 📅2022-05
 - 🔴 [Awesome-Denoise](https://github.com/oneTaken/Awesome-Denoise) — Image/burst/video denoising papers organized by color space and noise model `awesome` ⭐506 · 📅2024-04
 - 🔴 [awesome-image-alignment-and-stitching](https://github.com/tzxiang/awesome-image-alignment-and-stitching) — Curation of image alignment and stitching `paper-list` ⭐466 · 📅2022-08
-- 🔴 [Awesome-Image-Distortion-Correction](https://github.com/subeeshvasu/Awesome-Image-Distortion-Correction) — Resources on correcting rolling shutter effects and radial distortion `awesome` ⭐283 · 📅2023-07
+- 🔴 [Awesome-Image-Distortion-Correction](https://github.com/subeeshvasu/Awesome-Image-Distortion-Correction) — Resources on correcting rolling shutter effects and radial distortion `awesome` ⭐284 · 📅2023-07
 - 🔴 [awesome-dehazing](https://github.com/youngguncho/awesome-dehazing) — Papers on single/multi-image dehazing and underwater enhancement, classified with datasets `awesome` ⭐201 · 📅2020-08
 - 🔴 [Video-Frame-Interpolation-Collections](https://github.com/lyh-18/Video-Frame-Interpolation-Collections) — Collection of SOTA VFI methods `paper-list` ⭐65 · 📅2021-11
 
@@ -401,10 +401,10 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 
 - 🟢 [AwesomeAnimeResearch](https://github.com/SerialLain3170/AwesomeAnimeResearch) — Papers and datasets on anime/manga research (generation, colorization, character animation, etc.) `awesome` ⭐1.3k · 📅2026-07
 - 🟢 [Awesome-Sketch-Based-Applications](https://github.com/MarkMoHR/Awesome-Sketch-Based-Applications) — A collection of sketch-based application papers `paper-list` ⭐718 · 📅2026-11
-- 🟢 [Awesome-Sketch-Synthesis](https://github.com/MarkMoHR/Awesome-Sketch-Synthesis) — A collection of papers on sketch synthesis (generation) `paper-list` ⭐584 · 📅2026-11
-- 🟢 [Awesome-Animation-Research](https://github.com/zhenglinpan/Awesome-Animation-Research) — A curated list of research papers and datasets on animation (2D, cartoon, etc.) `paper-list` ⭐223 · 📅2026-11
-- 🟢 [Awesome-AI4Animation](https://github.com/yoloytang/Awesome-AI4Animation) — Papers on AI for animation: generation, interpolation, colorization, and production assistance `paper-list` ⭐219 · 📅2026-10
-- 🟢 [Awesome-2D-Animation](https://github.com/MarkMoHR/Awesome-2D-Animation) — Tools, datasets and papers on inbetweening and 2D animation `paper-list` ⭐50 · 📅2026-11
+- 🟢 [Awesome-Sketch-Synthesis](https://github.com/MarkMoHR/Awesome-Sketch-Synthesis) — A collection of papers on sketch synthesis (generation) `paper-list` ⭐585 · 📅2026-11
+- 🟢 [Awesome-Animation-Research](https://github.com/zhenglinpan/Awesome-Animation-Research) — A curated list of research papers and datasets on animation (2D, cartoon, etc.) `paper-list` ⭐224 · 📅2026-11
+- 🟢 [Awesome-AI4Animation](https://github.com/yoloytang/Awesome-AI4Animation) — Papers on AI for animation: generation, interpolation, colorization, and production assistance `paper-list` ⭐220 · 📅2026-11
+- 🟢 [Awesome-2D-Animation](https://github.com/MarkMoHR/Awesome-2D-Animation) — Tools, datasets and papers on inbetweening and 2D animation `paper-list` ⭐52 · 📅2026-11
 - 🟡 [TypographyResearchCollection](https://github.com/IShengFang/TypographyResearchCollection) — Collection of CG/CV/ML research on typography (including font generation and animation) `paper-list` ⭐165 · 📅2025-08
 - 🔴 [Sketch-Based-Deep-Learning](https://github.com/qyzdao/Sketch-Based-Deep-Learning) — Papers on sketch-based deep learning (line-art colorization, vectorization, etc.) `paper-list` ⭐180 · 📅2021-05
 
@@ -417,13 +417,13 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources) — Comprehensive LLM resources (multimodal generation, agents, coding assistance, data processing, training, inference) `awesome` ⭐9.1k · 📅2026-11
 - 🟢 [Awesome-LLM-Strawberry](https://github.com/hijkzzz/Awesome-LLM-Strawberry) — Papers and blogs focused on OpenAI o1 and reasoning techniques `paper-list` ⭐6.9k · 📅2025-12
 - 🟢 [Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) — List of prompting technique papers and tools for GPT/ChatGPT `awesome` ⭐6.5k · 📅2026-11
-- 🟢 [Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) — Papers on inference acceleration (FlashAttention, PagedAttention, etc.) `paper-list` ⭐5.6k · 📅2026-10
+- 🟢 [Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) — Papers on inference acceleration (FlashAttention, PagedAttention, etc.) `paper-list` ⭐5.6k · 📅2026-11
 - 🟢 [Awesome-Text2SQL](https://github.com/eosphoros-ai/Awesome-Text2SQL) — Tutorials and resources on Text2SQL/Text2DSL and more `awesome` ⭐3.8k · 📅2026-01
 - 🟢 [Awesome-LLM-Reasoning](https://github.com/atfortes/Awesome-LLM-Reasoning) — Very active LLM reasoning papers from CoT to o1/DeepSeek-R1 `awesome` ⭐3.7k · 📅2026-04
 - 🟢 [Awesome-Context-Engineering](https://github.com/Meirtz/Awesome-Context-Engineering) — Survey of context engineering from prompt engineering to production AI systems `survey` ⭐3.3k · 📅2026-05
 - 🟢 [Top-AI-Conferences-Paper-with-Code](https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code) — Papers with code from top conferences (ACL/EMNLP/NAACL/COLING, etc.) `paper-list` ⭐2.7k · 📅2026-11
 - 🟢 [Awesome-GraphRAG](https://github.com/DEEP-PolyU/Awesome-GraphRAG) — Surveys, papers, and benchmarks on graph-based RAG `awesome` ⭐2.7k · 📅2026-06
-- 🟢 [Awesome-Graph-LLM](https://github.com/XiaoxinHe/Awesome-Graph-LLM) — Curation of resources on graph-related LLMs `awesome` ⭐2.5k · 📅2025-11
+- 🟢 [Awesome-Graph-LLM](https://github.com/XiaoxinHe/Awesome-Graph-LLM) — Curation of resources on graph-related LLMs `awesome` ⭐2.4k · 📅2025-11
 - 🟢 [prompt-in-context-learning](https://github.com/EgoAlpha/prompt-in-context-learning) — Continuously updated paper list on ICL and prompt engineering `paper-list` ⭐2.3k · 📅2026-11
 - 🟢 [KG-LLM-Papers](https://github.com/zjukg/KG-LLM-Papers) — Paper list integrating knowledge graphs and LLMs `paper-list` ⭐2.2k · 📅2026-03
 - 🟢 [Awesome-LLM-Long-Context-Modeling](https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling) — Papers on long-context modeling (efficient attention, KV cache, positional encoding, etc.) `paper-list` ⭐2.2k · 📅2026-11
@@ -433,17 +433,17 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [KnowledgeEditingPapers](https://github.com/zjunlp/KnowledgeEditingPapers) — Paper list on knowledge editing for LLMs `paper-list` ⭐1.3k · 📅2026-08
 - 🟢 [awesome-hallucination-detection](https://github.com/EdinburghNLP/awesome-hallucination-detection) — LLM hallucination detection papers organized by model `paper-list` ⭐1.1k · 📅2026-11
 - 🟢 [Paper-Reading-ConvAI](https://github.com/iwangjian/Paper-Reading-ConvAI) — Conversational AI paper list centered on dialogue systems and NLG `paper-list` ⭐1k · 📅2026-05
-- 🟢 [awesome-data-llm](https://github.com/OpenDataBox/awesome-data-llm) — Official repo for the "LLM × DATA" survey `survey` ⭐839 · 📅2026-10
+- 🟢 [awesome-data-llm](https://github.com/OpenDataBox/awesome-data-llm) — Official repo for the "LLM × DATA" survey `survey` ⭐840 · 📅2026-10
 - 🟢 [Awesome-Efficient-Reasoning-LLMs](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) — Papers for the "Stop Overthinking" efficient reasoning survey (TMLR 2025) `survey` ⭐795 · 📅2026-10
 - 🟢 [awesome-pretrained-models-for-information-retrieval](https://github.com/ict-bigdatalab/awesome-pretrained-models-for-information-retrieval) — Papers on pretrained models for information retrieval (pretraining for IR) `awesome` ⭐678 · 📅2026-10
 - 🟢 [EventExtractionPapers](https://github.com/BaptisteBlouin/EventExtractionPapers) — NLP resource list centered on event extraction tasks `paper-list` ⭐580 · 📅2026-10
 - 🟢 [A-Survey-on-Mixture-of-Experts-in-LLMs](https://github.com/withinmiaov/A-Survey-on-Mixture-of-Experts-in-LLMs) — Official papers for the TKDE "MoE in LLMs" survey `survey` ⭐513 · 📅2026-08
 - 🟢 [LLM-Tool-Survey](https://github.com/quchangle1/LLM-Tool-Survey) — Official repo for a tool learning survey, classified by task planning/tool selection, etc. `survey` ⭐492 · 📅2026-10
 - 🟢 [awesome-nlg](https://github.com/accelerated-text/awesome-nlg) — Resources across NLG (tools/papers/data) `awesome` ⭐484 · 📅2026-09
-- 🟢 [Awesome-LLM-Quantization](https://github.com/pprp/Awesome-LLM-Quantization) — Paper list focused on LLM quantization `awesome` ⭐455 · 📅2026-11
-- 🟢 [awesome-moe-inference](https://github.com/MoE-Inf/awesome-moe-inference) — List of papers on inference optimization for MoE models `paper-list` ⭐434 · 📅2026-03
-- 🟢 [Awesome-Inference-Time-Scaling](https://github.com/ThreeSR/Awesome-Inference-Time-Scaling) — Active paper list on inference-time/test-time scaling `awesome` ⭐406 · 📅2026-11
-- 🟢 [Awesome_papers_on_LLMs_detection](https://github.com/Xianjun-Yang/Awesome_papers_on_LLMs_detection) — Paper list on detecting LLM-generated text and code `paper-list` ⭐294 · 📅2026-11
+- 🟢 [Awesome-LLM-Quantization](https://github.com/pprp/Awesome-LLM-Quantization) — Paper list focused on LLM quantization `awesome` ⭐456 · 📅2026-11
+- 🟢 [awesome-moe-inference](https://github.com/MoE-Inf/awesome-moe-inference) — List of papers on inference optimization for MoE models `paper-list` ⭐435 · 📅2026-03
+- 🟢 [Awesome-Inference-Time-Scaling](https://github.com/ThreeSR/Awesome-Inference-Time-Scaling) — Active paper list on inference-time/test-time scaling `awesome` ⭐405 · 📅2026-11
+- 🟢 [Awesome_papers_on_LLMs_detection](https://github.com/Xianjun-Yang/Awesome_papers_on_LLMs_detection) — Paper list on detecting LLM-generated text and code `paper-list` ⭐293 · 📅2026-11
 - 🟢 [Awesome-RAG-Evaluation](https://github.com/YHPeter/Awesome-RAG-Evaluation) — Official evaluation paper list for "Evaluation of RAG: A Survey" `paper-list` ⭐201 · 📅2026-10
 - 🟢 [Awesome-Fake-News-Detection](https://github.com/wangbing1416/Awesome-Fake-News-Detection) — Paper list on fake news and rumor detection `awesome` ⭐164 · 📅2026-04
 - 🟢 [Low-resource-KEPapers](https://github.com/zjunlp/Low-resource-KEPapers) — Papers, tools, and datasets on low-resource information extraction (NER/RE/EE) `paper-list` ⭐137 · 📅2026-10
@@ -453,7 +453,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [llm-self-correction-papers](https://github.com/ryokamoi/llm-self-correction-papers) — Paper list on LLM self-correction (survey-based) `paper-list` ⭐83 · 📅2026-05
 - 🟢 [Awesome-Personalized-LLMs](https://github.com/VanillaCreamer/Awesome-Personalized-LLMs) — Latest papers on personalized LLMs (preference modeling, persona control, memory-based) `paper-list` ⭐81 · 📅2026-11
 - 🟢 [Awesome-Function-Callings](https://github.com/Applied-Machine-Learning-Lab/Awesome-Function-Callings) — Paper list specialized in LLM function calling `paper-list` ⭐71 · 📅2026-04
-- 🟢 [Awesome-Data-Efficient-LLM](https://github.com/luo-junyu/Awesome-Data-Efficient-LLM) — Papers on data-efficient/data-centric LLMs (with survey) `survey` ⭐65 · 📅2026-11
+- 🟢 [Awesome-Data-Efficient-LLM](https://github.com/luo-junyu/Awesome-Data-Efficient-LLM) — Papers on data-efficient/data-centric LLMs (with survey) `survey` ⭐64 · 📅2026-11
 - 🟢 [awesome-lora-adapter](https://github.com/marlin-codes/awesome-lora-adapter) — Paper list on LoRA and adapter-family methods `paper-list` ⭐26 · 📅2026-11
 - 🟢 [Awesome-PEFT](https://github.com/XiaoshuangJi/Awesome-PEFT) — PEFT papers, libraries, and implementations centered on LoRA variants `awesome` ⭐7 · 📅2026-10
 - 🟢 [Awesome-Text-Generation-Evaluation](https://github.com/SuperBruceJia/Awesome-Text-Generation-Evaluation) — Curated list of NLG evaluation metrics (reference-based/reference-free) `awesome` ⭐4 · 📅2026-05
@@ -464,7 +464,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 📑 [Awesome-Language-Model-on-Graphs](https://github.com/PeterGriffinJin/Awesome-Language-Model-on-Graphs) — Papers and resources for the TKDE survey "LLMs on Graphs" `survey` ⭐1k · 📅2025-03
 - 📑 [Awesome-LLMs-Evaluation-Papers](https://github.com/tjunlp-lab/Awesome-LLMs-Evaluation-Papers) — Papers from "Evaluating LLMs: A Comprehensive Survey" `survey` ⭐813 · 📅2024-05
 - 📑 [Awesome-LLMs-as-Judges](https://github.com/CSHaitao/Awesome-LLMs-as-Judges) — Official paper collection for the "LLMs-as-Judges" evaluation survey `survey` ⭐632 · 📅2025-07
-- 📑 [CNSurvey](https://github.com/NiuTrans/CNSurvey) — List of Chinese-language survey articles on NLP and machine learning `survey` ⭐583 · 📅2023-05
+- 📑 [CNSurvey](https://github.com/NiuTrans/CNSurvey) — List of Chinese-language survey articles on NLP and machine learning `survey` ⭐582 · 📅2023-05
 - 📑 [ABigSurveyOfLLMs](https://github.com/NiuTrans/ABigSurveyOfLLMs) — Collection of 150+ surveys on LLMs `survey` ⭐353 · 📅2025-02
 - 📑 [Semantic-Retrieval-Models](https://github.com/caiyinqiong/Semantic-Retrieval-Models) — Paper list for a TOIS-accepted survey of semantic retrieval models (DPR, RAG, RepBERT, etc.) `survey` ⭐345 · 📅2023-06
 - 📑 [CTGSurvey](https://github.com/IAAR-Shanghai/CTGSurvey) — Survey paper list on controllable text generation for LLMs (classifying training-time/inference-time methods) `survey` ⭐205 · 📅2024-08
@@ -477,13 +477,13 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟡 [ToolLearningPapers](https://github.com/thunlp/ToolLearningPapers) — Must-read papers on tool learning for foundation models `paper-list` ⭐923 · 📅2024-07
 - 🟡 [ICL_PaperList](https://github.com/dqxiu/ICL_PaperList) — Paper list based on an In-Context Learning survey `paper-list` ⭐874 · 📅2024-10
 - 🟡 [Awesome-Mixture-of-Experts-Papers](https://github.com/codecaution/Awesome-Mixture-of-Experts-Papers) — Reading list on MoE research `paper-list` ⭐672 · 📅2024-10
-- 🟡 [awesome-llm-pretraining](https://github.com/RUCAIBox/awesome-llm-pretraining) — Resources on data, frameworks, and methods for LLM pretraining `awesome` ⭐424 · 📅2025-04
-- 🟡 [Awesome-LLM-Watermark](https://github.com/hzy312/Awesome-LLM-Watermark) — Continuously updated list of the latest LLM watermarking papers `paper-list` ⭐378 · 📅2024-12
+- 🟡 [awesome-llm-pretraining](https://github.com/RUCAIBox/awesome-llm-pretraining) — Resources on data, frameworks, and methods for LLM pretraining `awesome` ⭐425 · 📅2025-04
+- 🟡 [Awesome-LLM-Watermark](https://github.com/hzy312/Awesome-LLM-Watermark) — Continuously updated list of the latest LLM watermarking papers `paper-list` ⭐377 · 📅2024-12
 - 🟡 [awesome-tool-llm](https://github.com/zorazrw/awesome-tool-llm) — Curated list of tool-augmented LLMs (ToRA, MINT, etc.) `awesome` ⭐249 · 📅2024-08
 - 🟡 [Awesome_Test_Time_LLMs](https://github.com/Dereck0602/Awesome_Test_Time_LLMs) — Papers on test-time LLMs (including self-correction/refinement) `awesome` ⭐159 · 📅2025-03
 - 🟡 [EMNLP-2023-Papers](https://github.com/DmitryRyumin/EMNLP-2023-Papers) — Systematically organized collection of EMNLP 2023 papers `paper-list` ⭐110 · 📅2024-05
 - 🟡 [Paper-Neural-Topic-Models](https://github.com/bobxwu/Paper-Neural-Topic-Models) — Collection of papers on neural topic models (NTM) `paper-list` ⭐95 · 📅2024-07
-- 🟡 [Awesome-Papers-Retrieval-Augmented-Generation](https://github.com/USTCAGI/Awesome-Papers-Retrieval-Augmented-Generation) — Paper taxonomy based on a knowledge-oriented RAG survey `paper-list` ⭐91 · 📅2025-03
+- 🟡 [Awesome-Papers-Retrieval-Augmented-Generation](https://github.com/USTCAGI/Awesome-Papers-Retrieval-Augmented-Generation) — Paper taxonomy based on a knowledge-oriented RAG survey `paper-list` ⭐88 · 📅2025-03
 - 🟡 [Awesome-Multilingual-LLMs-Papers](https://github.com/tjunlp-lab/Awesome-Multilingual-LLMs-Papers) — Paper list on multilingual LLMs `paper-list` ⭐35 · 📅2025-01
 - 🟡 [awesome-llm-tool-learning](https://github.com/AngxiaoYue/awesome-llm-tool-learning) — List of LLM tool learning papers (Gorilla, HuggingGPT, ART, etc.) `paper-list` ⭐28 · 📅2024-07
 - 🟡 [Awesome-LLM-Reasoning-Techniques](https://github.com/Junting-Lu/Awesome-LLM-Reasoning-Techniques) — Papers and resources on LLM reasoning techniques including CoT and o1 `paper-list` ⭐20 · 📅2024-10
@@ -493,7 +493,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🔴 [awesome-text-summarization](https://github.com/mathsyouth/awesome-text-summarization) — Papers, tools, and datasets on text summarization `awesome` ⭐1.5k · 📅2023-01
 - 🔴 [awesome-relation-extraction](https://github.com/roomylee/awesome-relation-extraction) — Resource list focused on relation extraction `awesome` ⭐1.2k · 📅2022-01
 - 🔴 [awesome-qa](https://github.com/seriousran/awesome-qa) — Datasets, papers, and resources on question answering `awesome` ⭐772 · 📅2022-01
-- 🔴 [awesome-sentiment-analysis](https://github.com/declare-lab/awesome-sentiment-analysis) — Reading list of sentiment analysis papers `paper-list` ⭐538 · 📅2023-03
+- 🔴 [awesome-sentiment-analysis](https://github.com/declare-lab/awesome-sentiment-analysis) — Reading list of sentiment analysis papers `paper-list` ⭐539 · 📅2023-03
 - 🔴 [awesome-instruction-learning](https://github.com/RenzeLou/awesome-instruction-learning) — Papers and datasets on instruction tuning/following `paper-list` ⭐513 · 📅2024-04
 - 🔴 [Named-Entity-Recognition-NER-Papers](https://github.com/pfliu-nlp/Named-Entity-Recognition-NER-Papers) — List covering NER papers from 7 conferences `paper-list` ⭐392 · 📅2022-02
 - 🔴 [ABSAPapers](https://github.com/ZhengZixiang/ABSAPapers) — Papers and resources on aspect-based sentiment analysis (ABSA) `paper-list` ⭐363 · 📅2024-03
@@ -520,19 +520,19 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [awesome-talking-head-generation](https://github.com/harlanhong/awesome-talking-head-generation) — Paper list on talking-head generation `paper-list` ⭐1.9k · 📅2026-11
 - 🟢 [GAN-Inversion](https://github.com/weihaox/GAN-Inversion) — Repository accompanying a GAN Inversion survey (TPAMI 2022) `survey` ⭐1.1k · 📅2026-07
 - 🟢 [Awesome-diffusion-model-for-image-processing](https://github.com/lixinustc/Awesome-diffusion-model-for-image-processing) — Diffusion models organized by restoration/enhancement/coding/quality assessment `survey` ⭐955 · 📅2026-04
-- 🟢 [Autoregressive-Models-in-Vision-Survey](https://github.com/ChaofanTao/Autoregressive-Models-in-Vision-Survey) — Survey of autoregressive models in vision (TMLR 2025) `survey` ⭐804 · 📅2026-05
+- 🟢 [Autoregressive-Models-in-Vision-Survey](https://github.com/ChaofanTao/Autoregressive-Models-in-Vision-Survey) — Survey of autoregressive models in vision (TMLR 2025) `survey` ⭐805 · 📅2026-05
 - 🟢 [awesome-video-generation](https://github.com/AlonzoLeeeooo/awesome-video-generation) — Collection of video generation research `awesome` ⭐796 · 📅2026-11
 - 🟢 [awesome-text-to-image-studies](https://github.com/AlonzoLeeeooo/awesome-text-to-image-studies) — Continuously updated list of text-to-image research `awesome` ⭐764 · 📅2026-11
-- 🟢 [awesome-text-to-video](https://github.com/jianzhnie/awesome-text-to-video) — Survey of Text-to-Video generation `survey` ⭐757 · 📅2026-11
+- 🟢 [awesome-text-to-video](https://github.com/jianzhnie/awesome-text-to-video) — Survey of Text-to-Video generation `survey` ⭐758 · 📅2026-11
 - 🟢 [Awesome-Video-World-Models-with-AR-Diffusion](https://github.com/gracezhao1997/Awesome-Video-World-Models-with-AR-Diffusion) — Video world models combining AR and diffusion (algorithms/applications/foundations) `awesome` ⭐721 · 📅2026-11
-- 🟢 [Awesome-Deepfake-Generation-and-Detection](https://github.com/flyingby/Awesome-Deepfake-Generation-and-Detection) — Survey of deepfake generation and detection `survey` ⭐653 · 📅2026-10
-- 🟢 [Awesome-From-Video-Generation-to-World-Model](https://github.com/ziqihuangg/Awesome-From-Video-Generation-to-World-Model) — Organizing the progression from video generation to world models `paper-list` ⭐523 · 📅2026-09
-- 🟢 [Awesome-AIGC-Image-Video-Detection](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection) — Latest research on AI-generated image/video detection `paper-list` ⭐499 · 📅2026-11
-- 🟢 [Awesome-Try-On-Models](https://github.com/Zheng-Chong/Awesome-Try-On-Models) — Organized virtual try-on models (including 2025) `paper-list` ⭐469 · 📅2026-11
-- 🟢 [Awesome-Evaluation-of-Visual-Generation](https://github.com/ziqihuangg/Awesome-Evaluation-of-Visual-Generation) — Collection of metrics, models, and systems for visual generation evaluation `paper-list` ⭐468 · 📅2026-08
+- 🟢 [Awesome-Deepfake-Generation-and-Detection](https://github.com/flyingby/Awesome-Deepfake-Generation-and-Detection) — Survey of deepfake generation and detection `survey` ⭐655 · 📅2026-10
+- 🟢 [Awesome-From-Video-Generation-to-World-Model](https://github.com/ziqihuangg/Awesome-From-Video-Generation-to-World-Model) — Organizing the progression from video generation to world models `paper-list` ⭐524 · 📅2026-09
+- 🟢 [Awesome-AIGC-Image-Video-Detection](https://github.com/ant-research/Awesome-AIGC-Image-Video-Detection) — Latest research on AI-generated image/video detection `paper-list` ⭐505 · 📅2026-11
+- 🟢 [Awesome-Try-On-Models](https://github.com/Zheng-Chong/Awesome-Try-On-Models) — Organized virtual try-on models (including 2025) `paper-list` ⭐471 · 📅2026-11
+- 🟢 [Awesome-Evaluation-of-Visual-Generation](https://github.com/ziqihuangg/Awesome-Evaluation-of-Visual-Generation) — Collection of metrics, models, and systems for visual generation evaluation `paper-list` ⭐469 · 📅2026-08
 - 🟢 [awesome-image-inpainting-studies](https://github.com/AlonzoLeeeooo/awesome-image-inpainting-studies) — Collection of image inpainting research `awesome` ⭐400 · 📅2026-11
-- 🟢 [Awesome-Comprehensive-Deepfake-Detection](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection) — Comprehensive paper list on deepfake detection `paper-list` ⭐335 · 📅2026-11
-- 🟢 [awesome-diffusion-v2v](https://github.com/wenhao728/awesome-diffusion-v2v) — Papers and benchmarks on diffusion-based Video-to-Video editing `paper-list` ⭐295 · 📅2026-04
+- 🟢 [Awesome-Comprehensive-Deepfake-Detection](https://github.com/qiqitao77/Awesome-Comprehensive-Deepfake-Detection) — Comprehensive paper list on deepfake detection `paper-list` ⭐336 · 📅2026-11
+- 🟢 [awesome-diffusion-v2v](https://github.com/wenhao728/awesome-diffusion-v2v) — Papers and benchmarks on diffusion-based Video-to-Video editing `paper-list` ⭐296 · 📅2026-04
 - 🟢 [Awesome-Text-to-Video-Generation](https://github.com/soraw-si/Awesome-Text-to-Video-Generation) — T2V/I2V paper list following the Sora survey `survey` ⭐261 · 📅2026-11
 - 🟢 [Awesome-Consistency-Models](https://github.com/G-U-N/Awesome-Consistency-Models) — Resource list on Consistency Models `awesome` ⭐131 · 📅2026-09
 - 📑 [Awesome-Image-Editing](https://github.com/FudanCVL/Awesome-Image-Editing) — Survey of image editing with T2I models `survey` ⭐472 · 📅2025-08
@@ -540,7 +540,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟡 [really-awesome-gan](https://github.com/nightrome/really-awesome-gan) — Comprehensive list of GAN papers `paper-list` ⭐3.8k · 📅2025-08
 - 🟡 [Awesome-Deepfakes-Detection](https://github.com/Daisy-Zhang/Awesome-Deepfakes-Detection) — Tools, papers, and code on deepfake detection `awesome` ⭐1.9k · 📅2025-09
 - 🟡 [awesome-image-translation](https://github.com/weihaox/awesome-image-translation) — Collection of resources on image-to-image translation `awesome` ⭐1.2k · 📅2025-09
-- 🟡 [Awesome-Unified-Multimodal-Models](https://github.com/showlab/Awesome-Unified-Multimodal-Models) — Papers on models unifying understanding and generation `paper-list` ⭐836 · 📅2025-10
+- 🟡 [Awesome-Unified-Multimodal-Models](https://github.com/showlab/Awesome-Unified-Multimodal-Models) — Papers on models unifying understanding and generation `paper-list` ⭐838 · 📅2025-10
 - 🟡 [awesome-discrete-diffusion-models](https://github.com/kuleshov-group/awesome-discrete-diffusion-models) — Resource list focused on discrete diffusion models `awesome` ⭐578 · 📅2025-09
 - 🟡 [Awesome-Controllable-Diffusion](https://github.com/atfortes/Awesome-Controllable-Diffusion) — Resources on controllable generation (ControlNet, DreamBooth, IP-Adapter, etc.) `awesome` ⭐503 · 📅2025-06
 - 🟡 [Awesome-Autoregressive-Visual-Generation](https://github.com/lxa9867/Awesome-Autoregressive-Visual-Generation) — Tracker of the latest autoregressive visual generation papers `paper-list` ⭐433 · 📅2025-06
@@ -560,12 +560,12 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts) — API, prompts, and examples for GPT-Image-2 `model` ⭐17.4k · 📅2026-07
 - 🟢 [awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) — One of the largest Nano Banana Pro prompt collections (10,000+/16 languages, daily updates) `model` ⭐13.9k · 📅2026-11
 - 🟢 [awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) — Prompts and examples for Nano Banana Pro (Nano Banana 2) `model` ⭐10.4k · 📅2026-11
-- 🟢 [awesome-image-video-prompts](https://github.com/ai-boost/awesome-image-video-prompts) — Curation of GPTs available in the GPT Store `model` ⭐3.5k · 📅2026-11
-- 🟢 [awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) — 2000+ Seedance 2.0 video generation prompts (updated daily) `model` ⭐2.2k · 📅2026-11
+- 🟢 [awesome-image-video-prompts](https://github.com/ai-boost/awesome-image-video-prompts) — Curation of GPTs available in the GPT Store `model` ⭐3.6k · 📅2026-11
+- 🟢 [awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) — 2000+ Seedance 2.0 video generation prompts (updated daily) `model` ⭐2.3k · 📅2026-11
 - 🟢 [awesome-nano-banana-pro](https://github.com/muset-ai/awesome-nano-banana-pro) — Image and prompt examples for Nano Banana Pro `model` ⭐1.1k · 📅2025-11
 - 🟢 [awesome-grok-prompts](https://github.com/langgptai/awesome-grok-prompts) — Advanced prompts and templates for Grok (xAI) `model` ⭐523 · 📅2026-11
-- 🟢 [Awesome-Chinese-Stable-Diffusion](https://github.com/leeguandong/Awesome-Chinese-Stable-Diffusion) — Collection of Chinese text-to-image SD models (including Kolors/HunyuanDiT) `model` ⭐457 · 📅2026-11
-- 🟢 [awesome-qwen-prompt-insight](https://github.com/XiaomingX/awesome-qwen-prompt-insight) — Large-scale collection of high-quality prompts for Qwen `model` ⭐446 · 📅2026-02
+- 🟢 [Awesome-Chinese-Stable-Diffusion](https://github.com/leeguandong/Awesome-Chinese-Stable-Diffusion) — Collection of Chinese text-to-image SD models (including Kolors/HunyuanDiT) `model` ⭐458 · 📅2026-11
+- 🟢 [awesome-qwen-prompt-insight](https://github.com/XiaomingX/awesome-qwen-prompt-insight) — Large-scale collection of high-quality prompts for Qwen `model` ⭐452 · 📅2026-02
 - 🟢 [awesome-llama-prompts](https://github.com/langgptai/awesome-llama-prompts) — Prompt collection for Llama 2/Llama 3 `model` ⭐272 · 📅2026-11
 - 🟢 [Awesome-Open-AI-Sora](https://github.com/Curated-Awesome-Lists/Awesome-Open-AI-Sora) — Resource hub of Sora-related articles, videos, and news `model` ⭐260 · 📅2026-09
 - 🟢 [awesome-ai-video-prompts](https://github.com/geekjourneyx/awesome-ai-video-prompts) — Prompts and techniques across multiple video models `model` ⭐92 · 📅2026-01
@@ -573,36 +573,36 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [awesome-qwen-image-2512](https://github.com/shauray8/awesome-qwen-image-2512) — Examples and prompts for qwen-image-2512 `model` ⭐0 · 📅2025-12
 - 🟡 [awesome-nano-banana](https://github.com/JimmyLv/awesome-nano-banana) — Examples and prompts for Gemini-2.5-Flash-Image (Nano Banana) `model` ⭐8.8k · 📅2025-09
 - 🟡 [awesome-gpt4o-images](https://github.com/jamez-bondos/awesome-gpt4o-images) — Image and prompt examples for GPT-4o/gpt-image-1 `model` ⭐8.2k · 📅2025-05
-- 🟡 [awesome-video-prompts](https://github.com/songguoxs/awesome-video-prompts) — Video prompt collection for Veo3/Kling/Hailuo `model` ⭐600 · 📅2025-10
-- 🟡 [Awesome-GPT4o-Image-Prompts](https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts) — Prompt dictionary for GPT-4o image generation `model` ⭐587 · 📅2025-05
-- 🟡 [awesome-nano-banana-images](https://github.com/githubssg/awesome-nano-banana-images) — Image and prompt collection for GPT-4o/gpt-image-1 `model` ⭐306 · 📅2025-09
+- 🟡 [awesome-video-prompts](https://github.com/songguoxs/awesome-video-prompts) — Video prompt collection for Veo3/Kling/Hailuo `model` ⭐601 · 📅2025-10
+- 🟡 [Awesome-GPT4o-Image-Prompts](https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts) — Prompt dictionary for GPT-4o image generation `model` ⭐586 · 📅2025-05
+- 🟡 [awesome-nano-banana-images](https://github.com/githubssg/awesome-nano-banana-images) — Image and prompt collection for GPT-4o/gpt-image-1 `model` ⭐307 · 📅2025-09
 
 ## 🧰 Model Ecosystems & Ops Tools (MCP/LLMOps/LLM Apps)
 
-- 🟢 [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — Collection of runnable LLM apps/RAG/agents `awesome` ⭐145.4k · 📅2026-11
-- 🟢 [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — The largest collection of MCP (Model Context Protocol) servers `awesome` ⭐98.4k · 📅2026-11
-- 🟢 [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) — Curation of Claude Skills/tools `awesome` ⭐80.1k · 📅2026-09
-- 🟢 [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — Collection of skills/hooks/slash-commands/plugins for Claude Code `awesome` ⭐58.6k · 📅2026-11
-- 🟢 [awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration) — Official curation of integrating the DeepSeek API into various software `model` ⭐40k · 📅2026-11
+- 🟢 [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — Collection of runnable LLM apps/RAG/agents `awesome` ⭐146.3k · 📅2026-11
+- 🟢 [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — The largest collection of MCP (Model Context Protocol) servers `awesome` ⭐98.7k · 📅2026-11
+- 🟢 [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) — Curation of Claude Skills/tools `awesome` ⭐80.6k · 📅2026-09
+- 🟢 [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — Collection of skills/hooks/slash-commands/plugins for Claude Code `awesome` ⭐59.1k · 📅2026-11
+- 🟢 [awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration) — Official curation of integrating the DeepSeek API into various software `model` ⭐40.1k · 📅2026-11
 - 🟢 [Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) — Large-scale list covering PyTorch-related models, implementations, and libraries `awesome` ⭐16.8k · 📅2026-09
 - 🟢 [awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) — Curated list of modern generative AI projects and services `awesome` ⭐12.9k · 📅2026-11
 - 🟢 [awesome-langchain](https://github.com/kyrolabs/awesome-langchain) — List of tools and projects for the LangChain framework `awesome` ⭐9.6k · 📅2026-11
 - 🟢 [ai-collection](https://github.com/ai-collection/ai-collection) — Landscape collecting generative AI applications `awesome` ⭐9.3k · 📅2026-11
-- 🟢 [awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) — Curated list of top AI tools `awesome` ⭐6.6k · 📅2025-12
+- 🟢 [awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) — Curated list of top AI tools `awesome` ⭐6.7k · 📅2025-12
 - 🟢 [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) — Awesome list for ChatGPT (sindresorhus series) `awesome` ⭐6.5k · 📅2026-11
 - 🟢 [Awesome-AITools](https://github.com/ikaijua/Awesome-AITools) — Collection of practical AI tools (bilingual Chinese-English) `awesome` ⭐6.4k · 📅2026-11
 - 🟢 [Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps) — Curated list of tools for LLM development/operations (training/serving/monitoring) `awesome` ⭐6k · 📅2026-11
 - 🟢 [awesome-opensource-ai](https://github.com/alvinreal/awesome-opensource-ai) — Curated list of genuinely open-source AI projects, models, tools, and infrastructure `awesome` ⭐5.1k · 📅2026-11
 - 🟢 [awesome-chatgpt](https://github.com/eon01/awesome-chatgpt) — Curation of ChatGPT libraries/SDKs/APIs `awesome` ⭐2.4k · 📅2026-07
-- 🟢 [awesome-claude](https://github.com/webfuse-com/awesome-claude) — Curated list across Anthropic Claude `awesome` ⭐1.7k · 📅2026-09
-- 🟢 [Awesome-RAG](https://github.com/Danielskry/Awesome-RAG) — Awesome list of RAG applications in generative AI `awesome` ⭐1.4k · 📅2026-10
-- 🟢 [awesome-deepseek-coder](https://github.com/deepseek-ai/awesome-deepseek-coder) — Official list of OSS projects related to DeepSeek Coder `model` ⭐847 · 📅2025-11
-- 🟢 [awesome-gemini-cli](https://github.com/Piebald-AI/awesome-gemini-cli) — Tools, extensions, and resources for Gemini CLI `awesome` ⭐655 · 📅2026-11
+- 🟢 [awesome-claude](https://github.com/webfuse-com/awesome-claude) — Curated list across Anthropic Claude `awesome` ⭐1.7k · 📅2026-11
+- 🟢 [Awesome-RAG](https://github.com/Danielskry/Awesome-RAG) — Awesome list of RAG applications in generative AI `awesome` ⭐1.4k · 📅2026-11
+- 🟢 [awesome-deepseek-coder](https://github.com/deepseek-ai/awesome-deepseek-coder) — Official list of OSS projects related to DeepSeek Coder `model` ⭐845 · 📅2025-11
+- 🟢 [awesome-gemini-cli](https://github.com/Piebald-AI/awesome-gemini-cli) — Tools, extensions, and resources for Gemini CLI `awesome` ⭐694 · 📅2026-11
 - 🟢 [awesome-flux-ai](https://github.com/AINativeLab/awesome-flux-ai) — Coverage of Flux AI tools, libraries, and apps `awesome` ⭐110 · 📅2026-10
 - 🟢 [awesome-stable-diffusion](https://github.com/doanbactam/awesome-stable-diffusion) — Curation of Stable Diffusion resources `awesome` ⭐84 · 📅2026-11
 - 🟢 [awesome-mistral](https://github.com/samouraiworld/awesome-mistral) — Resources, tools, and projects in the Mistral AI ecosystem `awesome` ⭐49 · 📅2026-11
 - 🟡 [awesome-gpt](https://github.com/formulahendry/awesome-gpt) — Projects and resources related to GPT/ChatGPT/OpenAI `awesome` ⭐1k · 📅2024-05
-- 🟡 [awesome-comfyui](https://github.com/ComfyUI-Workflow/awesome-comfyui) — Large-scale collection of ComfyUI custom nodes `awesome` ⭐745 · 📅2025-07
+- 🟡 [awesome-comfyui](https://github.com/ComfyUI-Workflow/awesome-comfyui) — Large-scale collection of ComfyUI custom nodes `awesome` ⭐747 · 📅2025-07
 - 📦 [awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) — Curation of MCP servers `awesome` ⭐5.8k · 📅2026-05
 
 ## 🎮 Reinforcement Learning (RL)
@@ -615,24 +615,24 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [awesome-diffusion-model-in-rl](https://github.com/opendilab/awesome-diffusion-model-in-rl) — Continuously updated list of resources on diffusion models in reinforcement learning `awesome` ⭐1.7k · 📅2026-05
 - 🟢 [awesome-deep-rl](https://github.com/tigerneil/awesome-deep-rl) — Broad collection of resources on Deep RL and the future of AI `awesome` ⭐1.5k · 📅2026-11
 - 🟢 [awesome-model-based-RL](https://github.com/opendilab/awesome-model-based-RL) — Continuously updated collection of model-based RL papers `paper-list` ⭐1.4k · 📅2026-10
-- 🟢 [awesome-decision-transformer](https://github.com/opendilab/awesome-decision-transformer) — Continuously updated list of Decision Transformer resources `awesome` ⭐921 · 📅2026-05
-- 🟢 [World-Model](https://github.com/tsinghua-fib-lab/World-Model) — Comprehensive survey of world models (accepted to ACM CSUR 2025) `survey` ⭐890 · 📅2025-11
-- 🟢 [Safe-Reinforcement-Learning-Baselines](https://github.com/chauncygu/Safe-Reinforcement-Learning-Baselines) — Repository of Safe RL baselines and papers `paper-list` ⭐816 · 📅2026-03
-- 🟢 [awesome-exploration-rl](https://github.com/opendilab/awesome-exploration-rl) — RL paper list focused on exploration `paper-list` ⭐730 · 📅2026-05
+- 🟢 [awesome-decision-transformer](https://github.com/opendilab/awesome-decision-transformer) — Continuously updated list of Decision Transformer resources `awesome` ⭐920 · 📅2026-05
+- 🟢 [World-Model](https://github.com/tsinghua-fib-lab/World-Model) — Comprehensive survey of world models (accepted to ACM CSUR 2025) `survey` ⭐894 · 📅2025-11
+- 🟢 [Safe-Reinforcement-Learning-Baselines](https://github.com/chauncygu/Safe-Reinforcement-Learning-Baselines) — Repository of Safe RL baselines and papers `paper-list` ⭐817 · 📅2026-03
+- 🟢 [awesome-exploration-rl](https://github.com/opendilab/awesome-exploration-rl) — RL paper list focused on exploration `paper-list` ⭐731 · 📅2026-05
 - 🟢 [awesome-multi-modal-reinforcement-learning](https://github.com/opendilab/awesome-multi-modal-reinforcement-learning) — Continuously updated multimodal RL resources `paper-list` ⭐621 · 📅2026-05
 - 🟢 [Reinforcement-Learning-Papers](https://github.com/yingchengyang/Reinforcement-Learning-Papers) — Classic and recent ICLR/ICML/NeurIPS papers organized by year `paper-list` ⭐603 · 📅2026-02
-- 🟢 [Awesome-RL-for-Multimodal-Foundation-Models](https://github.com/weijiawu/Awesome-RL-for-Multimodal-Foundation-Models) — Papers on visual RL and RL for multimodal foundation models `paper-list` ⭐459 · 📅2026-11
-- 🟢 [MARL-papers-with-code](https://github.com/TimeBreaker/MARL-papers-with-code) — MARL papers with code organized by method `paper-list` ⭐435 · 📅2026-11
-- 🟢 [awesome-RLVR](https://github.com/opendilab/awesome-RLVR) — Continuously updated papers on RL with Verifiable Rewards (RLVR) `paper-list` ⭐371 · 📅2026-06
+- 🟢 [Awesome-RL-for-Multimodal-Foundation-Models](https://github.com/weijiawu/Awesome-RL-for-Multimodal-Foundation-Models) — Papers on visual RL and RL for multimodal foundation models `paper-list` ⭐457 · 📅2026-11
+- 🟢 [MARL-papers-with-code](https://github.com/TimeBreaker/MARL-papers-with-code) — MARL papers with code organized by method `paper-list` ⭐437 · 📅2026-11
+- 🟢 [awesome-RLVR](https://github.com/opendilab/awesome-RLVR) — Continuously updated papers on RL with Verifiable Rewards (RLVR) `paper-list` ⭐373 · 📅2026-06
 - 🟢 [Reinforcement-Learning-Papers](https://github.com/Allenpandas/Reinforcement-Learning-Papers) — Comprehensive papers from NeurIPS/ICML/ICLR/AAAI/IJCAI/AAMAS/ICRA `paper-list` ⭐369 · 📅2025-11
 - 🟢 [Awesome-Causal-Reinforcement-Learning](https://github.com/libo-huang/Awesome-Causal-Reinforcement-Learning) — Official repo for the causal RL survey (TNNLS 2024) `survey` ⭐225 · 📅2026-08
 - 🟢 [awesome-deep-reinforcement-learning](https://github.com/jgvictores/awesome-deep-reinforcement-learning) — Frameworks, models, datasets, gyms, and baselines `awesome` ⭐208 · 📅2026-11
 - 🟢 [awesome-world-models-for-robots](https://github.com/operator22th/awesome-world-models-for-robots) — Collection of world model papers for robotics `paper-list` ⭐144 · 📅2026-03
 - 🟢 [Awesome-Embodied-World-Model](https://github.com/tsinghua-fib-lab/Awesome-Embodied-World-Model) — Paper collection specialized in world models for embodied agents `survey` ⭐138 · 📅2026-05
-- 📑 [AwesomeSim2Real](https://github.com/LongchaoDa/AwesomeSim2Real) — Companion to the survey "A Survey of Sim-to-Real Methods in RL" `survey` ⭐205 · 📅2025-09
+- 📑 [AwesomeSim2Real](https://github.com/LongchaoDa/AwesomeSim2Real) — Companion to the survey "A Survey of Sim-to-Real Methods in RL" `survey` ⭐206 · 📅2025-09
 - 🟡 [awesome-rl-envs](https://github.com/clvrai/awesome-rl-envs) — Comprehensive list of RL environments and simulators `awesome` ⭐1.4k · 📅2024-05
 - 🟡 [awesome-offline-rl](https://github.com/hanjuku-kaso/awesome-offline-rl) — Continuously updated index of offline RL algorithms `paper-list` ⭐1.1k · 📅2024-05
-- 🟡 [awesome-game-ai](https://github.com/datamllab/awesome-game-ai) — Game AI resources centered on multi-agent learning `awesome` ⭐987 · 📅2024-06
+- 🟡 [awesome-game-ai](https://github.com/datamllab/awesome-game-ai) — Game AI resources centered on multi-agent learning `awesome` ⭐988 · 📅2024-06
 - 🟡 [awesome-deep-rl](https://github.com/kengz/awesome-deep-rl) — Organized list of Deep RL libraries, environments, and benchmarks `awesome` ⭐901 · 📅2025-07
 - 🟡 [awesome-in-context-rl](https://github.com/dunnolab/awesome-in-context-rl) — Curation of In-Context RL papers `paper-list` ⭐313 · 📅2025-09
 - 📚 [deep-reinforcement-learning-papers](https://github.com/junhyukoh/deep-reinforcement-learning-papers) — Classic list of major Deep RL papers organized by topic `paper-list` ⭐2.2k · 📅2016-06
@@ -651,27 +651,27 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [Awesome-LLM-3D](https://github.com/ActiveVisionLab/Awesome-LLM-3D) — Comprehensive list of multimodal LLM resources in the 3D world `awesome` ⭐2.3k · 📅2026-04
 - 🟢 [awesome-vlm-architectures](https://github.com/gokayfem/awesome-vlm-architectures) — Collection explaining notable VLMs and their architectures `paper-list` ⭐1.4k · 📅2026-10
 - 🟢 [Awesome-Unified-Multimodal-Models](https://github.com/ATH-MaaS/Awesome-Unified-Multimodal-Models) — Active comprehensive collection of multimodal models unifying understanding and generation `survey` ⭐1.3k · 📅2026-03
-- 🟢 [Awesome-Spatial-Intelligence-in-VLM](https://github.com/mll-lab-nu/Awesome-Spatial-Intelligence-in-VLM) — Very active list of ~200 papers and benchmarks on spatial reasoning in VLMs `paper-list` ⭐803 · 📅2026-08
+- 🟢 [Awesome-Spatial-Intelligence-in-VLM](https://github.com/mll-lab-nu/Awesome-Spatial-Intelligence-in-VLM) — Very active list of ~200 papers and benchmarks on spatial reasoning in VLMs `paper-list` ⭐804 · 📅2026-08
 - 🟢 [Awesome-Prompt-Adapter-Learning-for-VLMs-CLIP](https://github.com/zhengli97/Awesome-Prompt-Adapter-Learning-for-VLMs-CLIP) — Curated prompt/adapter learning methods for VLMs like CLIP `paper-list` ⭐802 · 📅2026-07
-- 🟢 [Awesome_Matching_Pretraining_Transfering](https://github.com/Paranioar/Awesome_Matching_Pretraining_Transfering) — Large-scale paper list on image-text matching, VL pretraining, and multimodal models `paper-list` ⭐447 · 📅2026-11
-- 🟢 [Awesome-Multimodal-Papers](https://github.com/friedrichor/Awesome-Multimodal-Papers) — Curated papers across multimodal research `awesome` ⭐348 · 📅2026-11
-- 🟢 [Awesome-Chart-Understanding](https://github.com/khuangaf/Awesome-Chart-Understanding) — Chart understanding papers (QA/captioning/fact-checking) for an IEEE TKDE survey `survey` ⭐240 · 📅2025-12
+- 🟢 [Awesome_Matching_Pretraining_Transfering](https://github.com/Paranioar/Awesome_Matching_Pretraining_Transfering) — Large-scale paper list on image-text matching, VL pretraining, and multimodal models `paper-list` ⭐448 · 📅2026-11
+- 🟢 [Awesome-Multimodal-Papers](https://github.com/friedrichor/Awesome-Multimodal-Papers) — Curated papers across multimodal research `awesome` ⭐349 · 📅2026-11
+- 🟢 [Awesome-Chart-Understanding](https://github.com/khuangaf/Awesome-Chart-Understanding) — Chart understanding papers (QA/captioning/fact-checking) for an IEEE TKDE survey `survey` ⭐241 · 📅2025-12
 - 🟢 [Awesome-Document-Understanding](https://github.com/harrytea/Awesome-Document-Understanding) — Papers, code, and datasets on multimodal document AI (MLLM/OCR-free, etc.) `paper-list` ⭐202 · 📅2026-11
 - 🟢 [Evaluation-Multimodal-LLMs-Survey](https://github.com/swordlidev/Evaluation-Multimodal-LLMs-Survey) — Evaluation survey reviewing 200+ MLLM benchmarks `survey` ⭐161 · 📅2026-07
 - 🟢 [Awesome-Multimodal-LLM-for-Math-STEM](https://github.com/InfiMM/Awesome-Multimodal-LLM-for-Math-STEM) — Papers on multimodal LLMs for math/STEM/code `awesome` ⭐147 · 📅2026-08
 - 🟢 [Awesome-MLLM-Tuning](https://github.com/WenkeHuang/Awesome-MLLM-Tuning) — Survey of MLLM tuning methods for downstream tasks `paper-list` ⭐103 · 📅2026-11
-- 🟢 [Awesome-Composed-Multi-modal-Retrieval](https://github.com/kkzhang95/Awesome-Composed-Multi-modal-Retrieval) — CMR survey including composed image retrieval (CIR) and composed video retrieval (CVR) `survey` ⭐96 · 📅2026-07
-- 🟢 [Awesome-Multimodal-RAG](https://github.com/JarvisUSTC/Awesome-Multimodal-RAG) — Papers and tools on multimodal RAG across text/image/video/audio `paper-list` ⭐56 · 📅2026-10
+- 🟢 [Awesome-Composed-Multi-modal-Retrieval](https://github.com/kkzhang95/Awesome-Composed-Multi-modal-Retrieval) — CMR survey including composed image retrieval (CIR) and composed video retrieval (CVR) `survey` ⭐95 · 📅2026-07
+- 🟢 [Awesome-Multimodal-RAG](https://github.com/JarvisUSTC/Awesome-Multimodal-RAG) — Papers and tools on multimodal RAG across text/image/video/audio `paper-list` ⭐57 · 📅2026-10
 - 📑 [Efficient-Multimodal-LLMs-Survey](https://github.com/swordlidev/Efficient-Multimodal-LLMs-Survey) — Systematic review of efficient MLLMs (lightweight structures and strategies) `survey` ⭐388 · 📅2025-04
 - 🟡 [Awesome-MLLM-Hallucination](https://github.com/showlab/Awesome-MLLM-Hallucination) — Curated list of resources on hallucination in multimodal LLMs `awesome` ⭐1k · 📅2025-09
-- 🟡 [Awesome-Table-Recognition](https://github.com/cv-small-snails/Awesome-Table-Recognition) — Organized papers, datasets, and competition solutions on table recognition `awesome` ⭐406 · 📅2024-12
+- 🟡 [Awesome-Table-Recognition](https://github.com/cv-small-snails/Awesome-Table-Recognition) — Organized papers, datasets, and competition solutions on table recognition `awesome` ⭐405 · 📅2024-12
 - 🟡 [awesome-table-structure-recognition](https://github.com/Tan-Junwen/awesome-table-structure-recognition) — Models, papers, datasets, and code on table structure recognition (TSR) `awesome` ⭐232 · 📅2024-09
 - 🟡 [Awesome-Large-Vision-Language-Model](https://github.com/SuperBruceJia/Awesome-Large-Vision-Language-Model) — Papers and resources on large VLMs and medical foundation models `awesome` ⭐49 · 📅2025-07
 - 🟡 [Prompt_Learning_Paper_List](https://github.com/Event-AHU/Prompt_Learning_Paper_List) — Paper list on (vision-language) prompt learning `paper-list` ⭐19 · 📅2024-11
 - 🔴 [awesome-document-understanding](https://github.com/tstanislawek/awesome-document-understanding) — Classic list covering KIE, layout analysis, DocQA, OCR, etc. `awesome` ⭐1.5k · 📅2023-06
 - 🔴 [awesome-audio-visual](https://github.com/krantiparida/awesome-audio-visual) — Papers and datasets across audio-visual processing areas `awesome` ⭐780 · 📅2024-01
 - 🔴 [awesome-video-text-retrieval](https://github.com/danieljf24/awesome-video-text-retrieval) — Deep learning resources on video-text retrieval `awesome` ⭐647 · 📅2023-10
-- 🔴 [awesome-emotion-recognition-in-conversations](https://github.com/declare-lab/awesome-emotion-recognition-in-conversations) — Comprehensive reading list on emotion recognition in conversations (ERC) `paper-list` ⭐284 · 📅2024-02
+- 🔴 [awesome-emotion-recognition-in-conversations](https://github.com/declare-lab/awesome-emotion-recognition-in-conversations) — Comprehensive reading list on emotion recognition in conversations (ERC) `paper-list` ⭐286 · 📅2024-02
 - 🔴 [awesome-affective-computing](https://github.com/AmrMKayid/awesome-affective-computing) — Papers, software, OSS, and resources on affective computing `awesome` ⭐196 · 📅2019-11
 - 🔴 [AWESOME-MER](https://github.com/EvelynFan/AWESOME-MER) — Reading list on multimodal emotion recognition (MER) `paper-list` ⭐126 · 📅2020-10
 - 🔴 [awesome-VLM](https://github.com/MMAI-Laboratory/awesome-VLM) — VLM papers organized by method (contrastive, PrefixLM, fusion, etc.) `paper-list` ⭐7 · 📅2023-06
@@ -681,16 +681,16 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [awesome-diarization](https://github.com/wq2012/awesome-diarization) — Classic list covering speaker diarization papers, libraries, datasets, and evaluation tools `awesome` ⭐1.9k · 📅2026-10
 - 🟢 [speech-trident](https://github.com/ga642381/speech-trident) — Papers on speech/audio LLMs, representation learning, and codec models `paper-list` ⭐1.2k · 📅2026-07
 - 🟢 [audio-ai-hub](https://github.com/BinWang28/audio-ai-hub) — Papers and resources on audio large language models `awesome` ⭐967 · 📅2026-11
-- 🟢 [awesome-large-audio-models](https://github.com/EmulationAI/awesome-large-audio-models) — Resources on Audio AI applications of LLMs `awesome` ⭐748 · 📅2026-11
-- 🟢 [awesome-ai-voice](https://github.com/wildminder/awesome-ai-voice) — Collection of open-source TTS, voice cloning, and music generation models `model` ⭐565 · 📅2026-11
-- 🟢 [Awesome-Speaker-Diarization](https://github.com/DongKeon/Awesome-Speaker-Diarization) — Active paper collection systematizing end-to-end/clustering/multimodal approaches `paper-list` ⭐374 · 📅2026-03
+- 🟢 [awesome-large-audio-models](https://github.com/EmulationAI/awesome-large-audio-models) — Resources on Audio AI applications of LLMs `awesome` ⭐749 · 📅2026-11
+- 🟢 [awesome-ai-voice](https://github.com/wildminder/awesome-ai-voice) — Collection of open-source TTS, voice cloning, and music generation models `model` ⭐572 · 📅2026-11
+- 🟢 [Awesome-Speaker-Diarization](https://github.com/DongKeon/Awesome-Speaker-Diarization) — Active paper collection systematizing end-to-end/clustering/multimodal approaches `paper-list` ⭐375 · 📅2026-03
 - 🟢 [awesome-voice-conversion](https://github.com/JeffC0628/awesome-voice-conversion) — Projects and communities on voice conversion `awesome` ⭐270 · 📅2026-10
 - 🟢 [Awesome-Sign-Language-Processing](https://github.com/VIPL-SLP/Awesome-Sign-Language-Processing) — Comprehensive resources on sign language processing (recognition/translation/generation) `awesome` ⭐267 · 📅2026-09
 - 🟢 [Awesome-Sign-Language](https://github.com/ZechengLi19/Awesome-Sign-Language) — Active paper list on sign language recognition (SLR), translation (SLT), etc. `paper-list` ⭐233 · 📅2025-11
 - 🟢 [Speech-and-audio-papers-Top-Conference](https://github.com/01Zhangbw/Speech-and-audio-papers-Top-Conference) — Aggregated speech/audio papers from top venues (INTERSPEECH/ICASSP, etc.) `paper-list` ⭐144 · 📅2026-01
 - 🟢 [awesome-llm-speech-to-speech](https://github.com/tleyden/awesome-llm-speech-to-speech) — LLM-based speech-to-speech models/frameworks `awesome` ⭐72 · 📅2025-11
 - 🟢 [Awesome-Large-Speech-Model](https://github.com/huangcanan/Awesome-Large-Speech-Model) — Papers, data, applications, and tools on large speech/audio models `awesome` ⭐28 · 📅2025-11
-- 🟡 [INTERSPEECH-2023-24-Papers](https://github.com/DmitryRyumin/INTERSPEECH-2023-24-Papers) — Comprehensive collection of INTERSPEECH 2023-2024 papers `paper-list` ⭐684 · 📅2024-12
+- 🟡 [INTERSPEECH-2023-24-Papers](https://github.com/DmitryRyumin/INTERSPEECH-2023-24-Papers) — Comprehensive collection of INTERSPEECH 2023-2024 papers `paper-list` ⭐685 · 📅2024-12
 - 🟡 [ICASSP-2023-24-Papers](https://github.com/DmitryRyumin/ICASSP-2023-24-Papers) — Comprehensive collection of ICASSP 2023-2024 papers `paper-list` ⭐524 · 📅2025-05
 - 🟡 [awesome-sound_event_detection](https://github.com/soham97/awesome-sound_event_detection) — Research reading list on Sound AI (sound event detection, audio captioning, etc.) `paper-list` ⭐202 · 📅2024-08
 - 🟡 [awesome-speech-emotion-recognition](https://github.com/abikaki/awesome-speech-emotion-recognition) — Curated papers, datasets, and tools on speech emotion recognition (SER) `awesome` ⭐101 · 📅2024-12
@@ -714,18 +714,18 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [awesome-humanoid-robot-learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) — Paper list on humanoid robot learning `paper-list` ⭐2.9k · 📅2026-11
 - 🟢 [Embodied_AI_Paper_List](https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List) — Embodied AI covering perception, interaction, agents, and sim-to-real (IEEE/ASME ToM 2025) `survey` ⭐2.2k · 📅2026-10
 - 🟢 [Awesome-Embodied-Robotics-and-Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent) — Curation of embodied AI/robot research using LLMs `awesome` ⭐1.9k · 📅2026-11
-- 🟢 [Awesome_Quadrupedal_Robots](https://github.com/curieuxjy/Awesome_Quadrupedal_Robots) — Papers and resources on quadrupedal robots `paper-list` ⭐1.2k · 📅2026-11
 - 🟢 [Awesome-Robotics-Manipulation](https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation) — Papers and code on robot manipulation `paper-list` ⭐1.2k · 📅2026-10
+- 🟢 [Awesome_Quadrupedal_Robots](https://github.com/curieuxjy/Awesome_Quadrupedal_Robots) — Papers and resources on quadrupedal robots `paper-list` ⭐1.2k · 📅2026-11
 - 🟢 [awesome-vla-wam](https://github.com/DravenALG/awesome-vla-wam) — Curation of VLA and World Action Model (WAM) research `awesome` ⭐1.1k · 📅2026-11
-- 🟢 [Embodied-AI-Paper-TopConf](https://github.com/Songwxuan/Embodied-AI-Paper-TopConf) — Active continuous collection of embodied AI papers from top venues (through 2026 conferences) `paper-list` ⭐786 · 📅2026-05
-- 🟢 [Awesome-VLA](https://github.com/yueen-ma/Awesome-VLA) — List of VLA models for embodied AI with survey papers `survey` ⭐700 · 📅2026-11
+- 🟢 [Embodied-AI-Paper-TopConf](https://github.com/Songwxuan/Embodied-AI-Paper-TopConf) — Active continuous collection of embodied AI papers from top venues (through 2026 conferences) `paper-list` ⭐788 · 📅2026-05
+- 🟢 [Awesome-VLA](https://github.com/yueen-ma/Awesome-VLA) — List of VLA models for embodied AI with survey papers `survey` ⭐704 · 📅2026-11
 - 🟢 [Awesome-VLA-Robotics](https://github.com/Jiaaqiliu/Awesome-VLA-Robotics) — Papers, models, and datasets on VLA models for robotics `paper-list` ⭐505 · 📅2026-10
 - 🟢 [Awesome-Robotics-Diffusion](https://github.com/showlab/Awesome-Robotics-Diffusion) — Curated list of latest papers incorporating diffusion models into robot learning `paper-list` ⭐362 · 📅2026-10
-- 🟢 [Awesome-Embodied-AI](https://github.com/wadeKeith/Awesome-Embodied-AI) — Comprehensive embodied AI coverage: surveys, VLA, datasets, simulators, etc. `awesome` ⭐255 · 📅2026-11
+- 🟢 [Awesome-Embodied-AI](https://github.com/wadeKeith/Awesome-Embodied-AI) — Comprehensive embodied AI coverage: surveys, VLA, datasets, simulators, etc. `awesome` ⭐256 · 📅2026-11
 - 🟢 [Awesome-Robot-Learning](https://github.com/RayYoh/Awesome-Robot-Learning) — Resources on robot learning (mainly manipulation) `awesome` ⭐209 · 📅2026-08
-- 🟢 [Awesome-VLN](https://github.com/KwanWaiPang/Awesome-VLN) — Paper collection for surveying vision-language navigation (VLN) `survey` ⭐192 · 📅2026-10
-- 🟢 [Awesome-VLA](https://github.com/KwanWaiPang/Awesome-VLA) — Paper collection for surveying Vision-Language-Action (VLA) `survey` ⭐105 · 📅2026-02
-- 🟢 [Awesome-Legged-Robot-Localization-and-Mapping](https://github.com/KwanWaiPang/Awesome-Legged-Robot-Localization-and-Mapping) — Paper collection for surveying SLAM for legged robots `survey` ⭐78 · 📅2026-10
+- 🟢 [Awesome-VLN](https://github.com/KwanWaiPang/Awesome-VLN) — Paper collection for surveying vision-language navigation (VLN) `survey` ⭐193 · 📅2026-10
+- 🟢 [Awesome-VLA](https://github.com/KwanWaiPang/Awesome-VLA) — Paper collection for surveying Vision-Language-Action (VLA) `survey` ⭐104 · 📅2026-02
+- 🟢 [Awesome-Legged-Robot-Localization-and-Mapping](https://github.com/KwanWaiPang/Awesome-Legged-Robot-Localization-and-Mapping) — Paper collection for surveying SLAM for legged robots `survey` ⭐79 · 📅2026-10
 - 🔴 [awesome-robotic-tooling](https://github.com/Ly0n/awesome-robotic-tooling) — Aggregation of professional robotics development tools in C++/Python/ROS `awesome` ⭐3.9k · 📅2023-11
 - 🔴 [awesome-legged-locomotion-learning](https://github.com/gaiyi7788/awesome-legged-locomotion-learning) — Resources on legged locomotion learning `awesome` ⭐487 · 📅2023-07
 
@@ -737,9 +737,9 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [awesome-molecular-generation](https://github.com/amorehead/awesome-molecular-generation) — Papers on generative molecular modeling and design `paper-list` ⭐348 · 📅2026-08
 - 🟢 [Awesome-Deep-Graph-Anomaly-Detection](https://github.com/mala-lab/Awesome-Deep-Graph-Anomaly-Detection) — Official repo for a 2025 TKDE survey; GNN-based graph anomaly detection papers and datasets `survey` ⭐231 · 📅2026-08
 - 🟢 [awesome-molecular-diffusion-models](https://github.com/AzureLeon1/awesome-molecular-diffusion-models) — Active curated list of molecular diffusion model papers `paper-list` ⭐111 · 📅2026-04
-- 🟢 [Awesome-Knowledge-Graph-Reasoning](https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning) — Papers, code, and datasets on knowledge graph reasoning `paper-list` ⭐19 · 📅2025-11
+- 🟢 [Awesome-Knowledge-Graph-Reasoning](https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning) — Papers, code, and datasets on knowledge graph reasoning `paper-list` ⭐20 · 📅2025-11
 - 📑 [awesome-graph-self-supervised-learning](https://github.com/LirongWu/awesome-graph-self-supervised-learning) — List accompanying a TKDE paper (contrastive/generative/predictive) `survey` ⭐1.4k · 📅2024-08
-- 📑 [Awesome-GNN4TS](https://github.com/KimMeen/Awesome-GNN4TS) — Resources on GNNs for time-series analysis (TPAMI 2024) `survey` ⭐867 · 📅2024-08
+- 📑 [Awesome-GNN4TS](https://github.com/KimMeen/Awesome-GNN4TS) — Resources on GNNs for time-series analysis (TPAMI 2024) `survey` ⭐866 · 📅2024-08
 - 📑 [awesome-pretrain-on-molecules](https://github.com/junxia97/awesome-pretrain-on-molecules) — Paper list of molecular pretraining models (IJCAI 2023 survey) `survey` ⭐546 · 📅2023-06
 - 📑 [Generative_KG_Construction_Papers](https://github.com/zjunlp/Generative_KG_Construction_Papers) — Papers from a review on generative knowledge graph construction (EMNLP 2022) `survey` ⭐112 · 📅2023-07
 - 📑 [Awesome-Trustworthy-GNNs](https://github.com/Radical3-HeZhang/Awesome-Trustworthy-GNNs) — Trustworthy GNN survey (privacy/robustness/fairness/explainability) (Proc. IEEE 2024) `survey` ⭐97 · 📅2024-07
@@ -773,11 +773,11 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising](https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising) — Deep learning papers for search, recommendation, and advertising `paper-list` ⭐2.6k · 📅2026-11
 - 🟢 [Awesome-LLM-for-RecSys](https://github.com/CHIANGEL/Awesome-LLM-for-RecSys) — LLM-related recommender system papers (with a TOIS-accepted survey) `survey` ⭐1.6k · 📅2026-10
 - 🟢 [Awesome-LLM4RS-Papers](https://github.com/nancheng58/Awesome-LLM4RS-Papers) — Papers on LLM-enhanced recommender systems `paper-list` ⭐765 · 📅2026-11
-- 🟢 [Awesome-Cold-Start-Recommendation](https://github.com/YuanchenBei/Awesome-Cold-Start-Recommendation) — Resources on cold-start recommendation (with an LLM-era survey) `survey` ⭐294 · 📅2026-03
+- 🟢 [Awesome-Cold-Start-Recommendation](https://github.com/YuanchenBei/Awesome-Cold-Start-Recommendation) — Resources on cold-start recommendation (with an LLM-era survey) `survey` ⭐293 · 📅2026-03
 - 📑 [LLM4Rec-Awesome-Papers](https://github.com/WLiK/LLM4Rec-Awesome-Papers) — Papers and resources on recommender systems using LLMs (with survey) `survey` ⭐2.3k · 📅2025-03
 - 📑 [RecDebiasing](https://github.com/jiawei-chen/RecDebiasing) — Debiasing methods from the TOIS 2023 survey "Bias and Debias in Recommender System" `survey` ⭐469 · 📅2024-02
 - 📑 [Awesome-SSLRec-Papers](https://github.com/HKUDS/Awesome-SSLRec-Papers) — Companion to the ACM CSUR survey "Self-Supervised Learning for Recommendation" `survey` ⭐125 · 📅2024-08
-- 🔴 [Awesome-RSPapers](https://github.com/RUCAIBox/Awesome-RSPapers) — Comprehensive list of recommender system papers `paper-list` ⭐983 · 📅2022-10
+- 🔴 [Awesome-RSPapers](https://github.com/RUCAIBox/Awesome-RSPapers) — Comprehensive list of recommender system papers `paper-list` ⭐982 · 📅2022-10
 - 🔴 [CRSPapers](https://github.com/RUCAIBox/CRSPapers) — Paper list on conversational recommender systems (CRS) `paper-list` ⭐81 · 📅2022-11
 - 🔴 [Awesome-Sequence-Modeling-for-Recommendation](https://github.com/AiHubCN/Awesome-Sequence-Modeling-for-Recommendation) — Papers on sequential recommendation and sequence modeling `paper-list` ⭐38 · 📅2023-11
 - 🔴 [Awesome-Fairness-and-Diversity-Papers-in-Recommender-Systems](https://github.com/YuyingZhao/Awesome-Fairness-and-Diversity-Papers-in-Recommender-Systems) — Comprehensive organization of fairness and diversity research in recommender systems `paper-list` ⭐27 · 📅2023-06
@@ -787,7 +787,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [awesome-time-series-papers](https://github.com/TSCenter/awesome-time-series-papers) — Latest time-series papers and code from top AI conferences `paper-list` ⭐1.2k · 📅2026-11
 - 🟢 [Awesome_Imputation](https://github.com/WenjieDu/Awesome_Imputation) — Survey repository collecting papers and methods on time-series missing value imputation `survey` ⭐428 · 📅2026-08
 - 🟢 [awesome-time-series-forecasting](https://github.com/TongjiFinLab/awesome-time-series-forecasting) — Papers and code on time-series forecasting `paper-list` ⭐320 · 📅2026-10
-- 🟢 [Awesome-Anomaly-Detection-Foundation-Models](https://github.com/mala-lab/Awesome-Anomaly-Detection-Foundation-Models) — Papers on anomaly detection with foundation models `paper-list` ⭐227 · 📅2026-11
+- 🟢 [Awesome-Anomaly-Detection-Foundation-Models](https://github.com/mala-lab/Awesome-Anomaly-Detection-Foundation-Models) — Papers on anomaly detection with foundation models `paper-list` ⭐228 · 📅2026-11
 - 🟢 [awesome-multivariate-time-series-anomaly-detection-algorithms](https://github.com/lzz19980125/awesome-multivariate-time-series-anomaly-detection-algorithms) — Paper list on multivariate time-series anomaly detection `paper-list` ⭐82 · 📅2026-08
 - 📑 [time-series-transformers-review](https://github.com/qingsongedu/time-series-transformers-review) — Specialized review of Transformer resources for time series (papers/code/data) `survey` ⭐3k · 📅2024-08
 - 🟡 [awesome-TS-anomaly-detection](https://github.com/rob-med/awesome-TS-anomaly-detection) — List of tools and datasets for time-series anomaly detection `awesome` ⭐3.2k · 📅2024-10
@@ -799,18 +799,18 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 
 ## 🦾 AI Agents / LLM Agents
 
-- 🟢 [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — Large list of AI autonomous agents (projects/frameworks) `awesome` ⭐31k · 📅2026-08
-- 🟢 [LLMAgentPapers](https://github.com/zjunlp/LLMAgentPapers) — Must-read papers on LLM agents `paper-list` ⭐3.1k · 📅2026-11
+- 🟢 [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — Large list of AI autonomous agents (projects/frameworks) `awesome` ⭐31.1k · 📅2026-08
+- 🟢 [LLMAgentPapers](https://github.com/zjunlp/LLMAgentPapers) — Must-read papers on LLM agents `paper-list` ⭐3.2k · 📅2026-11
 - 🟢 [Awesome-Agent-Papers](https://github.com/luo-junyu/Awesome-Agent-Papers) — Papers from a survey on LLM agent methods, applications, and challenges `survey` ⭐2.9k · 📅2026-11
 - 🟢 [awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers) — AI agent research papers (engineering, memory, evaluation, workflows) `paper-list` ⭐1.9k · 📅2026-11
 - 🟢 [awesome-multi-agent-papers](https://github.com/kyegomez/awesome-multi-agent-papers) — Curated collection of multi-agent papers (Swarms team) `awesome` ⭐1.7k · 📅2026-11
 - 🟢 [awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) — Curated list of LLM agent frameworks `awesome` ⭐1.6k · 📅2026-11
 - 🟢 [Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI-Agents) — Collection of LLM-powered autonomous agents `awesome` ⭐1.3k · 📅2026-11
-- 🟢 [GUI-Agents-Paper-List](https://github.com/OSU-NLP-Group/GUI-Agents-Paper-List) — Curated list of GUI agent papers `paper-list` ⭐934 · 📅2026-11
-- 🟢 [Awesome-Memory-for-Agents](https://github.com/TsinghuaC3I/Awesome-Memory-for-Agents) — Papers on memory for language agents (user profiles, dialogue history) `paper-list` ⭐669 · 📅2026-11
-- 🟢 [awesome-computer-use](https://github.com/ranpox/awesome-computer-use) — Videos, blogs, papers, and projects on computer-use GUI agents `awesome` ⭐591 · 📅2026-04
-- 🟢 [Awesome-GraphMemory](https://github.com/DEEP-PolyU/Awesome-GraphMemory) — Surveys, papers, and benchmarks on graph-based agent memory `survey` ⭐367 · 📅2026-06
-- 🟢 [awesome-ui-agents](https://github.com/opendilab/awesome-ui-agents) — Continuously updated resources on UI agents across web/app/OS `awesome` ⭐321 · 📅2026-06
+- 🟢 [GUI-Agents-Paper-List](https://github.com/OSU-NLP-Group/GUI-Agents-Paper-List) — Curated list of GUI agent papers `paper-list` ⭐936 · 📅2026-11
+- 🟢 [Awesome-Memory-for-Agents](https://github.com/TsinghuaC3I/Awesome-Memory-for-Agents) — Papers on memory for language agents (user profiles, dialogue history) `paper-list` ⭐674 · 📅2026-11
+- 🟢 [awesome-computer-use](https://github.com/ranpox/awesome-computer-use) — Videos, blogs, papers, and projects on computer-use GUI agents `awesome` ⭐592 · 📅2026-04
+- 🟢 [Awesome-GraphMemory](https://github.com/DEEP-PolyU/Awesome-GraphMemory) — Surveys, papers, and benchmarks on graph-based agent memory `survey` ⭐369 · 📅2026-06
+- 🟢 [awesome-ui-agents](https://github.com/opendilab/awesome-ui-agents) — Continuously updated resources on UI agents across web/app/OS `awesome` ⭐322 · 📅2026-06
 - 📑 [LLM-Agent-Paper-List](https://github.com/WooooDyy/LLM-Agent-Paper-List) — Paper list for the 86-page survey "The Rise and Potential of LLM Based Agents" `survey` ⭐8.3k · 📅2025-09
 - 🟡 [LLM-Agents-Papers](https://github.com/AGI-Edgerunners/LLM-Agents-Papers) — List of papers on LLM-based agents `paper-list` ⭐2.4k · 📅2025-07
 - 🟡 [awesome-llm-powered-agent](https://github.com/hyp1231/awesome-llm-powered-agent) — Papers, repos, and blogs on LLM-powered agents `awesome` ⭐2.3k · 📅2025-04
@@ -823,35 +823,35 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 ## 🔬 Medical AI / AI for Science
 
 - 🟢 [awesome-ai-for-science](https://github.com/ai4s-research/awesome-ai-for-science) — AI tools and papers accelerating scientific discovery (physics, chemistry, biology, materials) `awesome` ⭐2.1k · 📅2026-11
-- 🟢 [MedLLMsPracticalGuide](https://github.com/AI-in-Health/MedLLMsPracticalGuide) — Practical guide to medical LLMs (published in Nature Reviews Bioengineering) `survey` ⭐2.1k · 📅2026-11
+- 🟢 [MedLLMsPracticalGuide](https://github.com/AI-in-Health/MedLLMsPracticalGuide) — Practical guide to medical LLMs (published in Nature Reviews Bioengineering) `survey` ⭐2k · 📅2026-11
 - 🟢 [awesome-image-registration](https://github.com/Awesome-Image-Registration-Organization/awesome-image-registration) — Books, papers, and toolboxes across image registration `awesome` ⭐1.6k · 📅2026-10
 - 🟢 [MICCAI-OpenSourcePapers](https://github.com/JunMa11/MICCAI-OpenSourcePapers) — MICCAI 2019-2023 open-source papers organized in a table with code links `paper-list` ⭐1.3k · 📅2026-09
 - 🟢 [awesome-multimodal-in-medical-imaging](https://github.com/richard-peng-xia/awesome-multimodal-in-medical-imaging) — Resources on multimodal learning applied to medical imaging `awesome` ⭐986 · 📅2026-11
-- 🟢 [awesome-foundation-model-single-cell-papers](https://github.com/OmicsML/awesome-foundation-model-single-cell-papers) — Paper list specialized in single-cell foundation models `paper-list` ⭐609 · 📅2026-11
+- 🟢 [awesome-foundation-model-single-cell-papers](https://github.com/OmicsML/awesome-foundation-model-single-cell-papers) — Paper list specialized in single-cell foundation models `paper-list` ⭐611 · 📅2026-11
 - 🟢 [Awesome-Healthcare-Foundation-Models](https://github.com/Jianing-Qiu/Awesome-Healthcare-Foundation-Models) — Paper collection on healthcare foundation models `paper-list` ⭐525 · 📅2026-04
-- 🟢 [Awesome-Radiology-Report-Generation](https://github.com/mk-runner/Awesome-Radiology-Report-Generation) — Very active papers, datasets, and tools on radiology report generation `paper-list` ⭐503 · 📅2026-11
+- 🟢 [Awesome-Radiology-Report-Generation](https://github.com/mk-runner/Awesome-Radiology-Report-Generation) — Very active papers, datasets, and tools on radiology report generation `paper-list` ⭐505 · 📅2026-11
 - 🟢 [awesome-AI4MolConformation-MD](https://github.com/AspirinCode/awesome-AI4MolConformation-MD) — Papers on molecular conformation and molecular dynamics via generative AI/deep learning `paper-list` ⭐310 · 📅2026-11
 - 🟢 [Awesome-Earth-Artificial-Intelligence](https://github.com/ESIPFed/Awesome-Earth-Artificial-Intelligence) — Tutorials, software, datasets, and papers on Earth science AI `awesome` ⭐255 · 📅2026-10
 - 🟢 [awesome-mmps](https://github.com/willxxy/awesome-mmps) — Active resources and datasets on physiological signals (EEG/ECG/EMG) × machine learning `awesome` ⭐169 · 📅2026-10
-- 🟢 [awesome-drug-discovery](https://github.com/yboulaamane/awesome-drug-discovery) — Curated resource list focused on computational drug discovery methods `awesome` ⭐160 · 📅2026-11
+- 🟢 [awesome-drug-discovery](https://github.com/yboulaamane/awesome-drug-discovery) — Curated resource list focused on computational drug discovery methods `awesome` ⭐162 · 📅2026-11
 - 🟢 [awesome-pathology](https://github.com/open-pathology/awesome-pathology) — Resources on digital/computational pathology (self-supervised learning, feature extraction, datasets) `awesome` ⭐140 · 📅2026-02
 - 🟢 [SurvivalAnalysisPapers](https://github.com/shi-ang/SurvivalAnalysisPapers) — Active papers and resources on survival analysis organized by category `paper-list` ⭐101 · 📅2026-07
-- 🟢 [Awesome-DL-for-Medical-Imaging-Segmentation](https://github.com/faresbougourzi/Awesome-DL-for-Medical-Imaging-Segmentation) — Deep learning papers on medical image segmentation `paper-list` ⭐69 · 📅2026-07
+- 🟢 [Awesome-DL-for-Medical-Imaging-Segmentation](https://github.com/faresbougourzi/Awesome-DL-for-Medical-Imaging-Segmentation) — Deep learning papers on medical image segmentation `paper-list` ⭐69 · 📅2026-11
 - 🟢 [awesome-bci-reviews](https://github.com/okbalefthanded/awesome-bci-reviews) — Active peer-reviewed BCI reviews and surveys organized chronologically `survey` ⭐52 · 📅2026-10
 - 🟢 [Awesome-MICCAI-2026](https://github.com/ambicuity/Awesome-MICCAI-2026) — MICCAI 2026 papers auto-collected from arXiv, bot-updated daily, classified by area `paper-list` ⭐49 · 📅2026-09
 - 🟢 [AwesomeWSI](https://github.com/BearCleverProud/AwesomeWSI) — Active comprehensive collection of WSI analysis and pathology foundation models (IJCAI 2025 survey) `survey` ⭐41 · 📅2026-07
 - 🟢 [Awesome-AI-Agents-Medicine](https://github.com/AIM-Research-Lab/Awesome-AI-Agents-Medicine) — Latest surveys on agentic AI for medicine `paper-list` ⭐30 · 📅2026-03
-- 🟢 [Awesome-Generative-Models-in-Pathology](https://github.com/yuanzhang7/Awesome-Generative-Models-in-Pathology) — Survey of 150+ papers on generative models in pathology (synthesis, report generation, cross-modal) `survey` ⭐30 · 📅2026-07
+- 🟢 [Awesome-Generative-Models-in-Pathology](https://github.com/yuanzhang7/Awesome-Generative-Models-in-Pathology) — Survey of 150+ papers on generative models in pathology (synthesis, report generation, cross-modal) `survey` ⭐30 · 📅2026-11
 - 📑 [Awesome-Foundation-Models-in-Medical-Imaging](https://github.com/xmindflow/Awesome-Foundation-Models-in-Medical-Imaging) — Curated list of vision/language foundation models for medical imaging `survey` ⭐307 · 📅2024-06
-- 📑 [Awesome-Foundation-Models-for-Weather-and-Climate](https://github.com/shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate) — Comprehensive survey of foundation models for weather/climate data understanding `survey` ⭐300 · 📅2025-02
-- 📑 [Awesome-Foundation-Models-for-Advancing-Healthcare](https://github.com/YutingHe-list/Awesome-Foundation-Models-for-Advancing-Healthcare) — Comprehensive review of healthcare foundation models (HFM): challenges, opportunities, outlook `survey` ⭐255 · 📅2024-12
+- 📑 [Awesome-Foundation-Models-for-Weather-and-Climate](https://github.com/shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate) — Comprehensive survey of foundation models for weather/climate data understanding `survey` ⭐301 · 📅2025-02
+- 📑 [Awesome-Foundation-Models-for-Advancing-Healthcare](https://github.com/YutingHe-list/Awesome-Foundation-Models-for-Advancing-Healthcare) — Comprehensive review of healthcare foundation models (HFM): challenges, opportunities, outlook `survey` ⭐254 · 📅2024-12
 - 📑 [DL-ECG-Review](https://github.com/hsd1503/DL-ECG-Review) — Review of deep learning methods for ECG with paper summary tables `survey` ⭐252 · 📅2020-10
 - 📑 [Awesome-Active-Learning-for-Medical-Image-Analysis](https://github.com/LightersWang/Awesome-Active-Learning-for-Medical-Image-Analysis) — Survey papers and code on active learning for medical image analysis `survey` ⭐135 · 📅2025-06
 - 📑 [MedImgReg_Survey](https://github.com/JHU-MedImage-Reg/MedImgReg_Survey) — Papers on learning-based medical image registration plus loss/metric implementations `survey` ⭐124 · 📅2025-05
 - 🟡 [awesome-deep-learning-single-cell-papers](https://github.com/OmicsML/awesome-deep-learning-single-cell-papers) — Latest single-cell analysis × deep learning papers organized into 30+ tasks `paper-list` ⭐866 · 📅2025-04
 - 🟡 [awesome-protein-representation-learning](https://github.com/LirongWu/awesome-protein-representation-learning) — Papers on protein representation learning (including AlphaFold) `paper-list` ⭐683 · 📅2024-11
 - 🟡 [Awesome-Medical-Large-Language-Models](https://github.com/burglarhobbit/Awesome-Medical-Large-Language-Models) — Curated collection of LLM papers in the medical/healthcare domain `paper-list` ⭐393 · 📅2025-05
-- 🟡 [Awesome-LWMs](https://github.com/jaychempan/Awesome-LWMs) — Collection of Large Weather Models (LWMs) (AI4Earth) `awesome` ⭐380 · 📅2025-06
+- 🟡 [Awesome-LWMs](https://github.com/jaychempan/Awesome-LWMs) — Collection of Large Weather Models (LWMs) (AI4Earth) `awesome` ⭐381 · 📅2025-06
 - 🟡 [awesome-AI-based-protein-design](https://github.com/opendilab/awesome-AI-based-protein-design) — Research papers on AI-based protein design `paper-list` ⭐319 · 📅2024-05
 - 🟡 [Awesome-AI4BCI](https://github.com/Deepak-Mewada/Awesome-AI4BCI) — Resources on deep learning models for brain signal encoding/decoding `paper-list` ⭐19 · 📅2025-09
 - 🔴 [awesome-ehr-deeplearning](https://github.com/hurcy/awesome-ehr-deeplearning) — Papers on EHR mining, machine learning, and deep learning `awesome` ⭐432 · 📅2022-10
@@ -873,19 +873,19 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟢 [Awesome-Remote-Sensing-Foundation-Models](https://github.com/Jack-bo1220/Awesome-Remote-Sensing-Foundation-Models) — Active coverage of RSFM papers, datasets, benchmarks, and pretrained weights `paper-list` ⭐2k · 📅2026-05
 - 🟢 [awesome-agriculture](https://github.com/brycejohnston/awesome-agriculture) — Classic list of OSS tech for agriculture/farming/horticulture (ML, GIS, remote sensing, robotics) `awesome` ⭐1.9k · 📅2026-11
 - 🟢 [awesome-search](https://github.com/frutik/awesome-search) — Covers e-commerce search plus semantic search, LTR, query understanding, and search quality `awesome` ⭐1.6k · 📅2026-11
-- 🟢 [best-of-atomistic-machine-learning](https://github.com/JuDFTteam/best-of-atomistic-machine-learning) — Active scored ranking of ~510 atomistic machine learning projects `awesome` ⭐738 · 📅2026-11
-- 🟢 [Awesome-Scientific-Language-Models](https://github.com/yuz9yuz/Awesome-Scientific-Language-Models) — Comprehensive survey of domain pretrained models across math, physics, chemistry, materials, biology, geoscience `survey` ⭐667 · 📅2026-09
-- 🟢 [awesome-materials-informatics](https://github.com/tilde-lab/awesome-materials-informatics) — Collection of materials informatics efforts in modern materials science `awesome` ⭐535 · 📅2026-03
+- 🟢 [best-of-atomistic-machine-learning](https://github.com/JuDFTteam/best-of-atomistic-machine-learning) — Active scored ranking of ~510 atomistic machine learning projects `awesome` ⭐739 · 📅2026-11
+- 🟢 [Awesome-Scientific-Language-Models](https://github.com/yuz9yuz/Awesome-Scientific-Language-Models) — Comprehensive survey of domain pretrained models across math, physics, chemistry, materials, biology, geoscience `survey` ⭐670 · 📅2026-09
+- 🟢 [awesome-materials-informatics](https://github.com/tilde-lab/awesome-materials-informatics) — Collection of materials informatics efforts in modern materials science `awesome` ⭐536 · 📅2026-11
 - 🟢 [awesome-digital-humanities](https://github.com/dh-tech/awesome-digital-humanities) — Software for quantitative/computational methods for humanists (NLP, topic models, text analysis) `awesome` ⭐437 · 📅2026-11
-- 🟢 [AwesomeLLM4SE](https://github.com/iSEngLab/AwesomeLLM4SE) — LLM papers across all software engineering areas: requirements, development, testing, maintenance `survey` ⭐350 · 📅2026-04
+- 🟢 [AwesomeLLM4SE](https://github.com/iSEngLab/AwesomeLLM4SE) — LLM papers across all software engineering areas: requirements, development, testing, maintenance `survey` ⭐351 · 📅2026-04
 - 🟢 [awesome-ai-llm4education](https://github.com/GeminiLight/awesome-ai-llm4education) — Collection of educational AI/LLM papers from top venues `paper-list` ⭐225 · 📅2026-10
-- 🟢 [awesome-pinns](https://github.com/AI-in-Transportation-Lab/awesome-pinns) — Curated libraries, papers, and tutorials on PINNs/physics-informed ML `awesome` ⭐149 · 📅2026-11
+- 🟢 [awesome-pinns](https://github.com/AI-in-Transportation-Lab/awesome-pinns) — Curated libraries, papers, and tutorials on PINNs/physics-informed ML `awesome` ⭐150 · 📅2026-11
 - 🟢 [PINN_Paper_List](https://github.com/Event-AHU/PINN_Paper_List) — Paper list on physics-informed neural networks (PINN) `paper-list` ⭐102 · 📅2026-10
-- 📑 [FinLLMs](https://github.com/adlnlp/FinLLMs) — Related research, benchmarks, and datasets for the paper "Large Language Models in Finance" `survey` ⭐390 · 📅2025-04
+- 📑 [FinLLMs](https://github.com/adlnlp/FinLLMs) — Related research, benchmarks, and datasets for the paper "Large Language Models in Finance" `survey` ⭐392 · 📅2025-04
 - 📑 [DL4TP](https://github.com/zhaoyu-li/DL4TP) — Survey of deep learning for theorem proving, classified by autoformalization, proof search, etc. `survey` ⭐231 · 📅2025-05
 - 📑 [awesome-RSFMs](https://github.com/xiaoaoran/awesome-RSFMs) — Official repo for the survey "Foundation Models for Remote Sensing and Earth Observation" `survey` ⭐53 · 📅2024-11
 - 🟡 [Awesome-Quant-Machine-Learning-Trading](https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading) — Resources on quant/algorithmic trading with an emphasis on machine learning `awesome` ⭐4.2k · 📅2025-05
-- 🟡 [awesome-legal-nlp](https://github.com/maastrichtlawtech/awesome-legal-nlp) — LegalNLP resources (judgment prediction, contract classification, case retrieval, legal QA) `awesome` ⭐348 · 📅2025-10
+- 🟡 [awesome-legal-nlp](https://github.com/maastrichtlawtech/awesome-legal-nlp) — LegalNLP resources (judgment prediction, contract classification, case retrieval, legal QA) `awesome` ⭐349 · 📅2025-10
 - 🟡 [awesome-ai4lam](https://github.com/AI4LAM/awesome-ai4lam) — AI projects, cases, and resources for libraries/archives/museums (GLAM/LAM) (run by AI4LAM) `awesome` ⭐195 · 📅2024-06
 - 🟡 [Awesome-LLM4Math](https://github.com/tongyx361/Awesome-LLM4Math) — High-quality curated list of LLM math reasoning (training data, SFT, RL, benchmarks) `paper-list` ⭐160 · 📅2024-07
 - 🟡 [Awesome-Education-LLM](https://github.com/Geralt-Targaryen/Awesome-Education-LLM) — Organized LLM research/applications for education (teaching support, question generation, auto-grading) `paper-list` ⭐80 · 📅2024-09
@@ -894,9 +894,9 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🔴 [PINNpapers](https://github.com/idrl-lab/PINNpapers) — Must-read PINN papers organized by parallelization, acceleration, transfer learning, UQ, applications `paper-list` ⭐1.6k · 📅2023-12
 - 🔴 [LLM4SoftwareTesting](https://github.com/LLM-Testing/LLM4SoftwareTesting) — Papers on test generation and test completion using LLMs `paper-list` ⭐532 · 📅2024-01
 - 🔴 [Awesome-LegalAI-Resources](https://github.com/CSHaitao/Awesome-LegalAI-Resources) — Aggregated corpora, benchmarks, and QA/summarization datasets for judicial AI `awesome` ⭐320 · 📅2023-07
-- 🔴 [awesome-ai4eda](https://github.com/Thinklab-SJTU/awesome-ai4eda) — Papers on AI applied to electronic design automation (EDA, chip design) `paper-list` ⭐216 · 📅2023-12
+- 🔴 [awesome-ai4eda](https://github.com/Thinklab-SJTU/awesome-ai4eda) — Papers on AI applied to electronic design automation (EDA, chip design) `paper-list` ⭐218 · 📅2023-12
 - 🔴 [awesome-program](https://github.com/shaohua0116/awesome-program) — Papers on program synthesis, induction, execution, repair, and programmatic RL `paper-list` ⭐170 · 📅2021-10
-- 🔴 [Awesome-Precision-Agriculture](https://github.com/px39n/Awesome-Precision-Agriculture) — Papers on yield prediction, crop detection, weed detection via UAVs and deep learning `paper-list` ⭐147 · 📅2020-09
+- 🔴 [Awesome-Precision-Agriculture](https://github.com/px39n/Awesome-Precision-Agriculture) — Papers on yield prediction, crop detection, weed detection via UAVs and deep learning `paper-list` ⭐148 · 📅2020-09
 - 🔴 [awesome-ai4chem](https://github.com/sherrylixuecheng/awesome-ai4chem) — Curation of AI papers for chemistry `paper-list` ⭐49 · 📅2023-05
 - 🔴 [Awesome-Sports-Analytics](https://github.com/wywyWang/Awesome-Sports-Analytics) — Papers and code on sports analytics (soccer, basketball, badminton, etc.) `paper-list` ⭐23 · 📅2023-03
 
@@ -912,10 +912,10 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🟡 [awesome-knowledge-driven-AD](https://github.com/PJLab-ADG/awesome-knowledge-driven-AD) — Curated papers on knowledge-driven autonomous driving `paper-list` ⭐501 · 📅2024-06
 - 🟡 [Awesome-Autonomous-Driving](https://github.com/PeterJaq/Awesome-Autonomous-Driving) — Broad list across autonomous driving `awesome` ⭐357 · 📅2024-08
 - 🟡 [Awesome-occupancy-perception](https://github.com/autodriving-heart/Awesome-occupancy-perception) — Collection of occupancy perception papers `paper-list` ⭐310 · 📅2024-08
-- 🟡 [CVPR-2024-Papers-Autonomous-Driving](https://github.com/autodriving-heart/CVPR-2024-Papers-Autonomous-Driving) — Paper list of CVPR 2024 autonomous driving papers `paper-list` ⭐258 · 📅2024-08
-- 🟡 [CVPR2025-Papers-about-Autonomous-Driving-and-Embodied-AI](https://github.com/autodriving-heart/CVPR2025-Papers-about-Autonomous-Driving-and-Embodied-AI) — Paper list of CVPR 2025 autonomous driving and embodied AI papers `paper-list` ⭐35 · 📅2025-04
-- 🔴 [Awesome-Occupancy-Prediction-Autonomous-Driving](https://github.com/chaytonmin/Awesome-Occupancy-Prediction-Autonomous-Driving) — Papers on multi-camera semantic occupancy prediction (Occ3D, etc.) `paper-list` ⭐269 · 📅2023-07
-- 🔴 [awesome-driving-behavior-prediction](https://github.com/opendilab/awesome-driving-behavior-prediction) — Research papers on driving behavior prediction `paper-list` ⭐84 · 📅2022-12
+- 🟡 [CVPR-2024-Papers-Autonomous-Driving](https://github.com/autodriving-heart/CVPR-2024-Papers-Autonomous-Driving) — Paper list of CVPR 2024 autonomous driving papers `paper-list` ⭐257 · 📅2024-08
+- 🟡 [CVPR2025-Papers-about-Autonomous-Driving-and-Embodied-AI](https://github.com/autodriving-heart/CVPR2025-Papers-about-Autonomous-Driving-and-Embodied-AI) — Paper list of CVPR 2025 autonomous driving and embodied AI papers `paper-list` ⭐37 · 📅2025-04
+- 🔴 [Awesome-Occupancy-Prediction-Autonomous-Driving](https://github.com/chaytonmin/Awesome-Occupancy-Prediction-Autonomous-Driving) — Papers on multi-camera semantic occupancy prediction (Occ3D, etc.) `paper-list` ⭐270 · 📅2023-07
+- 🔴 [awesome-driving-behavior-prediction](https://github.com/opendilab/awesome-driving-behavior-prediction) — Research papers on driving behavior prediction `paper-list` ⭐83 · 📅2022-12
 - 🔴 [Awesome-BEV-Perception](https://github.com/autodriving-heart/Awesome-BEV-Perception) — Curated collection of BEV perception papers `paper-list` ⭐34 · 📅2023-06
 - 🔴 [Awesome-Trajectory-Prediction](https://github.com/autodriving-heart/Awesome-Trajectory-Prediction) — Collection of trajectory prediction papers `paper-list` ⭐28 · 📅2023-06
 - 🔴 [Awesome-4D-Radar](https://github.com/autodriving-heart/Awesome-4D-Radar) — Papers and resources on 4D radar perception `paper-list` ⭐12 · 📅2024-02
@@ -924,22 +924,22 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 ## 🛡️ AI Safety / Alignment / Interpretability
 
 - 🟢 [awesome-machine-learning-interpretability](https://github.com/jphall663/awesome-machine-learning-interpretability) — Comprehensive resources on responsible ML and interpretability `awesome` ⭐4.1k · 📅2026-06
-- 🟢 [Awesome-Jailbreak-on-LLMs](https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs) — Very active papers, code, datasets, and evaluations on LLM jailbreak methods `paper-list` ⭐2k · 📅2026-11
+- 🟢 [Awesome-Jailbreak-on-LLMs](https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs) — Very active papers, code, datasets, and evaluations on LLM jailbreak methods `paper-list` ⭐2.1k · 📅2026-11
 - 🟢 [Awesome-LLM-Safety](https://github.com/ydyjya/Awesome-LLM-Safety) — Papers, articles, datasets, and benchmarks on LLM safety `awesome` ⭐1.9k · 📅2026-07
 - 🟢 [awesome-fraud-detection-papers](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers) — Classic list of fraud detection data mining papers (ICDM/KDD/SDM, etc.) `paper-list` ⭐1.8k · 📅2026-01
-- 🟢 [Awesome-explainable-AI](https://github.com/wangyongjie-ntu/Awesome-explainable-AI) — Research resources on explainable AI/ML `paper-list` ⭐1.7k · 📅2026-08
-- 🟢 [awesome-machine-unlearning](https://github.com/tamlhp/awesome-machine-unlearning) — Official list for a machine unlearning survey, covering methods, datasets, and metrics `awesome` ⭐978 · 📅2026-08
+- 🟢 [Awesome-explainable-AI](https://github.com/wangyongjie-ntu/Awesome-explainable-AI) — Research resources on explainable AI/ML `paper-list` ⭐1.7k · 📅2026-11
+- 🟢 [awesome-machine-unlearning](https://github.com/tamlhp/awesome-machine-unlearning) — Official list for a machine unlearning survey, covering methods, datasets, and metrics `awesome` ⭐979 · 📅2026-08
 - 🟢 [awesome-llm-unlearning](https://github.com/chrisliu298/awesome-llm-unlearning) — Papers, surveys, and benchmarks on machine unlearning for LLMs `paper-list` ⭐640 · 📅2026-10
 - 🟢 [awesome-trustworthy-deep-learning](https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning) — Trustworthiness papers (OOD generalization, adversarial examples, backdoors, etc.), updated daily `paper-list` ⭐394 · 📅2026-11
-- 🟢 [membership-inference-machine-learning-literature](https://github.com/HongshengHu/membership-inference-machine-learning-literature) — Literature specialized in membership inference attacks `paper-list` ⭐376 · 📅2026-10
+- 🟢 [membership-inference-machine-learning-literature](https://github.com/HongshengHu/membership-inference-machine-learning-literature) — Literature specialized in membership inference attacks `paper-list` ⭐377 · 📅2026-10
 - 🟢 [Awesome-AI-for-cybersecurity](https://github.com/Billy1900/Awesome-AI-for-cybersecurity) — AI list covering network intrusion detection, anti-malware, WAF, and fraud prevention `awesome` ⭐279 · 📅2026-11
-- 🟢 [Awesome-Backdoor-Research](https://github.com/zihao-ai/Awesome-Backdoor-Research) — Active papers organizing backdoor attacks and defenses by attack type and defense stage `paper-list` ⭐249 · 📅2026-11
+- 🟢 [Awesome-Backdoor-Research](https://github.com/zihao-ai/Awesome-Backdoor-Research) — Active papers organizing backdoor attacks and defenses by attack type and defense stage `paper-list` ⭐251 · 📅2026-11
 - 🟢 [Awesome-model-inversion-attack](https://github.com/AndrewZhou924/Awesome-model-inversion-attack) — Official list for a model inversion attack survey, organized by CV/graph/NLP `paper-list` ⭐225 · 📅2026-08
 - 🟢 [Awesome-LMMs-Mechanistic-Interpretability](https://github.com/itsqyh/Awesome-LMMs-Mechanistic-Interpretability) — Active resources on mechanistic interpretability of large multimodal models' internal representations `survey` ⭐224 · 📅2026-11
 - 🟢 [Awesome-GenAI-Unlearning](https://github.com/franciscoliu/Awesome-GenAI-Unlearning) — Generative AI unlearning papers organized by modality and use case `paper-list` ⭐188 · 📅2026-04
 - 🟢 [OpenRedTeaming](https://github.com/Libr-AI/OpenRedTeaming) — Collection of LLM/multimodal red-teaming papers (30+ method implementations) `paper-list` ⭐185 · 📅2026-07
 - 🟢 [awesome-mechanistic-interpretability](https://github.com/AI-in-Transportation-Lab/awesome-mechanistic-interpretability) — Resources on mechanistic interpretability—reverse-engineering neural nets into understandable components `awesome` ⭐180 · 📅2026-11
-- 🟢 [Awesome-GenAI-Watermarking](https://github.com/and-mill/Awesome-GenAI-Watermarking) — Active organization of watermarking methods for generative AI by image/audio/text `awesome` ⭐150 · 📅2026-11
+- 🟢 [Awesome-GenAI-Watermarking](https://github.com/and-mill/Awesome-GenAI-Watermarking) — Active organization of watermarking methods for generative AI by image/audio/text `awesome` ⭐151 · 📅2026-11
 - 🟢 [awesome-fraud-detection](https://github.com/AI4Risk/awesome-fraud-detection) — Active papers and code on GNN-based financial fraud detection (with survey) `paper-list` ⭐53 · 📅2026-11
 - 📑 [Awesome-LLM-Safety-Papers](https://github.com/tjunlp-lab/Awesome-LLM-Safety-Papers) — Survey paper list on LLM safety `survey` ⭐58 · 📅2024-12
 - 🟡 [awesome-ml-for-cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity) — Classic list of tools, papers, and materials using ML for malware/intrusion detection `awesome` ⭐9.6k · 📅2024-08
@@ -955,7 +955,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🔴 [awesome-fairness-in-ai](https://github.com/datamllab/awesome-fairness-in-ai) — Curated collection of resources on fairness in AI `awesome` ⭐341 · 📅2023-09
 - 🔴 [awesome-xai](https://github.com/altamiracorp/awesome-xai) — Papers and resources on explainable AI (XAI) and interpretable ML `awesome` ⭐200 · 📅2021-05
 - 🔴 [awesome-ai-alignment](https://github.com/dit7ya/awesome-ai-alignment) — Curated list of resources on AI alignment research `awesome` ⭐83 · 📅2023-07
-- 🔴 [awesome-ai-safety](https://github.com/hari-sikchi/awesome-ai-safety) — List of papers, projects, and communities on AI safety `awesome` ⭐76 · 📅2020-02
+- 🔴 [awesome-ai-safety](https://github.com/hari-sikchi/awesome-ai-safety) — List of papers, projects, and communities on AI safety `awesome` ⭐77 · 📅2020-02
 - 🔴 [awesome-ml-fairness](https://github.com/brandeis-machine-learning/awesome-ml-fairness) — Papers and resources on fairness in machine learning `paper-list` ⭐74 · 📅2023-05
 - 🔴 [awesome-data-poisoning](https://github.com/ch-shin/awesome-data-poisoning) — Papers on data poisoning attacks and defenses from top conferences `awesome` ⭐28 · 📅2022-09
 - 🔴 [Constitutional-AI-awesome-papers](https://github.com/minbeomkim/Constitutional-AI-awesome-papers) — Paper list on Constitutional AI and AI under ethical guidelines `paper-list` ⭐13 · 📅2024-03
@@ -965,19 +965,19 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 
 - 🟢 [awesome-artificial-intelligence-regulation](https://github.com/EthicalML/awesome-artificial-intelligence-regulation) — Coverage of AI regulations, guidelines, ethics, and standards by region/country `awesome` ⭐1.5k · 📅2026-11
 - 🟢 [awesome-computational-social-science](https://github.com/gesiscss/awesome-computational-social-science) — Comprehensive list of computational social science books, courses, and OSS resources (GESIS) `awesome` ⭐967 · 📅2026-10
-- 🟢 [Awesome-LLM-in-Social-Science](https://github.com/ValueByte-AI/Awesome-LLM-in-Social-Science) — Papers applying LLMs to social science `paper-list` ⭐652 · 📅2026-11
+- 🟢 [Awesome-LLM-in-Social-Science](https://github.com/ValueByte-AI/Awesome-LLM-in-Social-Science) — Papers applying LLMs to social science `paper-list` ⭐653 · 📅2026-11
 - 🟢 [AwesomeResponsibleAI](https://github.com/AthenaCore/AwesomeResponsibleAI) — Responsible AI research, books, regulations, maturity models, and tools across 17 areas `awesome` ⭐158 · 📅2026-11
-- 🟢 [Awesome-LLM-Psychometrics](https://github.com/ValueByte-AI/Awesome-LLM-Psychometrics) — Papers on LLM personality, values, theory of mind, and cognition from a psychometrics view `survey` ⭐144 · 📅2026-11
+- 🟢 [Awesome-LLM-Psychometrics](https://github.com/ValueByte-AI/Awesome-LLM-Psychometrics) — Papers on LLM personality, values, theory of mind, and cognition from a psychometrics view `survey` ⭐146 · 📅2026-11
 - 🔴 [NLP4SocialGood_Papers](https://github.com/zhijing-jin/NLP4SocialGood_Papers) — Reading list of NLP for social good papers (lifesaving, QoL, fairness, etc.) `paper-list` ⭐312 · 📅2023-09
-- 🔴 [awesome-HAI](https://github.com/bwang514/awesome-HAI) — Academic resources on human-AI interaction design from an HCI perspective `awesome` ⭐297 · 📅2021-05
+- 🔴 [awesome-HAI](https://github.com/bwang514/awesome-HAI) — Academic resources on human-AI interaction design from an HCI perspective `awesome` ⭐298 · 📅2021-05
 
 ## ⚡ Efficiency (Compression/Quantization/NAS/AutoML)
 
 - 🟢 [Awesome-Model-Quantization](https://github.com/AI-Efficiency/Awesome-Model-Quantization) — List of papers, code, and docs on model quantization `paper-list` ⭐2.5k · 📅2026-11
 - 🟢 [Awesome-LLM-Compression](https://github.com/HuangOwen/Awesome-LLM-Compression) — Papers and tools on LLM compression (quantization, pruning, distillation) `awesome` ⭐1.9k · 📅2026-11
 - 🟢 [tinyml-papers-and-projects](https://github.com/gigwegbe/tinyml-papers-and-projects) — Actively updated papers and projects on TinyML `paper-list` ⭐1k · 📅2025-12
-- 🟢 [awesome-AutoML](https://github.com/windmaple/awesome-AutoML) — Curated list on AutoML `awesome` ⭐946 · 📅2026-03
-- 🟢 [awesome-edge-machine-learning](https://github.com/Bisonai/awesome-edge-machine-learning) — Papers, inference engines, challenges, and books on edge machine learning `awesome` ⭐281 · 📅2026-10
+- 🟢 [awesome-AutoML](https://github.com/windmaple/awesome-AutoML) — Curated list on AutoML `awesome` ⭐946 · 📅2026-11
+- 🟢 [awesome-edge-machine-learning](https://github.com/Bisonai/awesome-edge-machine-learning) — Papers, inference engines, challenges, and books on edge machine learning `awesome` ⭐280 · 📅2026-10
 - 🟢 [awesome-ai-efficiency](https://github.com/PrunaAI/awesome-ai-efficiency) — List of methods to accelerate, shrink, and reduce energy use of AI models `awesome` ⭐240 · 📅2026-10
 - 🟢 [Awesome-On-Device-AI-Systems](https://github.com/jeho-lee/Awesome-On-Device-AI-Systems) — Active resources on on-device AI systems (inference engines/benchmarks/papers) `awesome` ⭐195 · 📅2026-11
 - 🟢 [awesome-green-ai](https://github.com/samuelrince/awesome-green-ai) — Classic list of Green AI tools/papers for assessing and reducing AI's environmental impact `awesome` ⭐116 · 📅2026-05
@@ -988,7 +988,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 🔴 [deep-learning-model-convertor](https://github.com/ysh329/deep-learning-model-convertor) — List of model conversion tools between different deep learning frameworks `awesome` ⭐3.2k · 📅2023-06
 - 🔴 [Awesome-Knowledge-Distillation](https://github.com/FLHonker/Awesome-Knowledge-Distillation) — Knowledge distillation papers classified (2014-2021) `paper-list` ⭐2.7k · 📅2023-05
 - 🔴 [Awesome-AutoDL](https://github.com/D-X-Y/Awesome-AutoDL) — Resources and detailed analysis on Automated Deep Learning (AutoDL) `awesome` ⭐2.4k · 📅2022-09
-- 🔴 [awesome-emdl](https://github.com/csarron/awesome-emdl) — Papers, libraries, and tools on embedded/mobile deep learning `awesome` ⭐768 · 📅2023-03
+- 🔴 [awesome-emdl](https://github.com/csarron/awesome-emdl) — Papers, libraries, and tools on embedded/mobile deep learning `awesome` ⭐767 · 📅2023-03
 - 🔴 [awesome-nas-papers](https://github.com/jackguagua/awesome-nas-papers) — Aggregated list of Neural Architecture Search papers `paper-list` ⭐404 · 📅2024-01
 - 🔴 [awesome-transformer-search](https://github.com/automl/awesome-transformer-search) — List of resources combining Transformers and NAS `awesome` ⭐269 · 📅2023-06
 - 🔴 [awesome-model-compression](https://github.com/ChanChiChoi/awesome-model-compression) — Model compression papers (structure, distillation, binarization, quantization, pruning) `paper-list` ⭐166 · 📅2023-02
@@ -999,8 +999,8 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 
 ## 🔐 Federated Learning / Privacy
 
-- 🟢 [Awesome-ML-SP-Papers](https://github.com/gnipping/Awesome-ML-SP-Papers) — ML Security & Privacy papers from the top 4 security conferences `paper-list` ⭐369 · 📅2025-11
-- 🟡 [Awesome-Differential-Privacy-and-Meachine-Learning](https://github.com/JeffffffFu/Awesome-Differential-Privacy-and-Meachine-Learning) — Papers and implementations on federated learning/ML with differential privacy `paper-list` ⭐385 · 📅2025-09
+- 🟢 [Awesome-ML-SP-Papers](https://github.com/gnipping/Awesome-ML-SP-Papers) — ML Security & Privacy papers from the top 4 security conferences `paper-list` ⭐370 · 📅2025-11
+- 🟡 [Awesome-Differential-Privacy-and-Meachine-Learning](https://github.com/JeffffffFu/Awesome-Differential-Privacy-and-Meachine-Learning) — Papers and implementations on federated learning/ML with differential privacy `paper-list` ⭐384 · 📅2025-09
 - 📦 [awesome-federated-learning](https://github.com/poga/awesome-federated-learning) — Resources on federated learning and privacy in ML `awesome` ⭐544 · 📅2024-06
 - 🔴 [Awesome-Federated-Learning](https://github.com/chaoyanghe/Awesome-Federated-Learning) — Federated learning research and production integration (FedML-linked) `paper-list` ⭐2k · 📅2022-09
 - 🔴 [FLsystem-paper](https://github.com/AmberLJC/FLsystem-paper) — Paper list on federated learning systems and frameworks `paper-list` ⭐75 · 📅2024-02
@@ -1013,20 +1013,20 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 - 📑 [awesome-lifelong-learning-methods-for-llm](https://github.com/zzz47zzz/awesome-lifelong-learning-methods-for-llm) — Surveys and papers on lifelong learning for LLMs `survey` ⭐167 · 📅2025-05
 - 🟡 [Best-Incremental-Learning](https://github.com/Vision-Intelligence-and-Robots-Group/Best-Incremental-Learning) — Repository on incremental, continual, and lifelong learning `paper-list` ⭐615 · 📅2024-05
 - 🟡 [Awesome-Continual-Learning](https://github.com/feifeiobama/Awesome-Continual-Learning) — Curated list of continual learning papers with BibTeX entries `paper-list` ⭐208 · 📅2024-10
-- 🔴 [awesome-lifelong-continual-learning](https://github.com/prprbr/awesome-lifelong-continual-learning) — List of papers, blogs, datasets, and software on lifelong/continual learning `awesome` ⭐298 · 📅2021-03
+- 🔴 [awesome-lifelong-continual-learning](https://github.com/prprbr/awesome-lifelong-continual-learning) — List of papers, blogs, datasets, and software on lifelong/continual learning `awesome` ⭐299 · 📅2021-03
 - 🔴 [LLM-Continual-Learning-Papers](https://github.com/AGI-Edgerunners/LLM-Continual-Learning-Papers) — Must-read papers on continual learning for LLMs `paper-list` ⭐150 · 📅2023-11
-- 🔴 [Awesome-Continual-Learning](https://github.com/lywang3081/Awesome-Continual-Learning) — Paper list and useful resources linked to a continual learning survey `paper-list` ⭐112 · 📅2024-02
+- 🔴 [Awesome-Continual-Learning](https://github.com/lywang3081/Awesome-Continual-Learning) — Paper list and useful resources linked to a continual learning survey `paper-list` ⭐113 · 📅2024-02
 
 ## 🖥️ ML Systems / Training & Inference Infra / Data
 
 - 🟢 [data-augmentation-review](https://github.com/AgaMiko/data-augmentation-review) — Broad review of data augmentation methods, libraries, and papers `awesome` ⭐1.6k · 📅2026-11
 - 🟢 [awesome-vector-search](https://github.com/currentslab/awesome-vector-search) — Vector search libraries, services, and papers (Faiss, Annoy, etc.) `awesome` ⭐1.6k · 📅2026-07
 - 🟢 [rtdl](https://github.com/yandex-research/rtdl) — Papers and packages for deep learning on tabular data (Yandex Research) `paper-list` ⭐1.2k · 📅2026-04
-- 🟢 [ML4DB-paper-list](https://github.com/LumingSun/ML4DB-paper-list) — Papers on enhancing DB systems with AI (learned indexes, query optimization) `paper-list` ⭐794 · 📅2026-11
-- 🟢 [ml-systems-papers](https://github.com/byungsoo-oh/ml-systems-papers) — Systematically collected papers in ML systems `paper-list` ⭐662 · 📅2026-10
+- 🟢 [ML4DB-paper-list](https://github.com/LumingSun/ML4DB-paper-list) — Papers on enhancing DB systems with AI (learned indexes, query optimization) `paper-list` ⭐793 · 📅2026-11
+- 🟢 [ml-systems-papers](https://github.com/byungsoo-oh/ml-systems-papers) — Systematically collected papers in ML systems `paper-list` ⭐663 · 📅2026-10
 - 🟢 [awesome-AI-system](https://github.com/lambda7xx/awesome-AI-system) — List of AI systems papers and their code `paper-list` ⭐382 · 📅2026-05
 - 🟢 [awesome-vector-database](https://github.com/dangkhoasdc/awesome-vector-database) — Active curated list on high-dimensional vector search and databases `awesome` ⭐362 · 📅2026-11
-- 🟢 [Awesome-LLM-Inference-Engine](https://github.com/sihyeong/Awesome-LLM-Inference-Engine) — Comprehensive overview of LLM inference optimization classified by latency/throughput/memory `survey` ⭐256 · 📅2026-11
+- 🟢 [Awesome-LLM-Inference-Engine](https://github.com/sihyeong/Awesome-LLM-Inference-Engine) — Comprehensive overview of LLM inference optimization classified by latency/throughput/memory `survey` ⭐258 · 📅2026-11
 - 🟢 [Tabular-Survey](https://github.com/LAMDA-Tabular/Tabular-Survey) — List accompanying the survey "Representation Learning for Tabular Data" `survey` ⭐146 · 📅2026-11
 - 🟢 [awesome-ai4db-paper](https://github.com/Wind-Gone/awesome-ai4db-paper) — AI4DB papers (learned indexes, cardinality estimation, learned query optimization, LLM × DB) `paper-list` ⭐115 · 📅2026-04
 - 🟡 [AI-Infra-from-Zero-to-Hero](https://github.com/HuaizhengZhang/AI-Infra-from-Zero-to-Hero) — Classic collection of AI systems papers and industry practice (OSDI/NSDI/MLSys, incl. LLM/GenAI) `awesome` ⭐4.5k · 📅2025-07
@@ -1056,7 +1056,7 @@ Types: `awesome`=curated list / `survey`=companion to a survey paper / `paper-li
 
 ## 📊 Datasets / Benchmarks
 
-- 🟢 [Awesome-LLM-Eval](https://github.com/onejune2018/Awesome-LLM-Eval) — Curated list of LLM evaluation tools, benchmarks, leaderboards, and papers `awesome` ⭐661 · 📅2025-11
+- 🟢 [Awesome-LLM-Eval](https://github.com/onejune2018/Awesome-LLM-Eval) — Curated list of LLM evaluation tools, benchmarks, leaderboards, and papers `awesome` ⭐663 · 📅2025-11
 - 🟢 [Awesome-Datasets-Hub](https://github.com/ahammadmejbah/Awesome-Datasets-Hub) — Dataset collection for LLMs (medical AI, NLP, multimodal, etc.) `awesome` ⭐150 · 📅2026-06
 - 🟢 [Awesome-LLM-Benchmark](https://github.com/SihyeongPark/Awesome-LLM-Benchmark) — List of benchmarks for large language models `awesome` ⭐12 · 📅2026-11
 - 🟢 [awesome-llm-benchmarks](https://github.com/BenchGecko/awesome-llm-benchmarks) — Collection of benchmarks, datasets, and leaderboards for LLMs/AI models `awesome` ⭐5 · 📅2026-03
