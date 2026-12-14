@@ -6,7 +6,7 @@
     "desc": "CV全般の書籍・講義・論文・ツール・データセットを網羅した定番リスト",
     "status": "ok",
     "canonical": "jbhuang0604/awesome-computer-vision",
-    "stars": 23678,
+    "stars": 23683,
     "pushed": "2024-05-17T14:24:27Z",
     "archived": false
   },
@@ -39,7 +39,7 @@
     "desc": "R-CNN系・YOLO・SSD等の物体検出論文/実装をまとめた定番リスト",
     "status": "ok",
     "canonical": "amusi/awesome-object-detection",
-    "stars": 7520,
+    "stars": 7519,
     "pushed": "2022-12-17T04:28:58Z",
     "archived": false
   },
@@ -50,7 +50,7 @@
     "desc": "Tiny Object Detection(微小物体検出)の論文・リソース集",
     "status": "ok",
     "canonical": "kuanhungchen/awesome-tiny-object-detection",
-    "stars": 1631,
+    "stars": 1633,
     "pushed": "2023-10-04T16:37:36Z",
     "archived": false
   },
@@ -83,7 +83,7 @@
     "desc": "セマンティックセグメンテーションの定番リソース集",
     "status": "ok",
     "canonical": "mrgloom/awesome-semantic-segmentation",
-    "stars": 10856,
+    "stars": 10859,
     "pushed": "2021-05-08T13:40:11Z",
     "archived": false
   },
@@ -105,7 +105,7 @@
     "desc": "オープン語彙/ゼロショットセマンティックセグメンテーション論文リスト",
     "status": "ok",
     "canonical": "Qinying-Liu/Awesome-Open-Vocabulary-Semantic-Segmentation",
-    "stars": 909,
+    "stars": 908,
     "pushed": "2026-05-20T12:03:53Z",
     "archived": false
   },
@@ -204,7 +204,7 @@
     "desc": "人物姿勢推定の論文・リソース集",
     "status": "ok",
     "canonical": "cbsudux/awesome-human-pose-estimation",
-    "stars": 2480,
+    "stars": 2479,
     "pushed": "2022-10-12T12:34:44Z",
     "archived": false
   },
@@ -237,7 +237,7 @@
     "desc": "顔検出/認識/再構成/生成等を網羅した大規模論文集",
     "status": "ok",
     "canonical": "ChanChiChoi/awesome-Face_Recognition",
-    "stars": 4766,
+    "stars": 4765,
     "pushed": "2023-02-09T07:02:58Z",
     "archived": false
   },
@@ -248,7 +248,7 @@
     "desc": "顔関連アルゴリズム・データセット・論文のキュレーション",
     "status": "ok",
     "canonical": "polarisZhao/awesome-face",
-    "stars": 918,
+    "stars": 916,
     "pushed": "2019-08-27T15:13:39Z",
     "archived": false
   },
@@ -270,7 +270,7 @@
     "desc": "顔偽造の生成と検出に関する論文・コード集",
     "status": "ok",
     "canonical": "clpeng/Awesome-Face-Forgery-Generation-and-Detection",
-    "stars": 783,
+    "stars": 781,
     "pushed": "2022-11-18T10:57:19Z",
     "archived": false
   },
@@ -281,8 +281,8 @@
     "desc": "OCRの論文・データセットを集めたリソース集",
     "status": "ok",
     "canonical": "ZumingHuang/awesome-ocr-resources",
-    "stars": 448,
-    "pushed": "2026-12-07T03:45:23Z",
+    "stars": 449,
+    "pushed": "2026-12-14T02:31:42Z",
     "archived": false
   },
   "hwalsuklee/awesome-deep-text-detection-recognition": {
@@ -347,7 +347,7 @@
     "desc": "画像・動画デブラーのリソースをまとめたリスト",
     "status": "ok",
     "canonical": "subeeshvasu/Awesome-Deblurring",
-    "stars": 2922,
+    "stars": 2921,
     "pushed": "2025-06-29T07:34:16Z",
     "archived": false
   },
@@ -369,7 +369,7 @@
     "desc": "行動認識と関連領域のリソースを網羅した定番リスト",
     "status": "ok",
     "canonical": "jinwchoi/awesome-action-recognition",
-    "stars": 4050,
+    "stars": 4051,
     "pushed": "2023-05-13T17:00:12Z",
     "archived": false
   },
@@ -391,8 +391,8 @@
     "desc": "スケルトンベース行動認識の論文を月次更新するリスト",
     "status": "ok",
     "canonical": "firework8/Awesome-Skeleton-based-Action-Recognition",
-    "stars": 736,
-    "pushed": "2026-11-07T07:58:14Z",
+    "stars": 737,
+    "pushed": "2026-12-09T07:28:17Z",
     "archived": false
   },
   "ttengwang/Awesome_Long_Form_Video_Understanding": {
@@ -413,7 +413,7 @@
     "desc": "MOTのレビュー論文・年別アルゴリズム・データセットを整理",
     "status": "ok",
     "canonical": "luanshiyinyang/awesome-multiple-object-tracking",
-    "stars": 1504,
+    "stars": 1503,
     "pushed": "2026-11-03T13:39:51Z",
     "archived": false
   },
@@ -446,7 +446,7 @@
     "desc": "各種チャレンジに基づくSOTA医用画像セグメンテーション手法集",
     "status": "ok",
     "canonical": "JunMa11/SOTA-MedSeg",
-    "stars": 1684,
+    "stars": 1683,
     "pushed": "2023-12-12T02:58:36Z",
     "archived": false
   },
@@ -523,7 +523,7 @@
     "desc": "動画における自己教師あり学習手法の論文集",
     "status": "ok",
     "canonical": "Malitha123/awesome-video-self-supervised-learning",
-    "stars": 176,
+    "stars": 177,
     "pushed": "2026-11-29T03:41:18Z",
     "archived": false
   },
@@ -534,7 +534,7 @@
     "desc": "ViT/Attentionを網羅した極めて包括的な論文リスト",
     "status": "ok",
     "canonical": "cmhungsteve/Awesome-Transformer-Attention",
-    "stars": 5049,
+    "stars": 5052,
     "pushed": "2024-07-30T06:57:18Z",
     "archived": false
   },
@@ -545,7 +545,7 @@
     "desc": "CV向けTransformer論文を集めたコレクション",
     "status": "ok",
     "canonical": "dk-liang/Awesome-Visual-Transformer",
-    "stars": 3591,
+    "stars": 3589,
     "pushed": "2025-01-07T01:59:49Z",
     "archived": false
   },
@@ -578,7 +578,7 @@
     "desc": "ICCV 2023-2025採択論文のキュレーション",
     "status": "ok",
     "canonical": "DmitryRyumin/ICCV-2023-25-Papers",
-    "stars": 971,
+    "stars": 972,
     "pushed": "2025-11-07T15:03:40Z",
     "archived": false
   },
@@ -589,7 +589,7 @@
     "desc": "CVPR 2025の注目論文を厳選したコレクション",
     "status": "ok",
     "canonical": "SkalskiP/top-cvpr-2025-papers",
-    "stars": 898,
+    "stars": 899,
     "pushed": "2026-04-15T11:10:36Z",
     "archived": false
   },
@@ -611,7 +611,7 @@
     "desc": "Neural Radiance Fields論文の定番キュレーションリスト",
     "status": "ok",
     "canonical": "awesome-NeRF/awesome-NeRF",
-    "stars": 6774,
+    "stars": 6770,
     "pushed": "2025-01-06T11:03:37Z",
     "archived": false
   },
@@ -633,7 +633,7 @@
     "desc": "3DGSの論文・実装・ビューア・ツールを集めた包括リスト",
     "status": "ok",
     "canonical": "MrNeRF/awesome-3D-gaussian-splatting",
-    "stars": 9031,
+    "stars": 9044,
     "pushed": "2026-11-30T15:47:55Z",
     "archived": false
   },
@@ -655,8 +655,8 @@
     "desc": "arXivから毎日自動更新される3DGS論文追跡",
     "status": "ok",
     "canonical": "longxiang-ai/awesome-gaussians",
-    "stars": 377,
-    "pushed": "2026-12-07T05:08:15Z",
+    "stars": 379,
+    "pushed": "2026-12-14T11:31:24Z",
     "archived": false
   },
   "weihaox/awesome-neural-rendering": {
@@ -677,7 +677,7 @@
     "desc": "neural field基盤の逆レンダリング論文集",
     "status": "ok",
     "canonical": "ingra14m/Awesome-Inverse-Rendering",
-    "stars": 262,
+    "stars": 263,
     "pushed": "2024-12-23T11:36:44Z",
     "archived": false
   },
@@ -776,8 +776,8 @@
     "desc": "クワッドメッシング関連の論文・コード・プロジェクト集",
     "status": "ok",
     "canonical": "Bigger-and-Stronger/quad-meshing-survey",
-    "stars": 98,
-    "pushed": "2026-11-30T07:42:20Z",
+    "stars": 99,
+    "pushed": "2026-12-13T12:59:01Z",
     "archived": false
   },
   "openMVG/awesome_3DReconstruction_list": {
@@ -787,7 +787,7 @@
     "desc": "画像からの3D復元の古典的論文・資料集",
     "status": "ok",
     "canonical": "openMVG/awesome_3DReconstruction_list",
-    "stars": 4446,
+    "stars": 4448,
     "pushed": "2021-10-12T04:37:11Z",
     "archived": false
   },
@@ -798,7 +798,7 @@
     "desc": "深層学習時代の3D復元論文集",
     "status": "ok",
     "canonical": "bluestyle97/awesome-3d-reconstruction-papers",
-    "stars": 908,
+    "stars": 909,
     "pushed": "2023-12-11T14:52:28Z",
     "archived": false
   },
@@ -842,7 +842,7 @@
     "desc": "DUSt3R系の幾何基盤モデル論文・資源追跡",
     "status": "ok",
     "canonical": "ruili3/awesome-dust3r",
-    "stars": 800,
+    "stars": 799,
     "pushed": "2025-11-05T08:58:17Z",
     "archived": false
   },
@@ -875,7 +875,7 @@
     "desc": "視覚SLAM/視覚オドメトリのOSS・論文集",
     "status": "ok",
     "canonical": "tzutalin/awesome-visual-slam",
-    "stars": 2434,
+    "stars": 2433,
     "pushed": "2022-05-10T17:57:19Z",
     "archived": false
   },
@@ -886,7 +886,7 @@
     "desc": "SLAM論文の継続更新リスト",
     "status": "ok",
     "canonical": "SilenceOverflow/Awesome-SLAM",
-    "stars": 1124,
+    "stars": 1121,
     "pushed": "2023-10-13T03:37:07Z",
     "archived": false
   },
@@ -897,8 +897,8 @@
     "desc": "暗黙表現・NeRF・3DGSを用いたSLAM論文集",
     "status": "ok",
     "canonical": "3D-Vision-World/awesome-NeRF-and-3DGS-SLAM",
-    "stars": 2169,
-    "pushed": "2026-12-07T05:24:41Z",
+    "stars": 2172,
+    "pushed": "2026-12-12T12:57:27Z",
     "archived": false
   },
   "KwanWaiPang/Awesome-3DGS-SLAM": {
@@ -908,7 +908,7 @@
     "desc": "3DGS SLAMのサーベイ用論文集",
     "status": "ok",
     "canonical": "KwanWaiPang/Awesome-3DGS-SLAM",
-    "stars": 301,
+    "stars": 303,
     "pushed": "2026-02-18T11:26:57Z",
     "archived": false
   },
@@ -963,7 +963,7 @@
     "desc": "DeepSDF等の暗黙的ニューラル表現の資料集",
     "status": "ok",
     "canonical": "vsitzmann/awesome-implicit-representations",
-    "stars": 2660,
+    "stars": 2661,
     "pushed": "2024-02-11T22:48:44Z",
     "archived": false
   },
@@ -997,7 +997,7 @@
     "status": "ok",
     "canonical": "yyeboah/Awesome-Text-to-3D",
     "stars": 617,
-    "pushed": "2026-12-04T20:53:58Z",
+    "pushed": "2026-12-12T21:07:12Z",
     "archived": false
   },
   "hitcslj/Awesome-AIGC-3D": {
@@ -1007,7 +1007,7 @@
     "desc": "AIGC 3D(生成・テクスチャ・素材)論文集",
     "status": "ok",
     "canonical": "hitcslj/Awesome-AIGC-3D",
-    "stars": 791,
+    "stars": 792,
     "pushed": "2026-11-21T08:28:32Z",
     "archived": false
   },
@@ -1018,7 +1018,7 @@
     "desc": "4D生成(text-to-4D等)論文リスト",
     "status": "ok",
     "canonical": "cwchenwang/awesome-4d-generation",
-    "stars": 326,
+    "stars": 325,
     "pushed": "2024-10-10T04:23:30Z",
     "archived": false
   },
@@ -1029,7 +1029,7 @@
     "desc": "動画からの4D空間知能復元のサーベイ",
     "status": "ok",
     "canonical": "yukangcao/Awesome-4D-Spatial-Intelligence",
-    "stars": 537,
+    "stars": 539,
     "pushed": "2026-09-09T04:48:23Z",
     "archived": false
   },
@@ -1051,7 +1051,7 @@
     "desc": "2D/3D/4D人体モデリング・アバター生成の総合集",
     "status": "ok",
     "canonical": "weihaox/awesome-digital-human",
-    "stars": 2005,
+    "stars": 2009,
     "pushed": "2026-04-18T02:42:41Z",
     "archived": false
   },
@@ -1062,7 +1062,7 @@
     "desc": "人間アバターの生成・復元・編集の最新進展",
     "status": "ok",
     "canonical": "pansanity666/Awesome-Avatars",
-    "stars": 278,
+    "stars": 277,
     "pushed": "2024-04-13T13:43:49Z",
     "archived": false
   },
@@ -1106,8 +1106,8 @@
     "desc": "トーキングフェイス合成の広範な資源集",
     "status": "ok",
     "canonical": "Kedreamix/Awesome-Talking-Head-Synthesis",
-    "stars": 1570,
-    "pushed": "2026-12-06T07:37:47Z",
+    "stars": 1572,
+    "pushed": "2026-12-13T13:29:58Z",
     "archived": false
   },
   "JosephPai/Awesome-Talking-Face": {
@@ -1117,7 +1117,7 @@
     "desc": "トーキングフェイス専門のキュレーション",
     "status": "ok",
     "canonical": "JosephPai/Awesome-Talking-Face",
-    "stars": 1532,
+    "stars": 1531,
     "pushed": "2024-12-23T08:34:11Z",
     "archived": false
   },
@@ -1128,7 +1128,7 @@
     "desc": "CGの物理シミュレーション資源整理",
     "status": "ok",
     "canonical": "Housz/awesome-simulation",
-    "stars": 398,
+    "stars": 399,
     "pushed": "2026-06-08T09:17:17Z",
     "archived": false
   },
@@ -1150,7 +1150,7 @@
     "desc": "CGチュートリアル・論文の総合リスト",
     "status": "ok",
     "canonical": "ericjang/awesome-graphics",
-    "stars": 1123,
+    "stars": 1125,
     "pushed": "2020-02-29T22:27:34Z",
     "archived": false
   },
@@ -1161,7 +1161,7 @@
     "desc": "CG学習用の書籍・講座・資料集",
     "status": "ok",
     "canonical": "luisdnsantos/awesome-computer-graphics",
-    "stars": 1054,
+    "stars": 1056,
     "pushed": "2021-07-17T05:48:35Z",
     "archived": false
   },
@@ -1173,7 +1173,7 @@
     "status": "ok",
     "canonical": "jslee02/awesome-graphics-libraries",
     "stars": 551,
-    "pushed": "2026-12-03T08:10:11Z",
+    "pushed": "2026-12-11T01:00:58Z",
     "archived": false
   },
   "Hannibal046/Awesome-LLM": {
@@ -1183,7 +1183,7 @@
     "desc": "LLM論文・モデル・ツール・コースを網羅した最大級のリスト",
     "status": "ok",
     "canonical": "Hannibal046/Awesome-LLM",
-    "stars": 27543,
+    "stars": 27551,
     "pushed": "2025-07-31T02:38:24Z",
     "archived": false
   },
@@ -1205,7 +1205,7 @@
     "desc": "LLM進化系統樹と実務活用ガイドをまとめたサーベイ集",
     "status": "ok",
     "canonical": "Mooler0410/LLMsPracticalGuide",
-    "stars": 10218,
+    "stars": 10222,
     "pushed": "2026-04-08T18:26:44Z",
     "archived": false
   },
@@ -1216,7 +1216,7 @@
     "desc": "NLP全般のライブラリ・データ・チュートリアルを集めた定番リスト",
     "status": "ok",
     "canonical": "keon/awesome-nlp",
-    "stars": 19203,
+    "stars": 19207,
     "pushed": "2026-12-04T17:40:57Z",
     "archived": false
   },
@@ -1227,7 +1227,7 @@
     "desc": "NLP・MLの数百本のサーベイ論文を一覧化したサーベイのサーベイ",
     "status": "ok",
     "canonical": "NiuTrans/ABigSurvey",
-    "stars": 2026,
+    "stars": 2025,
     "pushed": "2024-03-31T12:43:28Z",
     "archived": false
   },
@@ -1238,8 +1238,8 @@
     "desc": "GPT/ChatGPT向けプロンプト技法の論文・ツールを集めたリスト",
     "status": "ok",
     "canonical": "promptslab/Awesome-Prompt-Engineering",
-    "stars": 6474,
-    "pushed": "2026-12-06T15:29:24Z",
+    "stars": 6489,
+    "pushed": "2026-12-13T21:13:54Z",
     "archived": false
   },
   "ai-boost/awesome-prompts": {
@@ -1249,8 +1249,8 @@
     "desc": "高評価GPTsのプロンプトと先端プロンプト工学論文のコレクション",
     "status": "ok",
     "canonical": "ai-boost/awesome-prompts",
-    "stars": 9401,
-    "pushed": "2026-12-06T08:33:17Z",
+    "stars": 9458,
+    "pushed": "2026-12-14T08:33:42Z",
     "archived": false
   },
   "EgoAlpha/prompt-in-context-learning": {
@@ -1260,8 +1260,8 @@
     "desc": "ICLとプロンプト工学の最新リソースを継続更新する論文リスト",
     "status": "ok",
     "canonical": "EgoAlpha/prompt-in-context-learning",
-    "stars": 2254,
-    "pushed": "2026-12-07T01:00:04Z",
+    "stars": 2257,
+    "pushed": "2026-12-14T01:00:04Z",
     "archived": false
   },
   "dqxiu/ICL_PaperList": {
@@ -1293,7 +1293,7 @@
     "desc": "OpenAI o1と推論技法に焦点を当てた論文・ブログ集",
     "status": "ok",
     "canonical": "hijkzzz/Awesome-LLM-Strawberry",
-    "stars": 6898,
+    "stars": 6900,
     "pushed": "2025-12-17T01:42:37Z",
     "archived": false
   },
@@ -1315,7 +1315,7 @@
     "desc": "プロンプト工学から本番AIシステムまでのコンテキスト工学サーベイ",
     "status": "ok",
     "canonical": "Meirtz/Awesome-Context-Engineering",
-    "stars": 3344,
+    "stars": 3347,
     "pushed": "2026-05-28T05:40:26Z",
     "archived": false
   },
@@ -1326,7 +1326,7 @@
     "desc": "「RAG for AI-Generated Content」サーベイの分類体系と論文集",
     "status": "ok",
     "canonical": "hymie122/RAG-Survey",
-    "stars": 1785,
+    "stars": 1786,
     "pushed": "2024-08-20T11:52:42Z",
     "archived": false
   },
@@ -1337,7 +1337,7 @@
     "desc": "グラフベースRAGのサーベイ・論文・ベンチマーク集",
     "status": "ok",
     "canonical": "DEEP-PolyU/Awesome-GraphRAG",
-    "stars": 2687,
+    "stars": 2688,
     "pushed": "2026-06-02T12:52:38Z",
     "archived": false
   },
@@ -1392,7 +1392,7 @@
     "desc": "「Siren's Song in the AI Ocean」幻覚サーベイの読み物リスト",
     "status": "ok",
     "canonical": "HillZhang1999/llm-hallucination-survey",
-    "stars": 1085,
+    "stars": 1086,
     "pushed": "2025-09-27T13:49:22Z",
     "archived": false
   },
@@ -1404,7 +1404,7 @@
     "status": "ok",
     "canonical": "EdinburghNLP/awesome-hallucination-detection",
     "stars": 1141,
-    "pushed": "2026-11-15T20:29:12Z",
+    "pushed": "2026-12-09T07:22:55Z",
     "archived": false
   },
   "LuckyyySTA/Awesome-LLM-hallucination": {
@@ -1436,7 +1436,7 @@
     "desc": "「LLMs-as-Judges」評価手法サーベイの公式論文集",
     "status": "ok",
     "canonical": "CSHaitao/Awesome-LLMs-as-Judges",
-    "stars": 632,
+    "stars": 633,
     "pushed": "2025-07-29T17:03:09Z",
     "archived": false
   },
@@ -1447,7 +1447,7 @@
     "desc": "LLM量子化に特化した論文リスト",
     "status": "ok",
     "canonical": "pprp/Awesome-LLM-Quantization",
-    "stars": 456,
+    "stars": 457,
     "pushed": "2026-11-18T03:07:21Z",
     "archived": false
   },
@@ -1458,7 +1458,7 @@
     "desc": "FlashAttention・PagedAttention等の推論高速化論文集",
     "status": "ok",
     "canonical": "xlite-dev/Awesome-LLM-Inference",
-    "stars": 5619,
+    "stars": 5629,
     "pushed": "2026-12-03T04:52:11Z",
     "archived": false
   },
@@ -1469,7 +1469,7 @@
     "desc": "長文脈モデリング(効率的注意・KVキャッシュ・位置符号化等)の論文集",
     "status": "ok",
     "canonical": "Xnhyacinth/Awesome-LLM-Long-Context-Modeling",
-    "stars": 2194,
+    "stars": 2197,
     "pushed": "2026-11-27T03:33:24Z",
     "archived": false
   },
@@ -1480,7 +1480,7 @@
     "desc": "TKDE採択「MoE in LLMs」サーベイの公式論文集",
     "status": "ok",
     "canonical": "withinmiaov/A-Survey-on-Mixture-of-Experts-in-LLMs",
-    "stars": 515,
+    "stars": 516,
     "pushed": "2026-08-18T05:48:12Z",
     "archived": false
   },
@@ -1502,7 +1502,7 @@
     "desc": "MoEモデルの推論最適化論文を集めたリスト",
     "status": "ok",
     "canonical": "MoE-Inf/awesome-moe-inference",
-    "stars": 436,
+    "stars": 437,
     "pushed": "2026-03-12T01:59:19Z",
     "archived": false
   },
@@ -1513,7 +1513,7 @@
     "desc": "知識グラフとLLMを統合する論文リスト",
     "status": "ok",
     "canonical": "zjukg/KG-LLM-Papers",
-    "stars": 2243,
+    "stars": 2244,
     "pushed": "2026-03-02T20:23:03Z",
     "archived": false
   },
@@ -1524,7 +1524,7 @@
     "desc": "グラフ関連LLMのリソースを集めたキュレーション",
     "status": "ok",
     "canonical": "XiaoxinHe/Awesome-Graph-LLM",
-    "stars": 2451,
+    "stars": 2452,
     "pushed": "2025-11-05T13:18:47Z",
     "archived": false
   },
@@ -1546,8 +1546,8 @@
     "desc": "LLMの知識編集に関する論文リスト",
     "status": "ok",
     "canonical": "zjunlp/KnowledgeEditingPapers",
-    "stars": 1258,
-    "pushed": "2026-08-20T02:27:04Z",
+    "stars": 1259,
+    "pushed": "2026-12-10T01:35:46Z",
     "archived": false
   },
   "huybery/Awesome-Code-LLM": {
@@ -1557,7 +1557,7 @@
     "desc": "コード生成LLM研究の厳選キュレーションリスト",
     "status": "ok",
     "canonical": "huybery/Awesome-Code-LLM",
-    "stars": 1293,
+    "stars": 1295,
     "pushed": "2024-12-10T08:10:54Z",
     "archived": false
   },
@@ -1568,7 +1568,7 @@
     "desc": "TKDE2025サーベイに基づくLLM Text-to-SQLの論文・ベンチマーク集",
     "status": "ok",
     "canonical": "DEEP-PolyU/Awesome-LLM-based-Text2SQL",
-    "stars": 1382,
+    "stars": 1385,
     "pushed": "2026-08-03T00:50:21Z",
     "archived": false
   },
@@ -1711,7 +1711,7 @@
     "desc": "ACL/EMNLP/NAACL/COLING等トップ会議のコード付き論文集",
     "status": "ok",
     "canonical": "MLNLP-World/Top-AI-Conferences-Paper-with-Code",
-    "stars": 2737,
+    "stars": 2738,
     "pushed": "2026-11-19T03:38:25Z",
     "archived": false
   },
@@ -1733,7 +1733,7 @@
     "desc": "Diffusion Modelの論文・資源を網羅した最大級のリスト",
     "status": "ok",
     "canonical": "diff-usion/Awesome-Diffusion-Models",
-    "stars": 12385,
+    "stars": 12388,
     "pushed": "2024-08-01T07:11:20Z",
     "archived": false
   },
@@ -1744,7 +1744,7 @@
     "desc": "Diffusion論文をサブ領域別に分類した実用的コレクション",
     "status": "ok",
     "canonical": "wangkai930418/awesome-diffusion-categorized",
-    "stars": 2222,
+    "stars": 2221,
     "pushed": "2026-03-16T02:13:09Z",
     "archived": false
   },
@@ -1755,7 +1755,7 @@
     "desc": "離散拡散モデルに特化した資源リスト",
     "status": "ok",
     "canonical": "kuleshov-group/awesome-discrete-diffusion-models",
-    "stars": 577,
+    "stars": 576,
     "pushed": "2025-09-09T21:23:00Z",
     "archived": false
   },
@@ -1766,7 +1766,7 @@
     "desc": "命名された全GANを一覧化した古典的リスト",
     "status": "ok",
     "canonical": "hindupuravinash/the-gan-zoo",
-    "stars": 14697,
+    "stars": 14687,
     "pushed": "2023-10-06T18:30:38Z",
     "archived": false
   },
@@ -1799,7 +1799,7 @@
     "desc": "テキストから画像生成のサーベイ的論文リスト",
     "status": "ok",
     "canonical": "Yutong-Zhou-cv/Awesome-Text-to-Image",
-    "stars": 2445,
+    "stars": 2444,
     "pushed": "2026-11-03T14:32:13Z",
     "archived": false
   },
@@ -1876,8 +1876,8 @@
     "desc": "動画生成・編集の拡散モデルを集めた定番リスト",
     "status": "ok",
     "canonical": "showlab/Awesome-Video-Diffusion",
-    "stars": 5860,
-    "pushed": "2026-12-03T10:46:58Z",
+    "stars": 5859,
+    "pushed": "2026-12-07T09:09:19Z",
     "archived": false
   },
   "ChenHsing/Awesome-Video-Diffusion-Models": {
@@ -1887,7 +1887,7 @@
     "desc": "Video Diffusion Modelのサーベイ(CSUR)",
     "status": "ok",
     "canonical": "ChenHsing/Awesome-Video-Diffusion-Models",
-    "stars": 2334,
+    "stars": 2333,
     "pushed": "2026-09-04T04:21:35Z",
     "archived": false
   },
@@ -1898,7 +1898,7 @@
     "desc": "動画生成研究を集めたコレクション",
     "status": "ok",
     "canonical": "AlonzoLeeeooo/awesome-video-generation",
-    "stars": 796,
+    "stars": 797,
     "pushed": "2026-12-05T10:12:05Z",
     "archived": false
   },
@@ -1909,8 +1909,8 @@
     "desc": "Text-to-Video生成のサーベイ",
     "status": "ok",
     "canonical": "jianzhnie/awesome-text-to-video",
-    "stars": 760,
-    "pushed": "2026-12-07T01:54:34Z",
+    "stars": 762,
+    "pushed": "2026-12-09T03:19:20Z",
     "archived": false
   },
   "gracezhao1997/Awesome-Video-World-Models-with-AR-Diffusion": {
@@ -1920,7 +1920,7 @@
     "desc": "AR+拡散の動画世界モデル(アルゴリズム/応用/基盤)",
     "status": "ok",
     "canonical": "gracezhao1997/Awesome-Video-World-Models-with-AR-Diffusion",
-    "stars": 722,
+    "stars": 723,
     "pushed": "2026-11-19T03:56:51Z",
     "archived": false
   },
@@ -1953,7 +1953,7 @@
     "desc": "DALL·E2/MidJourney/SD等のツール・プロンプト集",
     "status": "ok",
     "canonical": "altryne/awesome-ai-art-image-synthesis",
-    "stars": 1823,
+    "stars": 1825,
     "pushed": "2022-12-03T09:33:26Z",
     "archived": false
   },
@@ -1964,7 +1964,7 @@
     "desc": "復元/強調/符号化/品質評価の拡散モデル整理",
     "status": "ok",
     "canonical": "lixinustc/Awesome-diffusion-model-for-image-processing",
-    "stars": 954,
+    "stars": 955,
     "pushed": "2026-04-08T12:26:45Z",
     "archived": false
   },
@@ -2008,7 +2008,7 @@
     "desc": "Deepfake検出のツール/論文/コード",
     "status": "ok",
     "canonical": "Daisy-Zhang/Awesome-Deepfakes-Detection",
-    "stars": 1862,
+    "stars": 1865,
     "pushed": "2025-09-02T01:56:45Z",
     "archived": false
   },
@@ -2019,7 +2019,7 @@
     "desc": "Deepfake生成と検出のサーベイ",
     "status": "ok",
     "canonical": "flyingby/Awesome-Deepfake-Generation-and-Detection",
-    "stars": 655,
+    "stars": 656,
     "pushed": "2026-10-23T05:58:19Z",
     "archived": false
   },
@@ -2030,8 +2030,8 @@
     "desc": "AI生成画像/動画検出の最新研究集",
     "status": "ok",
     "canonical": "ant-research/Awesome-AIGC-Image-Video-Detection",
-    "stars": 516,
-    "pushed": "2026-12-07T05:57:46Z",
+    "stars": 519,
+    "pushed": "2026-12-14T02:40:16Z",
     "archived": false
   },
   "qiqitao77/Awesome-Comprehensive-Deepfake-Detection": {
@@ -2041,7 +2041,7 @@
     "desc": "Deepfake検出の包括的論文リスト",
     "status": "ok",
     "canonical": "qiqitao77/Awesome-Comprehensive-Deepfake-Detection",
-    "stars": 337,
+    "stars": 338,
     "pushed": "2026-12-02T13:59:12Z",
     "archived": false
   },
@@ -2052,7 +2052,7 @@
     "desc": "理解と生成を統一するモデルの論文集",
     "status": "ok",
     "canonical": "showlab/Awesome-Unified-Multimodal-Models",
-    "stars": 837,
+    "stars": 835,
     "pushed": "2025-10-10T14:52:51Z",
     "archived": false
   },
@@ -2085,7 +2085,7 @@
     "desc": "視覚生成の評価指標/モデル/システム集",
     "status": "ok",
     "canonical": "ziqihuangg/Awesome-Evaluation-of-Visual-Generation",
-    "stars": 469,
+    "stars": 471,
     "pushed": "2026-08-21T17:35:19Z",
     "archived": false
   },
@@ -2129,8 +2129,8 @@
     "desc": "仮想試着の論文/コード/データセットの定番リスト",
     "status": "ok",
     "canonical": "minar09/awesome-virtual-try-on",
-    "stars": 3237,
-    "pushed": "2026-12-06T21:20:52Z",
+    "stars": 3236,
+    "pushed": "2026-12-13T21:12:12Z",
     "archived": false
   },
   "Zheng-Chong/Awesome-Try-On-Models": {
@@ -2140,8 +2140,8 @@
     "desc": "仮想試着モデル(2025含む)を整理",
     "status": "ok",
     "canonical": "Zheng-Chong/Awesome-Try-On-Models",
-    "stars": 472,
-    "pushed": "2026-12-07T01:56:26Z",
+    "stars": 473,
+    "pushed": "2026-12-14T02:29:20Z",
     "archived": false
   },
   "harlanhong/awesome-talking-head-generation": {
@@ -2151,7 +2151,7 @@
     "desc": "トーキングヘッド生成の論文リスト",
     "status": "ok",
     "canonical": "harlanhong/awesome-talking-head-generation",
-    "stars": 1947,
+    "stars": 1951,
     "pushed": "2026-11-08T07:37:13Z",
     "archived": false
   },
@@ -2162,8 +2162,8 @@
     "desc": "Nano Banana Pro(Nano Banana 2)のプロンプト・作例集",
     "status": "ok",
     "canonical": "ZeroLu/awesome-nanobanana-pro",
-    "stars": 10433,
-    "pushed": "2026-12-07T05:23:49Z",
+    "stars": 10472,
+    "pushed": "2026-12-14T11:43:26Z",
     "archived": false
   },
   "JimmyLv/awesome-nano-banana": {
@@ -2173,7 +2173,7 @@
     "desc": "Gemini-2.5-Flash-Image(Nano Banana)の作例/プロンプト集",
     "status": "ok",
     "canonical": "JimmyLv/awesome-nano-banana",
-    "stars": 8779,
+    "stars": 8778,
     "pushed": "2025-09-08T15:05:52Z",
     "archived": false
   },
@@ -2184,7 +2184,7 @@
     "desc": "Gemini系Nano Bananaの生成例・プロンプト集(データセット公開)",
     "status": "ok",
     "canonical": "PicoTrex/Awesome-Nano-Banana-images",
-    "stars": 24183,
+    "stars": 24244,
     "pushed": "2026-09-03T10:48:55Z",
     "archived": false
   },
@@ -2195,7 +2195,7 @@
     "desc": "GPT-4o画像生成のプロンプト辞典",
     "status": "ok",
     "canonical": "ImgEdify/Awesome-GPT4o-Image-Prompts",
-    "stars": 586,
+    "stars": 588,
     "pushed": "2025-05-15T00:10:40Z",
     "archived": false
   },
@@ -2259,7 +2259,7 @@
     "status": "ok",
     "canonical": "tigerneil/awesome-deep-rl",
     "stars": 1527,
-    "pushed": "2026-12-06T20:00:20Z",
+    "pushed": "2026-12-14T07:28:07Z",
     "archived": false
   },
   "kengz/awesome-deep-rl": {
@@ -2269,7 +2269,7 @@
     "desc": "Deep RLのライブラリ・環境・ベンチマークを整理したリスト",
     "status": "ok",
     "canonical": "kengz/awesome-deep-rl",
-    "stars": 903,
+    "stars": 901,
     "pushed": "2025-07-13T16:02:20Z",
     "archived": false
   },
@@ -2281,7 +2281,7 @@
     "status": "ok",
     "canonical": "jgvictores/awesome-deep-reinforcement-learning",
     "stars": 209,
-    "pushed": "2026-12-03T10:31:53Z",
+    "pushed": "2026-12-08T10:23:34Z",
     "archived": false
   },
   "LantaoYu/MARL-Papers": {
@@ -2291,7 +2291,7 @@
     "desc": "マルチエージェントRLの研究・サーベイ論文リスト(定番)",
     "status": "ok",
     "canonical": "LantaoYu/MARL-Papers",
-    "stars": 4897,
+    "stars": 4898,
     "pushed": "2026-02-11T06:25:22Z",
     "archived": false
   },
@@ -2302,7 +2302,7 @@
     "desc": "Deep RLの主要論文をトピック別にまとめた古典的リスト",
     "status": "ok",
     "canonical": "junhyukoh/deep-reinforcement-learning-papers",
-    "stars": 2195,
+    "stars": 2193,
     "pushed": "2016-06-15T16:32:20Z",
     "archived": false
   },
@@ -2313,7 +2313,7 @@
     "desc": "ICLR/ICML/NeurIPSの古典+最新論文を年別に整理",
     "status": "ok",
     "canonical": "yingchengyang/Reinforcement-Learning-Papers",
-    "stars": 603,
+    "stars": 602,
     "pushed": "2026-02-06T16:42:46Z",
     "archived": false
   },
@@ -2346,7 +2346,7 @@
     "desc": "大規模推論モデル向けRLのサーベイ論文リポジトリ",
     "status": "ok",
     "canonical": "TsinghuaC3I/Awesome-RL-for-LRMs",
-    "stars": 2504,
+    "stars": 2505,
     "pushed": "2026-11-18T03:56:23Z",
     "archived": false
   },
@@ -2357,7 +2357,7 @@
     "desc": "モデルベースRLの論文を継続更新で収集",
     "status": "ok",
     "canonical": "opendilab/awesome-model-based-RL",
-    "stars": 1408,
+    "stars": 1411,
     "pushed": "2026-10-27T15:45:31Z",
     "archived": false
   },
@@ -2368,7 +2368,7 @@
     "desc": "RL用環境・シミュレータを網羅したリスト",
     "status": "ok",
     "canonical": "clvrai/awesome-rl-envs",
-    "stars": 1363,
+    "stars": 1362,
     "pushed": "2024-05-27T23:01:07Z",
     "archived": false
   },
@@ -2379,7 +2379,7 @@
     "desc": "オフラインRLのアルゴリズム索引(継続更新)",
     "status": "ok",
     "canonical": "hanjuku-kaso/awesome-offline-rl",
-    "stars": 1084,
+    "stars": 1083,
     "pushed": "2024-05-23T03:08:40Z",
     "archived": false
   },
@@ -2401,7 +2401,7 @@
     "desc": "Safe RLのベースライン・論文を集めたリポジトリ",
     "status": "ok",
     "canonical": "chauncygu/Safe-Reinforcement-Learning-Baselines",
-    "stars": 817,
+    "stars": 816,
     "pushed": "2026-03-13T15:46:53Z",
     "archived": false
   },
@@ -2412,7 +2412,7 @@
     "desc": "探索(exploration)に特化したRL論文リスト",
     "status": "ok",
     "canonical": "opendilab/awesome-exploration-rl",
-    "stars": 731,
+    "stars": 733,
     "pushed": "2026-05-21T07:59:30Z",
     "archived": false
   },
@@ -2423,7 +2423,7 @@
     "desc": "模倣学習の論文・資源を集めたリスト",
     "status": "ok",
     "canonical": "kristery/Awesome-Imitation-Learning",
-    "stars": 612,
+    "stars": 611,
     "pushed": "2024-02-05T00:10:08Z",
     "archived": false
   },
@@ -2434,7 +2434,7 @@
     "desc": "マルチモーダルRL資源を継続更新",
     "status": "ok",
     "canonical": "opendilab/awesome-multi-modal-reinforcement-learning",
-    "stars": 623,
+    "stars": 622,
     "pushed": "2026-05-30T00:37:06Z",
     "archived": false
   },
@@ -2456,7 +2456,7 @@
     "desc": "コード付きMARL論文を手法別に整理",
     "status": "ok",
     "canonical": "TimeBreaker/MARL-papers-with-code",
-    "stars": 437,
+    "stars": 439,
     "pushed": "2026-12-02T09:12:54Z",
     "archived": false
   },
@@ -2467,7 +2467,7 @@
     "desc": "In-Context RLの論文キュレーション",
     "status": "ok",
     "canonical": "dunnolab/awesome-in-context-rl",
-    "stars": 313,
+    "stars": 314,
     "pushed": "2025-09-08T14:14:22Z",
     "archived": false
   },
@@ -2478,7 +2478,7 @@
     "desc": "因果RLのサーベイ(TNNLS 2024)公式リポジトリ",
     "status": "ok",
     "canonical": "libo-huang/Awesome-Causal-Reinforcement-Learning",
-    "stars": 226,
+    "stars": 225,
     "pushed": "2026-08-19T08:01:48Z",
     "archived": false
   },
@@ -2489,7 +2489,7 @@
     "desc": "検証可能報酬によるRL(RLVR)の論文を継続更新",
     "status": "ok",
     "canonical": "opendilab/awesome-RLVR",
-    "stars": 375,
+    "stars": 377,
     "pushed": "2026-06-01T07:16:09Z",
     "archived": false
   },
@@ -2511,7 +2511,7 @@
     "desc": "ロボティクス向けワールドモデル論文集",
     "status": "ok",
     "canonical": "operator22th/awesome-world-models-for-robots",
-    "stars": 144,
+    "stars": 145,
     "pushed": "2026-03-30T07:01:28Z",
     "archived": false
   },
@@ -2544,8 +2544,8 @@
     "desc": "ワールドモデル(動画生成・Embodied AI・自動運転)の論文網羅",
     "status": "ok",
     "canonical": "leofan90/Awesome-World-Models",
-    "stars": 2073,
-    "pushed": "2026-11-25T02:12:24Z",
+    "stars": 2076,
+    "pushed": "2026-12-13T11:12:50Z",
     "archived": false
   },
   "GT-RIPL/Awesome-LLM-Robotics": {
@@ -2555,7 +2555,7 @@
     "desc": "ロボティクス/RLへのLLM・マルチモーダル活用論文集",
     "status": "ok",
     "canonical": "GT-RIPL/Awesome-LLM-Robotics",
-    "stars": 4509,
+    "stars": 4514,
     "pushed": "2026-10-29T04:41:10Z",
     "archived": false
   },
@@ -2566,8 +2566,8 @@
     "desc": "MLLM分野の最有名サーベイ。アーキテクチャ・学習・評価を網羅追跡",
     "status": "ok",
     "canonical": "BradyFU/Awesome-Multimodal-Large-Language-Models",
-    "stars": 18103,
-    "pushed": "2026-10-29T06:10:45Z",
+    "stars": 18098,
+    "pushed": "2026-12-13T13:24:58Z",
     "archived": false
   },
   "jingyi0000/VLM_survey": {
@@ -2577,7 +2577,7 @@
     "desc": "視覚タスク向けVision-Languageモデルの系統的レビュー",
     "status": "ok",
     "canonical": "jingyi0000/VLM_survey",
-    "stars": 3132,
+    "stars": 3131,
     "pushed": "2026-11-16T00:33:07Z",
     "archived": false
   },
@@ -2588,7 +2588,7 @@
     "desc": "著名なVLMとそのアーキテクチャを解説したコレクション",
     "status": "ok",
     "canonical": "gokayfem/awesome-vlm-architectures",
-    "stars": 1373,
+    "stars": 1377,
     "pushed": "2026-10-27T08:57:17Z",
     "archived": false
   },
@@ -2610,7 +2610,7 @@
     "desc": "CLIP等のVLM向けプロンプト/アダプタ学習手法の厳選リスト",
     "status": "ok",
     "canonical": "zhengli97/Awesome-Prompt-Adapter-Learning-for-VLMs-CLIP",
-    "stars": 802,
+    "stars": 803,
     "pushed": "2026-07-17T04:22:18Z",
     "archived": false
   },
@@ -2654,7 +2654,7 @@
     "desc": "MLLMの下流タスク向けチューニング手法サーベイ",
     "status": "ok",
     "canonical": "WenkeHuang/Awesome-MLLM-Tuning",
-    "stars": 104,
+    "stars": 105,
     "pushed": "2026-11-15T09:53:39Z",
     "archived": false
   },
@@ -2676,8 +2676,8 @@
     "desc": "動画理解向けVid-LLMの最新論文・コード・データセット",
     "status": "ok",
     "canonical": "yoloytang/Awesome-LLMs-for-Video-Understanding",
-    "stars": 3308,
-    "pushed": "2026-11-29T09:12:04Z",
+    "stars": 3309,
+    "pushed": "2026-12-08T22:48:33Z",
     "archived": false
   },
   "krantiparida/awesome-audio-visual": {
@@ -2710,7 +2710,7 @@
     "status": "ok",
     "canonical": "ga642381/speech-trident",
     "stars": 1248,
-    "pushed": "2026-07-10T16:30:43Z",
+    "pushed": "2026-12-08T23:00:08Z",
     "archived": false
   },
   "Wenzhe-Liu/awesome-speech-enhancement": {
@@ -2720,7 +2720,7 @@
     "desc": "speech enhancement・音源分離・定位の論文/コード/ツール集",
     "status": "ok",
     "canonical": "WenzheLiu-Speech/awesome-speech-enhancement",
-    "stars": 1253,
+    "stars": 1255,
     "pushed": "2023-11-14T09:00:38Z",
     "archived": false
   },
@@ -2742,8 +2742,8 @@
     "desc": "オーディオ大規模言語モデルの論文・リソース集",
     "status": "ok",
     "canonical": "BinWang28/audio-ai-hub",
-    "stars": 967,
-    "pushed": "2026-11-30T15:44:01Z",
+    "stars": 968,
+    "pushed": "2026-12-07T15:42:44Z",
     "archived": false
   },
   "EmulationAI/awesome-large-audio-models": {
@@ -2775,8 +2775,8 @@
     "desc": "OSSのTTS・音声クローン・音楽生成モデル集",
     "status": "ok",
     "canonical": "wildminder/awesome-ai-voice",
-    "stars": 579,
-    "pushed": "2026-11-04T15:04:35Z",
+    "stars": 584,
+    "pushed": "2026-12-13T18:54:19Z",
     "archived": false
   },
   "JeffC0628/awesome-voice-conversion": {
@@ -2786,7 +2786,7 @@
     "desc": "voice conversion(声質変換)のプロジェクト・コミュニティ集",
     "status": "ok",
     "canonical": "JeffC0628/awesome-voice-conversion",
-    "stars": 271,
+    "stars": 274,
     "pushed": "2026-10-11T03:51:05Z",
     "archived": false
   },
@@ -2808,7 +2808,7 @@
     "desc": "LLMベースのspeech-to-speechモデル/フレームワーク集",
     "status": "ok",
     "canonical": "tleyden/awesome-llm-speech-to-speech",
-    "stars": 72,
+    "stars": 73,
     "pushed": "2025-11-17T12:43:36Z",
     "archived": false
   },
@@ -2819,7 +2819,7 @@
     "desc": "embodied AIのVLA・VLN・マルチモーダル学習の最先端研究集",
     "status": "ok",
     "canonical": "jonyzhang2023/awesome-embodied-vla-va-vln",
-    "stars": 3643,
+    "stars": 3652,
     "pushed": "2026-09-15T04:53:08Z",
     "archived": false
   },
@@ -2830,8 +2830,8 @@
     "desc": "ヒューマノイドロボット学習の論文リスト",
     "status": "ok",
     "canonical": "YanjieZe/awesome-humanoid-robot-learning",
-    "stars": 2925,
-    "pushed": "2026-12-06T13:09:58Z",
+    "stars": 2937,
+    "pushed": "2026-12-14T05:14:46Z",
     "archived": false
   },
   "zchoi/Awesome-Embodied-Robotics-and-Agent": {
@@ -2841,8 +2841,8 @@
     "desc": "LLMを用いたembodied AI/ロボット研究のキュレーション",
     "status": "ok",
     "canonical": "zchoi/Awesome-Embodied-Robotics-and-Agent",
-    "stars": 1932,
-    "pushed": "2026-12-04T02:16:02Z",
+    "stars": 1936,
+    "pushed": "2026-12-14T06:00:55Z",
     "archived": false
   },
   "curieuxjy/Awesome_Quadrupedal_Robots": {
@@ -2863,8 +2863,8 @@
     "desc": "ロボットマニピュレーションの論文・コード集",
     "status": "ok",
     "canonical": "BaiShuanghao/Awesome-Robotics-Manipulation",
-    "stars": 1192,
-    "pushed": "2026-10-29T05:13:59Z",
+    "stars": 1198,
+    "pushed": "2026-12-12T11:40:42Z",
     "archived": false
   },
   "DravenALG/awesome-vla-wam": {
@@ -2874,7 +2874,7 @@
     "desc": "VLAとWorld Action Model(WAM)研究のキュレーション",
     "status": "ok",
     "canonical": "DravenALG/awesome-vla-wam",
-    "stars": 0,
+    "stars": 1,
     "pushed": "2026-12-07T03:49:12Z",
     "archived": false
   },
@@ -2885,7 +2885,7 @@
     "desc": "embodied AI向けVLAモデルのサーベイ論文付きリスト",
     "status": "ok",
     "canonical": "yueen-ma/Awesome-VLA",
-    "stars": 708,
+    "stars": 712,
     "pushed": "2026-12-04T02:19:25Z",
     "archived": false
   },
@@ -2897,7 +2897,7 @@
     "status": "ok",
     "canonical": "Jiaaqiliu/Awesome-VLA-Robotics",
     "stars": 506,
-    "pushed": "2026-12-06T01:16:33Z",
+    "pushed": "2026-12-14T01:56:51Z",
     "archived": false
   },
   "gaiyi7788/awesome-legged-locomotion-learning": {
@@ -2918,8 +2918,8 @@
     "desc": "embodied AIのサーベイ・VLA・データセット・シミュレータ等を網羅",
     "status": "ok",
     "canonical": "wadeKeith/Awesome-Embodied-AI",
-    "stars": 257,
-    "pushed": "2026-12-03T09:22:17Z",
+    "stars": 260,
+    "pushed": "2026-12-14T02:09:45Z",
     "archived": false
   },
   "RayYoh/Awesome-Robot-Learning": {
@@ -2951,7 +2951,7 @@
     "desc": "知識グラフ研究(埋め込み・補完・時系列KG・応用)の論文集",
     "status": "ok",
     "canonical": "shaoxiongji/knowledge-graphs",
-    "stars": 1807,
+    "stars": 1808,
     "pushed": "2022-10-07T16:30:33Z",
     "archived": false
   },
@@ -2995,8 +2995,8 @@
     "desc": "GNNシステム・高速化に関するリソース集",
     "status": "ok",
     "canonical": "ch-wan/awesome-gnn-systems",
-    "stars": 354,
-    "pushed": "2026-12-07T05:21:13Z",
+    "stars": 353,
+    "pushed": "2026-12-14T11:50:37Z",
     "archived": false
   },
   "mengliu1998/awesome-expressive-gnn": {
@@ -3040,7 +3040,7 @@
     "status": "ok",
     "canonical": "guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising",
     "stars": 2640,
-    "pushed": "2026-11-28T01:16:39Z",
+    "pushed": "2026-12-12T02:27:28Z",
     "archived": false
   },
   "WLiK/LLM4Rec-Awesome-Papers": {
@@ -3050,7 +3050,7 @@
     "desc": "LLMを用いた推薦システムの論文・リソース集(サーベイ付き)",
     "status": "ok",
     "canonical": "WLiK/LLM4Rec-Awesome-Papers",
-    "stars": 2338,
+    "stars": 2337,
     "pushed": "2025-03-17T11:31:02Z",
     "archived": false
   },
@@ -3061,7 +3061,7 @@
     "desc": "LLM関連の推薦システム論文集(TOIS採録サーベイ付き)",
     "status": "ok",
     "canonical": "CHIANGEL/Awesome-LLM-for-RecSys",
-    "stars": 1569,
+    "stars": 1570,
     "pushed": "2026-10-26T17:25:13Z",
     "archived": false
   },
@@ -3084,7 +3084,7 @@
     "status": "ok",
     "canonical": "nancheng58/Awesome-LLM4RS-Papers",
     "stars": 766,
-    "pushed": "2026-11-16T07:29:08Z",
+    "pushed": "2026-12-11T06:56:30Z",
     "archived": false
   },
   "YuanchenBei/Awesome-Cold-Start-Recommendation": {
@@ -3116,7 +3116,7 @@
     "desc": "トップ会議・ジャーナルの時系列AI論文・チュートリアル・サーベイ集",
     "status": "ok",
     "canonical": "qingsongedu/awesome-AI-for-time-series-papers",
-    "stars": 1639,
+    "stars": 1642,
     "pushed": "2024-04-06T21:11:38Z",
     "archived": false
   },
@@ -3127,7 +3127,7 @@
     "desc": "時系列・時空間・イベントデータ向けLLM/基盤モデルの論文集",
     "status": "ok",
     "canonical": "qingsongedu/Awesome-TimeSeries-SpatioTemporal-LM-LLM",
-    "stars": 1241,
+    "stars": 1243,
     "pushed": "2024-12-22T08:19:51Z",
     "archived": false
   },
@@ -3138,8 +3138,8 @@
     "desc": "トップAI会議の最新時系列論文・コード集",
     "status": "ok",
     "canonical": "TSCenter/awesome-time-series-papers",
-    "stars": 1170,
-    "pushed": "2026-12-04T01:26:51Z",
+    "stars": 1176,
+    "pushed": "2026-12-13T17:18:34Z",
     "archived": false
   },
   "TongjiFinLab/awesome-time-series-forecasting": {
@@ -3149,7 +3149,7 @@
     "desc": "時系列予測の論文・コード集",
     "status": "ok",
     "canonical": "TongjiFinLab/awesome-time-series-forecasting",
-    "stars": 321,
+    "stars": 334,
     "pushed": "2026-10-22T17:34:01Z",
     "archived": false
   },
@@ -3160,7 +3160,7 @@
     "desc": "基盤モデルによる異常検知の論文集",
     "status": "ok",
     "canonical": "mala-lab/Awesome-Anomaly-Detection-Foundation-Models",
-    "stars": 228,
+    "stars": 231,
     "pushed": "2026-11-16T01:33:14Z",
     "archived": false
   },
@@ -3204,7 +3204,7 @@
     "desc": "時系列解析向けLLM・基盤モデルの論文集",
     "status": "ok",
     "canonical": "SJTU-DMTai/Awesome-Large-Models-for-Time-Series",
-    "stars": 47,
+    "stars": 48,
     "pushed": "2024-10-15T12:44:37Z",
     "archived": false
   },
@@ -3215,8 +3215,8 @@
     "desc": "言語別のMLフレームワーク・ライブラリの定番キュレーションリスト",
     "status": "ok",
     "canonical": "josephmisiti/awesome-machine-learning",
-    "stars": 74975,
-    "pushed": "2026-12-05T21:50:40Z",
+    "stars": 75017,
+    "pushed": "2026-12-13T18:42:20Z",
     "archived": false
   },
   "ChristosChristofidis/awesome-deep-learning": {
@@ -3226,7 +3226,7 @@
     "desc": "DLのチュートリアル・プロジェクト・コミュニティを集めた定番リスト",
     "status": "ok",
     "canonical": "ChristosChristofidis/awesome-deep-learning",
-    "stars": 29265,
+    "stars": 29288,
     "pushed": "2025-05-26T12:28:00Z",
     "archived": false
   },
@@ -3237,7 +3237,7 @@
     "desc": "2012〜2016年の最も引用された重要DL論文Top100",
     "status": "ok",
     "canonical": "terryum/awesome-deep-learning-papers",
-    "stars": 26205,
+    "stars": 26201,
     "pushed": "2024-01-18T13:29:44Z",
     "archived": false
   },
@@ -3293,7 +3293,7 @@
     "status": "ok",
     "canonical": "MinghuiChen43/awesome-deep-phenomena",
     "stars": 413,
-    "pushed": "2026-12-06T22:58:35Z",
+    "pushed": "2026-12-09T16:34:24Z",
     "archived": false
   },
   "jason718/awesome-self-supervised-learning": {
@@ -3336,7 +3336,7 @@
     "desc": "時系列向け自己教師あり学習(SSL4TS)の論文・コード・データ集",
     "status": "ok",
     "canonical": "qingsongedu/Awesome-SSL4TS",
-    "stars": 387,
+    "stars": 388,
     "pushed": "2024-04-28T23:43:39Z",
     "archived": false
   },
@@ -3369,7 +3369,7 @@
     "desc": "責任あるML・解釈性の総合リソースリスト",
     "status": "ok",
     "canonical": "jphall663/awesome-machine-learning-interpretability",
-    "stars": 4089,
+    "stars": 4096,
     "pushed": "2026-06-03T15:17:31Z",
     "archived": false
   },
@@ -3380,7 +3380,7 @@
     "desc": "説明可能AI(XAI)・解釈可能MLの論文とリソース",
     "status": "ok",
     "canonical": "altamiracorp/awesome-xai",
-    "stars": 203,
+    "stars": 204,
     "pushed": "2021-05-04T13:47:04Z",
     "archived": false
   },
@@ -3391,7 +3391,7 @@
     "desc": "説明可能AI/MLの研究資料集",
     "status": "ok",
     "canonical": "wangyongjie-ntu/Awesome-explainable-AI",
-    "stars": 1663,
+    "stars": 1662,
     "pushed": "2026-11-24T03:57:28Z",
     "archived": false
   },
@@ -3413,8 +3413,8 @@
     "desc": "ニューラルネットを理解可能な計算要素へ逆解析する機械的解釈性のリソース集",
     "status": "ok",
     "canonical": "AI-in-Transportation-Lab/awesome-mechanistic-interpretability",
-    "stars": 181,
-    "pushed": "2026-12-07T05:48:06Z",
+    "stars": 184,
+    "pushed": "2026-12-14T12:01:19Z",
     "archived": false
   },
   "MinghuiChen43/awesome-trustworthy-deep-learning": {
@@ -3425,7 +3425,7 @@
     "status": "ok",
     "canonical": "MinghuiChen43/awesome-trustworthy-deep-learning",
     "stars": 394,
-    "pushed": "2026-12-06T23:00:24Z",
+    "pushed": "2026-12-09T16:33:36Z",
     "archived": false
   },
   "dit7ya/awesome-ai-alignment": {
@@ -3468,7 +3468,7 @@
     "desc": "LLM安全性の論文・記事・データセット・ベンチマーク集",
     "status": "ok",
     "canonical": "ydyjya/Awesome-LLM-Safety",
-    "stars": 1921,
+    "stars": 1922,
     "pushed": "2026-07-12T12:25:53Z",
     "archived": false
   },
@@ -3490,7 +3490,7 @@
     "desc": "LLMセキュリティのツール・文献・プロジェクト集",
     "status": "ok",
     "canonical": "corca-ai/awesome-llm-security",
-    "stars": 1728,
+    "stars": 1732,
     "pushed": "2025-08-20T01:27:47Z",
     "archived": false
   },
@@ -3501,7 +3501,7 @@
     "desc": "モデル量子化の論文・コード・ドキュメントのリスト",
     "status": "ok",
     "canonical": "AI-Efficiency/Awesome-Model-Quantization",
-    "stars": 2476,
+    "stars": 2481,
     "pushed": "2026-11-16T03:15:05Z",
     "archived": false
   },
@@ -3556,7 +3556,7 @@
     "desc": "LLMの知識蒸留サーベイ連動の論文集",
     "status": "ok",
     "canonical": "Tebmer/Awesome-Knowledge-Distillation-of-LLMs",
-    "stars": 1320,
+    "stars": 1319,
     "pushed": "2025-03-09T15:06:41Z",
     "archived": false
   },
@@ -3567,8 +3567,8 @@
     "desc": "量子化・枝刈り・蒸留などLLM圧縮の論文とツール集",
     "status": "ok",
     "canonical": "HuangOwen/Awesome-LLM-Compression",
-    "stars": 1903,
-    "pushed": "2026-12-01T20:22:39Z",
+    "stars": 1907,
+    "pushed": "2026-12-14T07:56:17Z",
     "archived": false
   },
   "horseee/Awesome-Efficient-LLM": {
@@ -3578,7 +3578,7 @@
     "desc": "効率的LLM(枝刈り・量子化・蒸留等)のキュレーションリスト",
     "status": "ok",
     "canonical": "horseee/Awesome-Efficient-LLM",
-    "stars": 2050,
+    "stars": 2048,
     "pushed": "2025-06-17T02:35:25Z",
     "archived": false
   },
@@ -3644,8 +3644,8 @@
     "desc": "AutoMLのキュレーションリスト",
     "status": "ok",
     "canonical": "windmaple/awesome-AutoML",
-    "stars": 946,
-    "pushed": "2026-11-30T00:31:01Z",
+    "stars": 945,
+    "pushed": "2026-12-10T05:53:51Z",
     "archived": false
   },
   "automl/awesome-transformer-search": {
@@ -3677,7 +3677,7 @@
     "desc": "FedML連携の連合学習研究・プロダクション統合リスト",
     "status": "ok",
     "canonical": "chaoyanghe/Awesome-Federated-Learning",
-    "stars": 2020,
+    "stars": 2021,
     "pushed": "2022-09-03T20:03:02Z",
     "archived": false
   },
@@ -3699,7 +3699,7 @@
     "desc": "差分プライバシーを用いた連合学習・MLの論文と実装",
     "status": "ok",
     "canonical": "JeffffffFu/Awesome-Differential-Privacy-and-Meachine-Learning",
-    "stars": 384,
+    "stars": 383,
     "pushed": "2025-09-02T17:23:17Z",
     "archived": false
   },
@@ -3743,7 +3743,7 @@
     "desc": "増分学習・継続学習・破滅的忘却の主要会議論文集",
     "status": "ok",
     "canonical": "xialeiliu/Awesome-Incremental-Learning",
-    "stars": 4534,
+    "stars": 4533,
     "pushed": "2026-10-26T02:07:17Z",
     "archived": false
   },
@@ -3809,7 +3809,7 @@
     "desc": "MLOpsツールのキュレーションリスト",
     "status": "ok",
     "canonical": "kelvins/awesome-mlops",
-    "stars": 5328,
+    "stars": 5332,
     "pushed": "2026-10-30T19:41:45Z",
     "archived": false
   },
@@ -3820,7 +3820,7 @@
     "desc": "MLOpsの参考文献・リソース集",
     "status": "ok",
     "canonical": "visenger/awesome-mlops",
-    "stars": 14306,
+    "stars": 14309,
     "pushed": "2024-11-21T14:45:11Z",
     "archived": false
   },
@@ -3831,7 +3831,7 @@
     "desc": "MLのデプロイ・監視・スケーリング用OSSライブラリのリスト",
     "status": "ok",
     "canonical": "EthicalML/awesome-production-machine-learning",
-    "stars": 21140,
+    "stars": 21164,
     "pushed": "2026-12-04T16:19:37Z",
     "archived": false
   },
@@ -3842,7 +3842,7 @@
     "desc": "データ中心AIのリソースキュレーションリスト",
     "status": "ok",
     "canonical": "daochenzha/data-centric-AI",
-    "stars": 1161,
+    "stars": 1163,
     "pushed": "2024-06-26T23:03:47Z",
     "archived": false
   },
@@ -3853,7 +3853,7 @@
     "desc": "データ中心AIのOSS・チュートリアル・研究",
     "status": "ok",
     "canonical": "Data-Centric-AI-Community/awesome-data-centric-ai",
-    "stars": 361,
+    "stars": 362,
     "pushed": "2026-09-29T22:34:15Z",
     "archived": false
   },
@@ -3886,8 +3886,8 @@
     "desc": "医療LLM実践ガイド(Nature Reviews Bioengineering掲載)",
     "status": "ok",
     "canonical": "AI-in-Health/MedLLMsPracticalGuide",
-    "stars": 2049,
-    "pushed": "2026-12-02T02:33:20Z",
+    "stars": 2051,
+    "pushed": "2026-12-09T05:10:49Z",
     "archived": false
   },
   "burglarhobbit/Awesome-Medical-Large-Language-Models": {
@@ -3897,7 +3897,7 @@
     "desc": "医療・ヘルスケア領域のLLM論文を厳選したコレクション",
     "status": "ok",
     "canonical": "burglarhobbit/Awesome-Medical-Large-Language-Models",
-    "stars": 393,
+    "stars": 392,
     "pushed": "2025-05-29T16:58:40Z",
     "archived": false
   },
@@ -3996,8 +3996,8 @@
     "desc": "物理・化学・生物・材料など科学的発見を加速するAIツール・論文集",
     "status": "ok",
     "canonical": "ai4s-research/awesome-ai-for-science",
-    "stars": 2138,
-    "pushed": "2026-12-06T08:36:05Z",
+    "stars": 2150,
+    "pushed": "2026-12-14T08:36:31Z",
     "archived": false
   },
   "shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate": {
@@ -4007,7 +4007,7 @@
     "desc": "気象・気候データ理解向け基盤モデルの包括サーベイ",
     "status": "ok",
     "canonical": "shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate",
-    "stars": 301,
+    "stars": 302,
     "pushed": "2025-02-03T03:03:04Z",
     "archived": false
   },
@@ -4018,7 +4018,7 @@
     "desc": "大規模気象モデル(LWMs)コレクション(AI4Earth)",
     "status": "ok",
     "canonical": "jaychempan/Awesome-LWMs",
-    "stars": 382,
+    "stars": 384,
     "pushed": "2025-06-23T15:14:49Z",
     "archived": false
   },
@@ -4040,7 +4040,7 @@
     "desc": "地球科学AIのチュートリアル・ソフト・データセット・論文集",
     "status": "ok",
     "canonical": "ESIPFed/Awesome-Earth-Artificial-Intelligence",
-    "stars": 255,
+    "stars": 256,
     "pushed": "2026-10-13T01:46:49Z",
     "archived": false
   },
@@ -4096,7 +4096,7 @@
     "status": "ok",
     "canonical": "AspirinCode/awesome-AI4MolConformation-MD",
     "stars": 312,
-    "pushed": "2026-12-07T04:29:45Z",
+    "pushed": "2026-12-12T15:51:08Z",
     "archived": false
   },
   "OpenDriveLab/Birds-eye-view-Perception": {
@@ -4106,7 +4106,7 @@
     "desc": "BEV知覚研究とクックブック(IEEE T-PAMI 2023)",
     "status": "ok",
     "canonical": "OpenDriveLab/Birds-eye-view-Perception",
-    "stars": 1391,
+    "stars": 1392,
     "pushed": "2025-07-21T02:34:06Z",
     "archived": false
   },
@@ -4194,7 +4194,7 @@
     "desc": "軌道・運動予測の包括的論文集",
     "status": "ok",
     "canonical": "colorfulfuture/Awesome-Trajectory-Motion-Prediction-Papers",
-    "stars": 1148,
+    "stars": 1149,
     "pushed": "2026-07-16T17:48:41Z",
     "archived": false
   },
@@ -4260,8 +4260,8 @@
     "desc": "大規模言語モデル向けベンチマーク一覧",
     "status": "ok",
     "canonical": "SihyeongPark/Awesome-LLM-Benchmark",
-    "stars": 13,
-    "pushed": "2026-12-01T04:12:47Z",
+    "stars": 15,
+    "pushed": "2026-12-10T07:53:04Z",
     "archived": false
   },
   "leobeeson/llm_benchmarks": {
@@ -4271,7 +4271,7 @@
     "desc": "LLM評価用ベンチマーク・データセットのコレクション",
     "status": "ok",
     "canonical": "leobeeson/llm_benchmarks",
-    "stars": 581,
+    "stars": 582,
     "pushed": "2024-07-13T13:25:20Z",
     "archived": false
   },
@@ -4282,7 +4282,7 @@
     "desc": "医療AI・NLP・マルチモーダル等のLLM向けデータセット集",
     "status": "ok",
     "canonical": "ahammadmejbah/Awesome-Datasets-Hub",
-    "stars": 150,
+    "stars": 151,
     "pushed": "2026-06-20T07:06:51Z",
     "archived": false
   },
@@ -4304,7 +4304,7 @@
     "desc": "LLM駆動エージェントの論文・リポジトリ・ブログ集",
     "status": "ok",
     "canonical": "hyp1231/awesome-llm-powered-agent",
-    "stars": 2258,
+    "stars": 2262,
     "pushed": "2025-04-30T03:42:08Z",
     "archived": false
   },
@@ -4326,7 +4326,7 @@
     "desc": "LLMエージェントの手法・応用・課題サーベイの論文集",
     "status": "ok",
     "canonical": "luo-junyu/Awesome-Agent-Papers",
-    "stars": 2881,
+    "stars": 2884,
     "pushed": "2026-11-12T15:22:32Z",
     "archived": false
   },
@@ -4337,8 +4337,8 @@
     "desc": "AIエージェント研究論文集(工学・メモリ・評価・ワークフロー)",
     "status": "ok",
     "canonical": "VoltAgent/awesome-ai-agent-papers",
-    "stars": 1932,
-    "pushed": "2026-11-29T11:46:45Z",
+    "stars": 1944,
+    "pushed": "2026-12-13T05:16:50Z",
     "archived": false
   },
   "Jenqyang/Awesome-AI-Agents": {
@@ -4348,8 +4348,8 @@
     "desc": "LLM駆動の自律エージェントコレクション",
     "status": "ok",
     "canonical": "Jenqyang/Awesome-AI-Agents",
-    "stars": 1281,
-    "pushed": "2026-12-04T02:46:46Z",
+    "stars": 1287,
+    "pushed": "2026-12-11T05:08:13Z",
     "archived": false
   },
   "kaushikb11/awesome-llm-agents": {
@@ -4359,8 +4359,8 @@
     "desc": "LLMエージェントフレームワークの厳選リスト",
     "status": "ok",
     "canonical": "kaushikb11/awesome-llm-agents",
-    "stars": 1633,
-    "pushed": "2026-12-06T07:05:31Z",
+    "stars": 1637,
+    "pushed": "2026-12-13T13:01:27Z",
     "archived": false
   },
   "junhua/awesome-llm-agents": {
@@ -4381,8 +4381,8 @@
     "desc": "GUIエージェント論文の厳選リスト",
     "status": "ok",
     "canonical": "OSU-NLP-Group/GUI-Agents-Paper-List",
-    "stars": 936,
-    "pushed": "2026-12-07T04:58:49Z",
+    "stars": 940,
+    "pushed": "2026-12-13T23:49:04Z",
     "archived": false
   },
   "ranpox/awesome-computer-use": {
@@ -4392,7 +4392,7 @@
     "desc": "Computer-use GUIエージェントの動画・ブログ・論文・プロジェクト集",
     "status": "ok",
     "canonical": "ranpox/awesome-computer-use",
-    "stars": 593,
+    "stars": 594,
     "pushed": "2026-04-15T09:56:59Z",
     "archived": false
   },
@@ -4403,7 +4403,7 @@
     "desc": "マルチモーダルGUIエージェントの論文・リソース集",
     "status": "ok",
     "canonical": "showlab/Awesome-GUI-Agent",
-    "stars": 1223,
+    "stars": 1225,
     "pushed": "2025-08-17T15:58:09Z",
     "archived": false
   },
@@ -4425,7 +4425,7 @@
     "desc": "Mambaの論文・チュートリアル・実装を分野横断で網羅した代表的キュレーション",
     "status": "ok",
     "canonical": "XiudingCai/Awesome-Mamba-Collection",
-    "stars": 773,
+    "stars": 775,
     "pushed": "2026-08-05T05:16:33Z",
     "archived": false
   },
@@ -4480,7 +4480,7 @@
     "desc": "KANのライブラリ・実装・論文・チュートリアルを網羅する事実上の標準リスト",
     "status": "ok",
     "canonical": "mintisan/awesome-kan",
-    "stars": 3296,
+    "stars": 3297,
     "pushed": "2026-10-13T02:22:19Z",
     "archived": false
   },
@@ -4491,7 +4491,7 @@
     "desc": "arXivから抽出したKAN論文の完全リスト",
     "status": "ok",
     "canonical": "RamtinMoslemi/KAN-Papers",
-    "stars": 13,
+    "stars": 14,
     "pushed": "2026-05-19T01:18:39Z",
     "archived": false
   },
@@ -4535,7 +4535,7 @@
     "desc": "RWKVのコンピュータビジョン応用論文を集めたリスト",
     "status": "ok",
     "canonical": "Yaziwel/Awesome-RWKV-in-Vision",
-    "stars": 247,
+    "stars": 248,
     "pushed": "2025-06-19T15:29:49Z",
     "archived": false
   },
@@ -4556,8 +4556,8 @@
     "subfield": "neuro-symbolic(LLM)",
     "desc": "LLM時代のニューロシンボリック学習の最新動向を追うリスト",
     "status": "ok",
-    "canonical": "LAMDA-NeSy/Awesome-LLM-Reasoning-with-NeSy",
-    "stars": 338,
+    "canonical": "NJUAgent/Awesome-LLM-Reasoning-with-NeSy",
+    "stars": 337,
     "pushed": "2025-06-19T11:31:28Z",
     "archived": false
   },
@@ -4568,7 +4568,7 @@
     "desc": "NLP応用中心のニューラル記号AI論文集",
     "status": "ok",
     "canonical": "ccclyu/awesome-deeplogic",
-    "stars": 302,
+    "stars": 303,
     "pushed": "2024-08-17T14:59:36Z",
     "archived": false
   },
@@ -4601,7 +4601,7 @@
     "desc": "SNN分野の難関会議・誌論文とコード実装をまとめたリスト",
     "status": "ok",
     "canonical": "AXYZdong/awesome-snn-conference-paper",
-    "stars": 476,
+    "stars": 477,
     "pushed": "2026-11-30T03:25:46Z",
     "archived": false
   },
@@ -4623,7 +4623,7 @@
     "desc": "SNNのASIC/FPGA等ニューロモルフィックハードウェア論文集",
     "status": "ok",
     "canonical": "open-neuromorphic/awesome-neuromorphic-hw",
-    "stars": 227,
+    "stars": 226,
     "pushed": "2023-11-04T09:00:51Z",
     "archived": false
   },
@@ -4634,7 +4634,7 @@
     "desc": "量子デバイス上で動くMLアルゴリズムの論文・資料キュレーション",
     "status": "ok",
     "canonical": "artix41/awesome-quantum-ml",
-    "stars": 532,
+    "stars": 533,
     "pushed": "2024-06-11T07:18:36Z",
     "archived": false
   },
@@ -4645,7 +4645,7 @@
     "desc": "QMLの基礎・アルゴリズム・教材・プロジェクトを大規模に収集",
     "status": "ok",
     "canonical": "krishnakumarsekar/awesome-quantum-machine-learning",
-    "stars": 3720,
+    "stars": 3719,
     "pushed": "2024-05-07T21:09:28Z",
     "archived": false
   },
@@ -4657,7 +4657,7 @@
     "status": "ok",
     "canonical": "marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning",
     "stars": 637,
-    "pushed": "2026-11-29T22:37:22Z",
+    "pushed": "2026-12-13T09:10:18Z",
     "archived": false
   },
   "sekwiatkowski/awesome-capsule-networks": {
@@ -4667,7 +4667,7 @@
     "desc": "Dynamic Routing/EM Routing等カプセルネットの主要論文・実装集",
     "status": "ok",
     "canonical": "sekwiatkowski/awesome-capsule-networks",
-    "stars": 973,
+    "stars": 974,
     "pushed": "2020-02-24T17:12:38Z",
     "archived": false
   },
@@ -4733,7 +4733,7 @@
     "desc": "転移学習分野の最大級リポジトリ。論文・コード・データセットを網羅",
     "status": "ok",
     "canonical": "jindongwang/transferlearning",
-    "stars": 14386,
+    "stars": 14382,
     "pushed": "2025-02-18T22:06:58Z",
     "archived": false
   },
@@ -4777,7 +4777,7 @@
     "desc": "ACM CSUR 2025採択のタスク指向OOD検出サーベイに対応する論文リスト",
     "status": "ok",
     "canonical": "shuolucs/Awesome-Out-Of-Distribution-Detection",
-    "stars": 175,
+    "stars": 177,
     "pushed": "2026-01-02T13:11:09Z",
     "archived": false
   },
@@ -4799,7 +4799,7 @@
     "desc": "視覚言語モデル時代の一般化OOD検出サーベイ(TMLR2025)対応リスト",
     "status": "ok",
     "canonical": "AtsuMiyai/Awesome-OOD-VLM",
-    "stars": 103,
+    "stars": 104,
     "pushed": "2025-06-16T13:38:11Z",
     "archived": false
   },
@@ -4810,7 +4810,7 @@
     "desc": "オープンセット認識・OOD・オープンワールド認識の論文を集めた定番リスト",
     "status": "ok",
     "canonical": "gary23ai/awesome_OpenSetRecognition_list",
-    "stars": 1210,
+    "stars": 1211,
     "pushed": "2024-03-01T20:20:42Z",
     "archived": false
   },
@@ -4843,7 +4843,7 @@
     "desc": "SFDA/TTBA/TTIA/OTTA等を網羅したテスト時適応の定番リスト",
     "status": "ok",
     "canonical": "tim-learn/awesome-test-time-adaptation",
-    "stars": 1333,
+    "stars": 1334,
     "pushed": "2025-11-14T11:14:42Z",
     "archived": false
   },
@@ -4865,7 +4865,7 @@
     "desc": "半教師あり学習の論文・手法をCV/NLP/生成/グラフ別に整理",
     "status": "ok",
     "canonical": "yassouali/awesome-semi-supervised-learning",
-    "stars": 1854,
+    "stars": 1855,
     "pushed": "2024-05-24T02:46:31Z",
     "archived": false
   },
@@ -4887,7 +4887,7 @@
     "desc": "ノイズラベル学習の論文・コード・サーベイを網羅した最大級リスト",
     "status": "ok",
     "canonical": "subeeshvasu/Awesome-Learning-with-Label-Noise",
-    "stars": 2717,
+    "stars": 2716,
     "pushed": "2025-05-03T11:47:41Z",
     "archived": false
   },
@@ -4898,7 +4898,7 @@
     "desc": "ノイズラベル学習のサーベイに対応する論文リスト",
     "status": "ok",
     "canonical": "songhwanjun/Awesome-Noisy-Labels",
-    "stars": 574,
+    "stars": 573,
     "pushed": "2023-02-13T01:32:00Z",
     "archived": false
   },
@@ -4920,7 +4920,7 @@
     "desc": "クラス不均衡/長尾学習の論文・コード・フレームワーク・ライブラリを総覧",
     "status": "ok",
     "canonical": "ZhiningLiu1998/awesome-imbalanced-learning",
-    "stars": 1533,
+    "stars": 1534,
     "pushed": "2026-12-04T08:08:27Z",
     "archived": false
   },
@@ -4931,7 +4931,7 @@
     "desc": "能動学習の論文・ツール・ベンチマークを集めたリスト",
     "status": "ok",
     "canonical": "baifanxxx/awesome-active-learning",
-    "stars": 811,
+    "stars": 812,
     "pushed": "2026-03-26T13:22:40Z",
     "archived": false
   },
@@ -4997,8 +4997,8 @@
     "desc": "深層学習の予測的不確実性推定のサーベイ・論文・コードを網羅した活発なリスト",
     "status": "ok",
     "canonical": "ENSTA-U2IS-AI/awesome-uncertainty-deeplearning",
-    "stars": 829,
-    "pushed": "2026-11-29T06:06:10Z",
+    "stars": 831,
+    "pushed": "2026-12-07T08:48:16Z",
     "archived": false
   },
   "valeman/awesome-conformal-prediction": {
@@ -5008,8 +5008,8 @@
     "desc": "分布フリー不確実性定量化(CP)の動画・論文・ライブラリを集めた充実リスト",
     "status": "ok",
     "canonical": "valeman/awesome-conformal-prediction",
-    "stars": 1352,
-    "pushed": "2026-12-05T09:43:34Z",
+    "stars": 1355,
+    "pushed": "2026-12-11T20:58:11Z",
     "archived": false
   },
   "janosh/awesome-normalizing-flows": {
@@ -5019,7 +5019,7 @@
     "desc": "正規化フローの論文・実装(PyTorch/JAX/Julia)・動画を集めた代表的リスト",
     "status": "ok",
     "canonical": "janosh/awesome-normalizing-flows",
-    "stars": 1646,
+    "stars": 1647,
     "pushed": "2026-12-02T05:50:10Z",
     "archived": false
   },
@@ -5030,7 +5030,7 @@
     "desc": "フローマッチング・確率的補間関連研究をまとめた活発なリスト",
     "status": "ok",
     "canonical": "dongzhuoyao/awesome-flow-matching",
-    "stars": 701,
+    "stars": 702,
     "pushed": "2026-04-12T08:54:45Z",
     "archived": false
   },
@@ -5052,7 +5052,7 @@
     "desc": "Neural ODE/SDE/CDE・力学系・制御・数値解法の交差領域を網羅",
     "status": "ok",
     "canonical": "Zymrael/awesome-neural-ode",
-    "stars": 1553,
+    "stars": 1551,
     "pushed": "2024-09-13T16:20:13Z",
     "archived": false
   },
@@ -5085,7 +5085,7 @@
     "desc": "再現可能な因果推論・因果ML手法のインデックス(サーベイ論文付き)",
     "status": "ok",
     "canonical": "rguo12/awesome-causality-algorithms",
-    "stars": 3309,
+    "stars": 3311,
     "pushed": "2026-11-16T03:11:44Z",
     "archived": false
   },
@@ -5118,7 +5118,7 @@
     "desc": "GFlowNetの基礎論文・応用・チュートリアルを集めた中心的リスト",
     "status": "ok",
     "canonical": "zdhNarsil/Awesome-GFlowNets",
-    "stars": 505,
+    "stars": 504,
     "pushed": "2024-10-01T19:10:20Z",
     "archived": false
   },
@@ -5129,7 +5129,7 @@
     "desc": "ACM CSUR掲載サーベイ対応の拡散・スコアベース・SDE生成モデル論文分類",
     "status": "ok",
     "canonical": "YangLing0818/Diffusion-Models-Papers-Survey-Taxonomy",
-    "stars": 3368,
+    "stars": 3369,
     "pushed": "2025-09-27T02:49:32Z",
     "archived": false
   },
@@ -5162,7 +5162,7 @@
     "desc": "教師あり/教師なし/クロスモーダルReIDを網羅した大規模論文リスト",
     "status": "ok",
     "canonical": "bismex/Awesome-person-re-identification",
-    "stars": 1370,
+    "stars": 1371,
     "pushed": "2024-06-18T00:18:05Z",
     "archived": false
   },
@@ -5183,8 +5183,8 @@
     "subfield": "Scene Graph",
     "desc": "LLM/非LLM手法・2D/3D/動画を網羅する活発なシーングラフ生成リスト",
     "status": "ok",
-    "canonical": "ChocoWu/Awesome-Scene-Graph-Generation",
-    "stars": 733,
+    "canonical": "scene-graph/Awesome-Scene-Graph-Generation",
+    "stars": 734,
     "pushed": "2026-11-29T12:27:23Z",
     "archived": false
   },
@@ -5195,7 +5195,7 @@
     "desc": "ロボティクス応用を含む3Dシーングラフ専門リスト",
     "status": "ok",
     "canonical": "dennisrotondi/awesome-3D-scene-graphs",
-    "stars": 188,
+    "stars": 192,
     "pushed": "2026-12-02T15:18:34Z",
     "archived": false
   },
@@ -5239,7 +5239,7 @@
     "desc": "群衆計数の定番リスト。データセット・コード付きで活発",
     "status": "ok",
     "canonical": "gjy3035/Awesome-Crowd-Counting",
-    "stars": 2617,
+    "stars": 2619,
     "pushed": "2026-01-24T01:40:31Z",
     "archived": false
   },
@@ -5316,7 +5316,7 @@
     "desc": "手姿勢推定/トラッキング(3D含む)の定番リスト",
     "status": "ok",
     "canonical": "xinghaochen/awesome-hand-pose-estimation",
-    "stars": 3424,
+    "stars": 3423,
     "pushed": "2026-06-28T14:22:34Z",
     "archived": false
   },
@@ -5327,7 +5327,7 @@
     "desc": "産業画像の異常/欠陥検出の論文・データセット集(非常に活発)",
     "status": "ok",
     "canonical": "M-3LAB/awesome-industrial-anomaly-detection",
-    "stars": 3884,
+    "stars": 3898,
     "pushed": "2026-12-04T06:12:04Z",
     "archived": false
   },
@@ -5338,8 +5338,8 @@
     "desc": "点群・マルチモーダル3D異常検出のサーベイリポジトリ",
     "status": "ok",
     "canonical": "M-3LAB/awesome-3d-anomaly-detection",
-    "stars": 161,
-    "pushed": "2026-12-06T20:19:51Z",
+    "stars": 164,
+    "pushed": "2026-12-13T11:06:36Z",
     "archived": false
   },
   "vlislab2022/Awesome-Events-Deep-Learning": {
@@ -5371,7 +5371,7 @@
     "desc": "IJCV2026サーベイ「Deep Learning-Based Object Pose Estimation」のプロジェクトページ",
     "status": "ok",
     "canonical": "CNJianLiu/Awesome-Object-Pose-Estimation",
-    "stars": 462,
+    "stars": 464,
     "pushed": "2026-01-22T06:50:22Z",
     "archived": false
   },
@@ -5382,7 +5382,7 @@
     "desc": "6D物体姿勢推定の論文・コードまとめ",
     "status": "ok",
     "canonical": "GeorgeDu/6d-object-pose-estimation",
-    "stars": 203,
+    "stars": 204,
     "pushed": "2023-06-22T18:34:55Z",
     "archived": false
   },
@@ -5393,7 +5393,7 @@
     "desc": "汎化可能な6DoF物体姿勢推定の最新論文集",
     "status": "ok",
     "canonical": "liuyuan-pal/Awesome-generalizable-6D-object-pose",
-    "stars": 327,
+    "stars": 328,
     "pushed": "2023-04-25T06:57:01Z",
     "archived": false
   },
@@ -5404,7 +5404,7 @@
     "desc": "カモフラージュ/隠蔽物体検出の厳選リソース集",
     "status": "ok",
     "canonical": "visionxiang/awesome-camouflaged-object-detection",
-    "stars": 505,
+    "stars": 508,
     "pushed": "2026-09-17T12:58:00Z",
     "archived": false
   },
@@ -5437,7 +5437,7 @@
     "desc": "深層学習ベース動画圧縮の論文リスト",
     "status": "ok",
     "canonical": "ppingzhang/Awesome-Deep-Learning-Based-Video-Compression",
-    "stars": 301,
+    "stars": 302,
     "pushed": "2025-09-27T09:52:46Z",
     "archived": false
   },
@@ -5460,7 +5460,7 @@
     "status": "ok",
     "canonical": "MarkMoHR/Awesome-Image-Colorization",
     "stars": 1166,
-    "pushed": "2026-11-27T06:40:51Z",
+    "pushed": "2026-12-10T02:57:49Z",
     "archived": false
   },
   "SerialLain3170/AwesomeAnimeResearch": {
@@ -5470,7 +5470,7 @@
     "desc": "アニメ/漫画研究の論文・データセット集(生成・カラー化・キャラアニメ等)",
     "status": "ok",
     "canonical": "SerialLain3170/AwesomeAnimeResearch",
-    "stars": 1259,
+    "stars": 1261,
     "pushed": "2026-07-20T22:49:51Z",
     "archived": false
   },
@@ -5481,7 +5481,7 @@
     "desc": "スケッチベース深層学習の論文集(線画カラー化・ベクトル化等)",
     "status": "ok",
     "canonical": "qyzdao/Sketch-Based-Deep-Learning",
-    "stars": 180,
+    "stars": 179,
     "pushed": "2021-05-31T18:23:43Z",
     "archived": false
   },
@@ -5503,7 +5503,7 @@
     "desc": "低照度画像強調のデータセット/手法/論文/評価指標を網羅(活発)",
     "status": "ok",
     "canonical": "zhihongz/awesome-low-light-image-enhancement",
-    "stars": 1860,
+    "stars": 1862,
     "pushed": "2026-11-02T02:46:30Z",
     "archived": false
   },
@@ -5525,7 +5525,7 @@
     "desc": "サーベイ「Deep Image Restoration」付随、denoise/deblur/SR/dehaze/derain等横断",
     "status": "ok",
     "canonical": "TaoWangzj/Awesome-Image-Restoration",
-    "stars": 25,
+    "stars": 26,
     "pushed": "2025-11-10T02:19:09Z",
     "archived": false
   },
@@ -5569,7 +5569,7 @@
     "desc": "IQA論文/データセット/コードの包括集(非常に活発)",
     "status": "ok",
     "canonical": "chaofengc/Awesome-Image-Quality-Assessment",
-    "stars": 1555,
+    "stars": 1557,
     "pushed": "2026-11-28T06:10:21Z",
     "archived": false
   },
@@ -5734,7 +5734,7 @@
     "desc": "LLMによる生成的情報抽出(NER/RE/EE)の論文集",
     "status": "ok",
     "canonical": "quqxui/Awesome-LLM4IE-Papers",
-    "stars": 1063,
+    "stars": 1062,
     "pushed": "2024-11-18T07:52:03Z",
     "archived": false
   },
@@ -5745,7 +5745,7 @@
     "desc": "関係抽出に特化したリソースリスト",
     "status": "ok",
     "canonical": "roomylee/awesome-relation-extraction",
-    "stars": 1225,
+    "stars": 1226,
     "pushed": "2022-01-27T14:46:32Z",
     "archived": false
   },
@@ -5844,7 +5844,7 @@
     "desc": "LLM生成テキスト・コード検出の論文リスト",
     "status": "ok",
     "canonical": "Xianjun-Yang/Awesome_papers_on_LLMs_detection",
-    "stars": 293,
+    "stars": 294,
     "pushed": "2026-11-07T19:08:34Z",
     "archived": false
   },
@@ -5866,7 +5866,7 @@
     "desc": "LLM事前学習のデータ・フレームワーク・手法リソース集",
     "status": "ok",
     "canonical": "RUCAIBox/awesome-llm-pretraining",
-    "stars": 426,
+    "stars": 427,
     "pushed": "2025-04-29T11:44:54Z",
     "archived": false
   },
@@ -5877,7 +5877,7 @@
     "desc": "事前学習コーパス・指示/選好/評価データセットを5観点で整理",
     "status": "ok",
     "canonical": "lmmlzn/Awesome-LLMs-Datasets",
-    "stars": 1487,
+    "stars": 1488,
     "pushed": "2026-03-11T03:47:03Z",
     "archived": false
   },
@@ -5888,8 +5888,8 @@
     "desc": "「LLM × DATA」サーベイ公式リポジトリ",
     "status": "ok",
     "canonical": "OpenDataBox/awesome-data-llm",
-    "stars": 840,
-    "pushed": "2026-12-02T06:02:12Z",
+    "stars": 843,
+    "pushed": "2026-12-09T05:08:37Z",
     "archived": false
   },
   "VanillaCreamer/Awesome-Personalized-LLMs": {
@@ -5900,7 +5900,7 @@
     "status": "ok",
     "canonical": "VanillaCreamer/Awesome-Personalized-LLMs",
     "stars": 82,
-    "pushed": "2026-12-03T03:56:23Z",
+    "pushed": "2026-12-14T11:54:25Z",
     "archived": false
   },
   "TsinghuaC3I/Awesome-Memory-for-Agents": {
@@ -5910,7 +5910,7 @@
     "desc": "言語エージェントの記憶(ユーザプロファイル・対話履歴)に関する論文集",
     "status": "ok",
     "canonical": "TsinghuaC3I/Awesome-Memory-for-Agents",
-    "stars": 677,
+    "stars": 679,
     "pushed": "2026-11-18T03:52:24Z",
     "archived": false
   },
@@ -5921,7 +5921,7 @@
     "desc": "コード向け言語モデル研究とデータセットの網羅的キュレーション",
     "status": "ok",
     "canonical": "codefuse-ai/Awesome-Code-LLM",
-    "stars": 3456,
+    "stars": 3458,
     "pushed": "2026-05-20T07:33:12Z",
     "archived": false
   },
@@ -5976,7 +5976,7 @@
     "desc": "金融市場のLLM・深層学習戦略・ツールの定番リスト",
     "status": "ok",
     "canonical": "georgezouq/awesome-ai-in-finance",
-    "stars": 6809,
+    "stars": 6821,
     "pushed": "2026-11-12T05:25:29Z",
     "archived": false
   },
@@ -5987,7 +5987,7 @@
     "desc": "論文「Large Language Models in Finance」の関連研究・ベンチ・データセット集",
     "status": "ok",
     "canonical": "adlnlp/FinLLMs",
-    "stars": 393,
+    "stars": 394,
     "pushed": "2025-04-10T04:56:44Z",
     "archived": false
   },
@@ -5998,7 +5998,7 @@
     "desc": "判決予測・契約分類・判例検索・法務QA等のLegalNLPリソース集",
     "status": "ok",
     "canonical": "maastrichtlawtech/awesome-legal-nlp",
-    "stars": 350,
+    "stars": 349,
     "pushed": "2025-10-14T08:56:41Z",
     "archived": false
   },
@@ -6009,7 +6009,7 @@
     "desc": "司法AI向けのコーパス・ベンチ・QA・要約データセットを集約",
     "status": "ok",
     "canonical": "CSHaitao/Awesome-LegalAI-Resources",
-    "stars": 322,
+    "stars": 323,
     "pushed": "2023-07-15T14:08:36Z",
     "archived": false
   },
@@ -6031,7 +6031,7 @@
     "desc": "トップ会議・ジャーナルの教育向けAI/LLM論文を収集",
     "status": "ok",
     "canonical": "GeminiLight/awesome-ai-llm4education",
-    "stars": 225,
+    "stars": 227,
     "pushed": "2026-10-23T11:31:32Z",
     "archived": false
   },
@@ -6042,7 +6042,7 @@
     "desc": "RSFMの論文・データセット・ベンチ・事前学習重みを網羅(活発)",
     "status": "ok",
     "canonical": "Jack-bo1220/Awesome-Remote-Sensing-Foundation-Models",
-    "stars": 1988,
+    "stars": 1993,
     "pushed": "2026-05-07T14:14:37Z",
     "archived": false
   },
@@ -6053,8 +6053,8 @@
     "desc": "衛星・航空画像の深層学習手法の超大規模リファレンス",
     "status": "ok",
     "canonical": "satellite-image-deep-learning/techniques",
-    "stars": 10329,
-    "pushed": "2026-12-05T13:53:07Z",
+    "stars": 10330,
+    "pushed": "2026-12-12T14:12:51Z",
     "archived": false
   },
   "xiaoaoran/awesome-rsfms": {
@@ -6075,8 +6075,8 @@
     "desc": "RS変化検出のデータセット・手法・サーベイ集",
     "status": "ok",
     "canonical": "wenhwu/awesome-remote-sensing-change-detection",
-    "stars": 2386,
-    "pushed": "2026-09-09T08:17:49Z",
+    "stars": 2390,
+    "pushed": "2026-12-09T06:39:51Z",
     "archived": false
   },
   "brycejohnston/awesome-agriculture": {
@@ -6085,9 +6085,9 @@
     "subfield": "農業AI",
     "desc": "農業・農場・園芸向けOSS技術(ML・GIS・リモセン・ロボティクス含む)の定番リスト",
     "status": "ok",
-    "canonical": "brycejohnston/awesome-agriculture",
-    "stars": 1931,
-    "pushed": "2026-12-06T21:26:01Z",
+    "canonical": "growingdatafoundation/awesome-agriculture",
+    "stars": 1935,
+    "pushed": "2026-12-10T20:28:55Z",
     "archived": false
   },
   "px39n/Awesome-Precision-Agriculture": {
@@ -6108,8 +6108,8 @@
     "desc": "原子論的機械学習プロジェクト約510件をスコア付きランキング(活発)",
     "status": "ok",
     "canonical": "JuDFTteam/best-of-atomistic-machine-learning",
-    "stars": 740,
-    "pushed": "2026-12-04T09:39:39Z",
+    "stars": 741,
+    "pushed": "2026-12-13T15:24:41Z",
     "archived": false
   },
   "sherrylixuecheng/awesome-ai4chem": {
@@ -6130,7 +6130,7 @@
     "desc": "現代材料科学におけるマテリアルズ・インフォマティクスの取り組み集",
     "status": "ok",
     "canonical": "tilde-lab/awesome-materials-informatics",
-    "stars": 536,
+    "stars": 538,
     "pushed": "2026-11-24T19:11:42Z",
     "archived": false
   },
@@ -6141,7 +6141,7 @@
     "desc": "PINNの必読論文集。並列化・加速・転移学習・不確実性定量化・応用で整理",
     "status": "ok",
     "canonical": "idrl-lab/PINNpapers",
-    "stars": 1561,
+    "stars": 1560,
     "pushed": "2023-12-08T21:59:16Z",
     "archived": false
   },
@@ -6153,7 +6153,7 @@
     "status": "ok",
     "canonical": "AI-in-Transportation-Lab/awesome-pinns",
     "stars": 150,
-    "pushed": "2026-12-07T06:09:26Z",
+    "pushed": "2026-12-14T12:23:48Z",
     "archived": false
   },
   "frutik/awesome-search": {
@@ -6163,8 +6163,8 @@
     "desc": "EC検索を中心にセマンティック検索・LTR・クエリ理解・検索品質を網羅",
     "status": "ok",
     "canonical": "frutik/awesome-search",
-    "stars": 1575,
-    "pushed": "2026-12-02T07:27:05Z",
+    "stars": 1576,
+    "pushed": "2026-12-14T08:40:37Z",
     "archived": false
   },
   "yuzhimanhua/Awesome-Scientific-Language-Models": {
@@ -6207,8 +6207,8 @@
     "desc": "LLM推論最適化手法をレイテンシ/スループット/メモリ別に分類した網羅的まとめ",
     "status": "ok",
     "canonical": "sihyeong/Awesome-LLM-Inference-Engine",
-    "stars": 258,
-    "pushed": "2026-12-07T02:09:19Z",
+    "stars": 261,
+    "pushed": "2026-12-14T07:25:31Z",
     "archived": false
   },
   "dujiangsu/Awesome-MLSys": {
@@ -6229,7 +6229,7 @@
     "desc": "大規模モデルの分散学習・推論に関するプロジェクトと論文の厳選リスト",
     "status": "ok",
     "canonical": "Shenggan/awesome-distributed-ml",
-    "stars": 279,
+    "stars": 278,
     "pushed": "2024-10-08T08:53:11Z",
     "archived": false
   },
@@ -6240,7 +6240,7 @@
     "desc": "AIシステム論文と産業実践(OSDI/NSDI/MLSys等、LLM・GenAI含む)を集めた定番",
     "status": "ok",
     "canonical": "HuaizhengZhang/AI-Infra-from-Zero-to-Hero",
-    "stars": 4487,
+    "stars": 4493,
     "pushed": "2025-07-25T02:24:35Z",
     "archived": false
   },
@@ -6317,7 +6317,7 @@
     "desc": "データ拡張の手法・ライブラリ・論文を幅広く集めたレビュー",
     "status": "ok",
     "canonical": "AgaMiko/data-augmentation-review",
-    "stars": 1635,
+    "stars": 1634,
     "pushed": "2026-11-03T09:16:33Z",
     "archived": false
   },
@@ -6328,7 +6328,7 @@
     "desc": "テーブルデータ深層学習の論文とパッケージ集(Yandex Research)",
     "status": "ok",
     "canonical": "yandex-research/rtdl",
-    "stars": 1168,
+    "stars": 1169,
     "pushed": "2026-04-17T09:43:50Z",
     "archived": false
   },
@@ -6361,7 +6361,7 @@
     "desc": "ベクトル検索のライブラリ・サービス・論文集(Faiss, Annoy等)",
     "status": "ok",
     "canonical": "currentslab/awesome-vector-search",
-    "stars": 1595,
+    "stars": 1597,
     "pushed": "2026-07-06T04:12:57Z",
     "archived": false
   },
@@ -6372,7 +6372,7 @@
     "desc": "感情コンピューティングの論文・ソフト・OSS・リソース集",
     "status": "ok",
     "canonical": "AmrMKayid/awesome-affective-computing",
-    "stars": 196,
+    "stars": 198,
     "pushed": "2019-11-15T12:21:40Z",
     "archived": false
   },
@@ -6405,7 +6405,7 @@
     "desc": "手話認識(SLR)・翻訳(SLT)等の論文リスト(活発)",
     "status": "ok",
     "canonical": "ZechengLi19/Awesome-Sign-Language",
-    "stars": 233,
+    "stars": 232,
     "pushed": "2025-11-29T15:04:56Z",
     "archived": false
   },
@@ -6449,7 +6449,7 @@
     "desc": "音楽に応用された深層学習の論文・学位論文集",
     "status": "ok",
     "canonical": "ybayle/awesome-deep-learning-music",
-    "stars": 3006,
+    "stars": 3005,
     "pushed": "2023-12-15T16:51:26Z",
     "archived": false
   },
@@ -6504,7 +6504,7 @@
     "desc": "時系列行動セグメンテーションの論文・データセット集(活発)",
     "status": "ok",
     "canonical": "nus-cvml/awesome-temporal-action-segmentation",
-    "stars": 266,
+    "stars": 268,
     "pushed": "2026-10-16T17:19:02Z",
     "archived": false
   },
@@ -6526,7 +6526,7 @@
     "desc": "時系列行動検出・提案生成・弱教師ありを横断的に収集",
     "status": "ok",
     "canonical": "zhenyingfang/Awesome-Temporal-Action-Detection-Temporal-Action-Proposal-Generation",
-    "stars": 597,
+    "stars": 599,
     "pushed": "2026-12-05T17:26:53Z",
     "archived": false
   },
@@ -6548,7 +6548,7 @@
     "desc": "画像/動画キャプションとSeq2Seq学習にフォーカスした論文集",
     "status": "ok",
     "canonical": "forence/Awesome-Visual-Captioning",
-    "stars": 410,
+    "stars": 411,
     "pushed": "2022-11-14T03:24:29Z",
     "archived": false
   },
@@ -6592,7 +6592,7 @@
     "desc": "3D視覚grounding論文に特化(活発)",
     "status": "ok",
     "canonical": "liudaizong/Awesome-3D-Visual-Grounding",
-    "stars": 288,
+    "stars": 289,
     "pushed": "2026-01-14T05:35:30Z",
     "archived": false
   },
@@ -6603,7 +6603,7 @@
     "desc": "古典的・代表的な内容ベース画像検索(CBIR)論文集",
     "status": "ok",
     "canonical": "willard-yuan/awesome-cbir-papers",
-    "stars": 1757,
+    "stars": 1758,
     "pushed": "2026-10-15T07:44:56Z",
     "archived": false
   },
@@ -6636,7 +6636,7 @@
     "desc": "顔アンチスプーフィング/PAD/liveness論文の包括的コレクション",
     "status": "ok",
     "canonical": "RizhaoCai/Awesome-FAS",
-    "stars": 399,
+    "stars": 397,
     "pushed": "2026-06-28T16:06:52Z",
     "archived": false
   },
@@ -6691,7 +6691,7 @@
     "desc": "IJCV 2023サーベイ。LiDAR/カメラ/マルチモーダル3D検出を体系化",
     "status": "ok",
     "canonical": "PointsCoder/Awesome-3D-Object-Detection-for-Autonomous-Driving",
-    "stars": 617,
+    "stars": 616,
     "pushed": "2023-05-04T09:49:08Z",
     "archived": false
   },
@@ -6724,8 +6724,8 @@
     "desc": "IEEE TCSVT'26採録のVFIサーベイ。250+論文を体系化(活発)",
     "status": "ok",
     "canonical": "CMLab-Korea/Awesome-Video-Frame-Interpolation",
-    "stars": 174,
-    "pushed": "2026-11-11T09:41:07Z",
+    "stars": 175,
+    "pushed": "2026-12-14T01:05:51Z",
     "archived": false
   },
   "lyh-18/Video-Frame-Interpolation-Collections": {
@@ -6768,7 +6768,7 @@
     "desc": "画像アラインメント・スティッチングのキュレーション",
     "status": "ok",
     "canonical": "tzxiang/awesome-image-alignment-and-stitching",
-    "stars": 466,
+    "stars": 467,
     "pushed": "2022-08-08T09:33:10Z",
     "archived": false
   },
@@ -6801,8 +6801,8 @@
     "desc": "デジタル/計算病理の資源(自己教師あり・特徴抽出・データセット等)を網羅",
     "status": "ok",
     "canonical": "open-pathology/awesome-pathology",
-    "stars": 140,
-    "pushed": "2026-02-11T00:04:34Z",
+    "stars": 142,
+    "pushed": "2026-12-07T22:14:41Z",
     "archived": false
   },
   "yuanzhang7/Awesome-Generative-Models-in-Pathology": {
@@ -6823,8 +6823,8 @@
     "desc": "放射線レポート生成の論文・データセット・ツール集(非常に活発)",
     "status": "ok",
     "canonical": "mk-runner/Awesome-Radiology-Report-Generation",
-    "stars": 505,
-    "pushed": "2026-12-07T00:54:58Z",
+    "stars": 508,
+    "pushed": "2026-12-14T01:34:31Z",
     "archived": false
   },
   "zhjohnchan/awesome-radiology-report-generation": {
@@ -6900,7 +6900,7 @@
     "desc": "シングルセル解析×深層学習の最新論文を30以上のタスク別に整理",
     "status": "ok",
     "canonical": "OmicsML/awesome-deep-learning-single-cell-papers",
-    "stars": 867,
+    "stars": 866,
     "pushed": "2025-04-20T20:33:13Z",
     "archived": false
   },
@@ -6911,7 +6911,7 @@
     "desc": "シングルセル基盤モデルに特化した論文リスト",
     "status": "ok",
     "canonical": "OmicsML/awesome-foundation-model-single-cell-papers",
-    "stars": 615,
+    "stars": 618,
     "pushed": "2026-11-23T01:50:03Z",
     "archived": false
   },
@@ -6955,7 +6955,7 @@
     "desc": "画像レジストレーション全般の書籍・論文・ツールボックス集",
     "status": "ok",
     "canonical": "Awesome-Image-Registration-Organization/awesome-image-registration",
-    "stars": 1559,
+    "stars": 1562,
     "pushed": "2026-10-17T08:26:41Z",
     "archived": false
   },
@@ -7010,7 +7010,7 @@
     "desc": "マルウェア・侵入検知等にMLを使うツール・論文・教材の定番リスト",
     "status": "ok",
     "canonical": "jivoi/awesome-ml-for-cybersecurity",
-    "stars": 9611,
+    "stars": 9616,
     "pushed": "2024-08-19T02:14:10Z",
     "archived": false
   },
@@ -7021,8 +7021,8 @@
     "desc": "ネットワーク侵入検知・アンチマルウェア・WAF・不正対策を網羅したAIリスト",
     "status": "ok",
     "canonical": "Billy1900/Awesome-AI-for-cybersecurity",
-    "stars": 278,
-    "pushed": "2026-12-01T16:35:36Z",
+    "stars": 279,
+    "pushed": "2026-12-12T15:52:02Z",
     "archived": false
   },
   "and-mill/Awesome-GenAI-Watermarking": {
@@ -7032,7 +7032,7 @@
     "desc": "生成AIモデル向け電子透かし手法を画像・音声・テキスト別に整理(活発)",
     "status": "ok",
     "canonical": "and-mill/Awesome-GenAI-Watermarking",
-    "stars": 151,
+    "stars": 152,
     "pushed": "2026-11-05T22:38:06Z",
     "archived": false
   },
@@ -7054,7 +7054,7 @@
     "desc": "GNNによる金融不正検知のサーベイ付き論文・コード集(活発)",
     "status": "ok",
     "canonical": "AI4Risk/awesome-fraud-detection",
-    "stars": 55,
+    "stars": 56,
     "pushed": "2026-11-21T11:28:09Z",
     "archived": false
   },
@@ -7065,7 +7065,7 @@
     "desc": "ICDM/KDD/SDM等の不正検知データマイニング論文の定番リスト",
     "status": "ok",
     "canonical": "benedekrozemberczki/awesome-fraud-detection-papers",
-    "stars": 1846,
+    "stars": 1850,
     "pushed": "2026-01-05T12:28:59Z",
     "archived": false
   },
@@ -7076,7 +7076,7 @@
     "desc": "メンバーシップ推論・モデル反転・属性推論・モデル抽出を網羅した論文リスト",
     "status": "ok",
     "canonical": "stratosphereips/awesome-ml-privacy-attacks",
-    "stars": 646,
+    "stars": 647,
     "pushed": "2024-03-18T16:25:41Z",
     "archived": false
   },
@@ -7109,7 +7109,7 @@
     "desc": "トップ会議のデータポイズニング攻撃・防御論文集",
     "status": "ok",
     "canonical": "ch-shin/awesome-data-poisoning",
-    "stars": 28,
+    "stars": 29,
     "pushed": "2022-09-21T15:11:04Z",
     "archived": false
   },
@@ -7120,7 +7120,7 @@
     "desc": "LLMジェイルブレイク手法の論文・コード・データセット・評価集(非常に活発)",
     "status": "ok",
     "canonical": "yueliu1999/Awesome-Jailbreak-on-LLMs",
-    "stars": 2071,
+    "stars": 2084,
     "pushed": "2026-11-08T03:56:21Z",
     "archived": false
   },
@@ -7142,8 +7142,8 @@
     "desc": "機械unラーニングのサーベイ公式リスト。手法・データセット・評価指標を網羅",
     "status": "ok",
     "canonical": "tamlhp/awesome-machine-unlearning",
-    "stars": 981,
-    "pushed": "2026-08-13T13:07:13Z",
+    "stars": 982,
+    "pushed": "2026-12-08T22:25:09Z",
     "archived": false
   },
   "chrisliu298/awesome-llm-unlearning": {
@@ -7153,7 +7153,7 @@
     "desc": "LLMの機械unラーニング論文・サーベイ・ベンチマーク集",
     "status": "ok",
     "canonical": "chrisliu298/awesome-llm-unlearning",
-    "stars": 640,
+    "stars": 638,
     "pushed": "2026-10-06T07:46:22Z",
     "archived": false
   },
@@ -7164,7 +7164,7 @@
     "desc": "生成AIのunラーニング論文をモダリティ・用途別に整理",
     "status": "ok",
     "canonical": "franciscoliu/Awesome-GenAI-Unlearning",
-    "stars": 188,
+    "stars": 189,
     "pushed": "2026-04-22T18:55:11Z",
     "archived": false
   },
@@ -7219,7 +7219,7 @@
     "desc": "材料科学・化学向けベイズ最適化のソフト/論文/チュートリアル集",
     "status": "ok",
     "canonical": "materials-data-facility/awesome-bayesian-optimization",
-    "stars": 55,
+    "stars": 56,
     "pushed": "2024-04-02T19:17:20Z",
     "archived": false
   },
@@ -7230,7 +7230,7 @@
     "desc": "AutoML論文・記事・チュートリアル・プロジェクトの定番大規模リスト",
     "status": "ok",
     "canonical": "hibayesian/awesome-automl-papers",
-    "stars": 4169,
+    "stars": 4170,
     "pushed": "2024-06-11T16:51:05Z",
     "archived": false
   },
@@ -7263,7 +7263,7 @@
     "desc": "L2O手法の初の包括的ベンチマーク兼論文整理リポジトリ",
     "status": "ok",
     "canonical": "VITA-Group/Open-L2O",
-    "stars": 299,
+    "stars": 300,
     "pushed": "2023-06-09T02:17:42Z",
     "archived": false
   },
@@ -7318,7 +7318,7 @@
     "desc": "AIの環境影響を評価・削減するGreen AIツール/論文の定番リスト",
     "status": "ok",
     "canonical": "samuelrince/awesome-green-ai",
-    "stars": 117,
+    "stars": 118,
     "pushed": "2026-05-05T16:44:44Z",
     "archived": false
   },
@@ -7362,7 +7362,7 @@
     "desc": "NLG全般のリソース集(ツール/論文/データ)",
     "status": "ok",
     "canonical": "accelerated-text/awesome-nlg",
-    "stars": 484,
+    "stars": 483,
     "pushed": "2026-09-22T07:34:37Z",
     "archived": false
   },
@@ -7385,7 +7385,7 @@
     "status": "ok",
     "canonical": "ThreeSR/Awesome-Inference-Time-Scaling",
     "stars": 405,
-    "pushed": "2026-12-06T23:59:12Z",
+    "pushed": "2026-12-10T18:21:29Z",
     "archived": false
   },
   "Dereck0602/Awesome_Test_Time_LLMs": {
@@ -7406,7 +7406,7 @@
     "desc": "「Stop Overthinking」効率的推論サーベイ(TMLR2025)の論文集",
     "status": "ok",
     "canonical": "Eclipsess/Awesome-Efficient-Reasoning-LLMs",
-    "stars": 795,
+    "stars": 796,
     "pushed": "2026-10-20T08:38:41Z",
     "archived": false
   },
@@ -7417,7 +7417,7 @@
     "desc": "CoTからo1/DeepSeek-R1までのLLM推論論文集(非常に活発)",
     "status": "ok",
     "canonical": "atfortes/Awesome-LLM-Reasoning",
-    "stars": 3719,
+    "stars": 3721,
     "pushed": "2026-04-20T00:57:27Z",
     "archived": false
   },
@@ -7428,7 +7428,7 @@
     "desc": "LLM自己修正の論文リスト(サーベイ準拠)",
     "status": "ok",
     "canonical": "ryokamoi/llm-self-correction-papers",
-    "stars": 83,
+    "stars": 84,
     "pushed": "2026-05-19T17:38:28Z",
     "archived": false
   },
@@ -7450,7 +7450,7 @@
     "desc": "マルチエージェント論文のキュレーション集(Swarms team)",
     "status": "ok",
     "canonical": "kyegomez/awesome-multi-agent-papers",
-    "stars": 1730,
+    "stars": 1737,
     "pushed": "2026-12-03T04:10:25Z",
     "archived": false
   },
@@ -7560,7 +7560,7 @@
     "desc": "時系列解析向けGNN(TPAMI 2024)のリソース集",
     "status": "ok",
     "canonical": "KimMeen/Awesome-GNN4TS",
-    "stars": 867,
+    "stars": 868,
     "pushed": "2024-08-09T11:31:08Z",
     "archived": false
   },
@@ -7615,7 +7615,7 @@
     "desc": "ハイパーグラフ学習・理論・データ・ツールの厳選集",
     "status": "ok",
     "canonical": "gzcsudo/Awesome-Hypergraph-Network",
-    "stars": 339,
+    "stars": 340,
     "pushed": "2025-02-03T10:07:42Z",
     "archived": false
   },
@@ -7659,7 +7659,7 @@
     "desc": "2025年TKDEサーベイ公式リポジトリ。GNNベースのグラフ異常検知論文・データセット",
     "status": "ok",
     "canonical": "mala-lab/Awesome-Deep-Graph-Anomaly-Detection",
-    "stars": 231,
+    "stars": 233,
     "pushed": "2026-08-21T14:29:32Z",
     "archived": false
   },
@@ -7670,7 +7670,7 @@
     "desc": "深層学習によるグラフ異常検知の論文・データセット・実装集",
     "status": "ok",
     "canonical": "XiaoxiaoMa-MQ/Awesome-Deep-Graph-Anomaly-Detection",
-    "stars": 385,
+    "stars": 386,
     "pushed": "2023-07-10T15:41:22Z",
     "archived": false
   },
@@ -7681,7 +7681,7 @@
     "desc": "グラフ/Transformerベースの不正・異常・外れ値検知論文集",
     "status": "ok",
     "canonical": "safe-graph/graph-fraud-detection-papers",
-    "stars": 1912,
+    "stars": 1916,
     "pushed": "2026-11-15T21:49:22Z",
     "archived": false
   },
@@ -7714,7 +7714,7 @@
     "desc": "Qwen向け優良プロンプトの大規模コレクション",
     "status": "ok",
     "canonical": "XiaomingX/awesome-qwen-prompt-insight",
-    "stars": 455,
+    "stars": 470,
     "pushed": "2026-02-01T07:46:12Z",
     "archived": false
   },
@@ -7736,7 +7736,7 @@
     "desc": "Grok(xAI)向け高度プロンプト・テンプレート集",
     "status": "ok",
     "canonical": "langgptai/awesome-grok-prompts",
-    "stars": 526,
+    "stars": 527,
     "pushed": "2026-11-14T04:23:11Z",
     "archived": false
   },
@@ -7747,8 +7747,8 @@
     "desc": "GPT Store掲載のGPTを集めたキュレーション",
     "status": "ok",
     "canonical": "ai-boost/awesome-image-video-prompts",
-    "stars": 3673,
-    "pushed": "2026-12-01T20:05:34Z",
+    "stars": 3707,
+    "pushed": "2026-12-10T17:50:04Z",
     "archived": false
   },
   "leeguandong/Awesome-Chinese-Stable-Diffusion": {
@@ -7769,7 +7769,7 @@
     "desc": "Veo3/Kling/Hailuo向け動画プロンプト集",
     "status": "ok",
     "canonical": "songguoxs/awesome-video-prompts",
-    "stars": 602,
+    "stars": 604,
     "pushed": "2025-10-18T14:00:06Z",
     "archived": false
   },
@@ -7780,7 +7780,7 @@
     "desc": "Seedance 2.0動画生成プロンプト2000+(毎日更新)",
     "status": "ok",
     "canonical": "YouMind-OpenLab/awesome-seedance-2-prompts",
-    "stars": 2279,
+    "stars": 2293,
     "pushed": "2026-11-28T17:02:06Z",
     "archived": false
   },
@@ -7791,7 +7791,7 @@
     "desc": "複数動画モデル横断のプロンプト/技法集",
     "status": "ok",
     "canonical": "geekjourneyx/awesome-ai-video-prompts",
-    "stars": 92,
+    "stars": 94,
     "pushed": "2026-01-04T11:42:08Z",
     "archived": false
   },
@@ -7802,7 +7802,7 @@
     "desc": "世界最大級のNano Banana Proプロンプト集10,000+/16言語(毎日更新)",
     "status": "ok",
     "canonical": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
-    "stars": 13953,
+    "stars": 14044,
     "pushed": "2026-11-28T16:02:30Z",
     "archived": false
   },
@@ -7824,7 +7824,7 @@
     "desc": "GPT-4o・gpt-image-1の画像・プロンプト作例集",
     "status": "ok",
     "canonical": "jamez-bondos/awesome-gpt4o-images",
-    "stars": 8185,
+    "stars": 8189,
     "pushed": "2025-05-26T02:32:13Z",
     "archived": false
   },
@@ -7835,7 +7835,7 @@
     "desc": "Grok Imagine(xAI)動画生成プロンプト集",
     "status": "ok",
     "canonical": "YouMind-OpenLab/awesome-grok-imagine-prompts",
-    "stars": 62,
+    "stars": 63,
     "pushed": "2026-11-28T17:00:03Z",
     "archived": false
   },
@@ -7846,7 +7846,7 @@
     "desc": "DeepSeek APIを各種ソフトに統合する公式キュレーション",
     "status": "ok",
     "canonical": "deepseek-ai/awesome-deepseek-integration",
-    "stars": 40139,
+    "stars": 40191,
     "pushed": "2026-11-13T10:31:30Z",
     "archived": false
   },
@@ -7857,7 +7857,7 @@
     "desc": "DeepSeek Coder関連のOSSプロジェクトをまとめた公式リスト",
     "status": "ok",
     "canonical": "deepseek-ai/awesome-deepseek-coder",
-    "stars": 846,
+    "stars": 847,
     "pushed": "2025-11-11T06:45:15Z",
     "archived": false
   },
@@ -7868,7 +7868,7 @@
     "desc": "Anthropic Claude全般のキュレーションリスト",
     "status": "ok",
     "canonical": "webfuse-com/awesome-claude",
-    "stars": 1746,
+    "stars": 1754,
     "pushed": "2026-11-27T10:10:57Z",
     "archived": false
   },
@@ -7879,8 +7879,8 @@
     "desc": "Claude Code向けskill/hook/slash-command/プラグイン集",
     "status": "ok",
     "canonical": "hesreallyhim/awesome-claude-code",
-    "stars": 59535,
-    "pushed": "2026-12-07T03:09:06Z",
+    "stars": 60009,
+    "pushed": "2026-12-14T12:11:26Z",
     "archived": false
   },
   "ComposioHQ/awesome-claude-skills": {
@@ -7890,7 +7890,7 @@
     "desc": "Claude Skill/ツールのキュレーション",
     "status": "ok",
     "canonical": "ComposioHQ/awesome-claude-skills",
-    "stars": 81151,
+    "stars": 81619,
     "pushed": "2026-09-18T07:16:11Z",
     "archived": false
   },
@@ -7901,8 +7901,8 @@
     "desc": "Gemini CLI向けツール/拡張/リソース集",
     "status": "ok",
     "canonical": "Piebald-AI/awesome-gemini-cli",
-    "stars": 729,
-    "pushed": "2026-12-06T15:02:26Z",
+    "stars": 769,
+    "pushed": "2026-12-13T19:22:41Z",
     "archived": false
   },
   "samouraiworld/awesome-mistral": {
@@ -7913,7 +7913,7 @@
     "status": "ok",
     "canonical": "samouraiworld/awesome-mistral",
     "stars": 50,
-    "pushed": "2026-12-06T05:02:30Z",
+    "pushed": "2026-12-13T21:16:22Z",
     "archived": false
   },
   "formulahendry/awesome-gpt": {
@@ -7934,7 +7934,7 @@
     "desc": "ChatGPT向けawesomeリスト(sindresorhus系列)",
     "status": "ok",
     "canonical": "sindresorhus/awesome-chatgpt",
-    "stars": 6527,
+    "stars": 6535,
     "pushed": "2026-11-15T18:41:25Z",
     "archived": false
   },
@@ -7956,7 +7956,7 @@
     "desc": "ComfyUIカスタムノードの大規模コレクション",
     "status": "ok",
     "canonical": "ComfyUI-Workflow/awesome-comfyui",
-    "stars": 750,
+    "stars": 751,
     "pushed": "2025-07-24T00:15:02Z",
     "archived": false
   },
@@ -7989,8 +7989,8 @@
     "desc": "実行可能なLLMアプリ/RAG/エージェントのコレクション",
     "status": "ok",
     "canonical": "Shubhamsaboo/awesome-llm-apps",
-    "stars": 147102,
-    "pushed": "2026-12-05T06:13:02Z",
+    "stars": 148058,
+    "pushed": "2026-12-11T20:29:35Z",
     "archived": false
   },
   "punkpeye/awesome-mcp-servers": {
@@ -8000,8 +8000,8 @@
     "desc": "最大手のMCP(Model Context Protocol)サーバーコレクション",
     "status": "ok",
     "canonical": "punkpeye/awesome-mcp-servers",
-    "stars": 98891,
-    "pushed": "2026-12-03T18:56:53Z",
+    "stars": 99167,
+    "pushed": "2026-12-13T12:11:31Z",
     "archived": false
   },
   "appcypher/awesome-mcp-servers": {
@@ -8011,7 +8011,7 @@
     "desc": "MCPサーバーのキュレーション",
     "status": "ok",
     "canonical": "appcypher/awesome-mcp-servers",
-    "stars": 5853,
+    "stars": 5862,
     "pushed": "2026-05-06T08:04:35Z",
     "archived": true
   },
@@ -8022,7 +8022,7 @@
     "desc": "生成AIにおけるRAGアプリのawesomeリスト",
     "status": "ok",
     "canonical": "Danielskry/Awesome-RAG",
-    "stars": 1439,
+    "stars": 1443,
     "pushed": "2026-11-23T09:24:40Z",
     "archived": false
   },
@@ -8033,7 +8033,7 @@
     "desc": "LLM開発・運用向けツール(学習/サービング/監視)の厳選リスト",
     "status": "ok",
     "canonical": "tensorchord/Awesome-LLMOps",
-    "stars": 5990,
+    "stars": 5991,
     "pushed": "2026-11-16T01:49:23Z",
     "archived": false
   },
@@ -8044,8 +8044,8 @@
     "desc": "各国のAI規制・ガイドライン・倫理規範・標準を地域別に網羅",
     "status": "ok",
     "canonical": "EthicalML/awesome-artificial-intelligence-regulation",
-    "stars": 1485,
-    "pushed": "2026-12-04T16:22:03Z",
+    "stars": 1484,
+    "pushed": "2026-12-13T13:22:36Z",
     "archived": false
   },
   "AthenaCore/AwesomeResponsibleAI": {
@@ -8056,7 +8056,7 @@
     "status": "ok",
     "canonical": "AthenaCore/AwesomeResponsibleAI",
     "stars": 158,
-    "pushed": "2026-11-04T02:59:06Z",
+    "pushed": "2026-12-09T03:47:54Z",
     "archived": false
   },
   "bwang514/awesome-HAI": {
@@ -8088,8 +8088,8 @@
     "desc": "計算社会科学の書籍・講座・OSS資源の網羅リスト(GESIS運営)",
     "status": "ok",
     "canonical": "gesiscss/awesome-computational-social-science",
-    "stars": 969,
-    "pushed": "2026-10-13T09:06:13Z",
+    "stars": 971,
+    "pushed": "2026-12-08T21:46:19Z",
     "archived": false
   },
   "ValueByte-AI/Awesome-LLM-in-Social-Science": {
@@ -8099,8 +8099,8 @@
     "desc": "社会科学にLLMを応用する論文集",
     "status": "ok",
     "canonical": "ValueByte-AI/Awesome-LLM-in-Social-Science",
-    "stars": 655,
-    "pushed": "2026-11-14T17:50:11Z",
+    "stars": 656,
+    "pushed": "2026-12-13T04:31:52Z",
     "archived": false
   },
   "ValueByte-AI/Awesome-LLM-Psychometrics": {
@@ -8111,7 +8111,7 @@
     "status": "ok",
     "canonical": "ValueByte-AI/Awesome-LLM-Psychometrics",
     "stars": 147,
-    "pushed": "2026-11-14T17:40:36Z",
+    "pushed": "2026-12-13T04:33:14Z",
     "archived": false
   },
   "wq2012/awesome-diarization": {
@@ -8121,7 +8121,7 @@
     "desc": "話者ダイアライゼーションの論文・ライブラリ・データセット・評価ツールを網羅した定番リスト",
     "status": "ok",
     "canonical": "wq2012/awesome-diarization",
-    "stars": 1916,
+    "stars": 1918,
     "pushed": "2026-10-26T14:47:16Z",
     "archived": false
   },
@@ -8143,7 +8143,7 @@
     "desc": "音声キーワード検出/ウェイクワード検出の論文・実装・データセット集",
     "status": "ok",
     "canonical": "zycv/awesome-keyword-spotting",
-    "stars": 294,
+    "stars": 295,
     "pushed": "2022-05-23T15:58:11Z",
     "archived": false
   },
@@ -8176,7 +8176,7 @@
     "desc": "IEEE TKDEサーベイ準拠のチャート理解(QA/captioning/fact-checking)論文集",
     "status": "ok",
     "canonical": "khuangaf/Awesome-Chart-Understanding",
-    "stars": 241,
+    "stars": 242,
     "pushed": "2025-12-17T15:36:32Z",
     "archived": false
   },
@@ -8242,7 +8242,7 @@
     "desc": "合成画像検索(CIR)・合成動画検索(CVR)を含むCMRサーベイ",
     "status": "ok",
     "canonical": "kkzhang95/Awesome-Composed-Multi-modal-Retrieval",
-    "stars": 95,
+    "stars": 96,
     "pushed": "2026-07-31T02:07:06Z",
     "archived": false
   },
@@ -8253,7 +8253,7 @@
     "desc": "VLMの空間推論に関する論文・ベンチマーク約200本(非常に活発)",
     "status": "ok",
     "canonical": "mll-lab-nu/Awesome-Spatial-Intelligence-in-VLM",
-    "stars": 805,
+    "stars": 806,
     "pushed": "2026-08-23T22:59:34Z",
     "archived": false
   },
@@ -8264,7 +8264,7 @@
     "desc": "3D世界における多モーダルLLM資源の網羅リスト",
     "status": "ok",
     "canonical": "ActiveVisionLab/Awesome-LLM-3D",
-    "stars": 2288,
+    "stars": 2289,
     "pushed": "2026-04-16T16:28:04Z",
     "archived": false
   },
@@ -8275,7 +8275,7 @@
     "desc": "理解と生成を統合する多モーダルモデルの網羅集(活発)",
     "status": "ok",
     "canonical": "ATH-MaaS/Awesome-Unified-Multimodal-Models",
-    "stars": 1325,
+    "stars": 1323,
     "pushed": "2026-03-24T09:52:04Z",
     "archived": false
   },
@@ -8330,7 +8330,7 @@
     "desc": "勾配/分布マッチング・生成手法・応用を網羅した定番リスト(非常に活発)",
     "status": "ok",
     "canonical": "Guang000/Awesome-Dataset-Distillation",
-    "stars": 1986,
+    "stars": 1987,
     "pushed": "2026-11-19T05:22:40Z",
     "archived": false
   },
@@ -8352,7 +8352,7 @@
     "desc": "データ評価・データ帰属・データ選定/プルーニング/コアセットを網羅",
     "status": "ok",
     "canonical": "SJTU-DMTai/awesome-ml-data-quality-papers",
-    "stars": 132,
+    "stars": 133,
     "pushed": "2026-06-13T14:56:58Z",
     "archived": false
   },
@@ -8363,7 +8363,7 @@
     "desc": "深層学習と神経科学の交差領域の論文・レビュー集(活発)",
     "status": "ok",
     "canonical": "CYHSM/awesome-neuro-ai-papers",
-    "stars": 452,
+    "stars": 454,
     "pushed": "2026-01-08T12:33:08Z",
     "archived": false
   },
@@ -8396,7 +8396,7 @@
     "desc": "データサイエンス・ML/DLエンジニア向けの必読論文集(古典含む)",
     "status": "ok",
     "canonical": "hurshd0/must-read-papers-for-ml",
-    "stars": 1397,
+    "stars": 1398,
     "pushed": "2023-12-02T01:42:22Z",
     "archived": false
   },
@@ -8407,7 +8407,7 @@
     "desc": "深層学習の主要論文を学習順に整理した古典的ロードマップ",
     "status": "ok",
     "canonical": "floodsung/Deep-Learning-Papers-Reading-Roadmap",
-    "stars": 39603,
+    "stars": 39596,
     "pushed": "2022-11-27T13:18:32Z",
     "archived": false
   },
@@ -8418,7 +8418,7 @@
     "desc": "大規模多モーダルモデルの内部表現を扱う機械的解釈性資源集(活発)",
     "status": "ok",
     "canonical": "itsqyh/Awesome-LMMs-Mechanistic-Interpretability",
-    "stars": 225,
+    "stars": 224,
     "pushed": "2026-11-23T00:25:06Z",
     "archived": false
   },
@@ -8429,7 +8429,7 @@
     "desc": "身体性AIの知覚・相互作用・エージェント・sim-to-realを網羅(IEEE/ASME ToM 2025)",
     "status": "ok",
     "canonical": "HCPLab-SYSU/Embodied_AI_Paper_List",
-    "stars": 2198,
+    "stars": 2202,
     "pushed": "2026-10-21T02:03:24Z",
     "archived": false
   },
@@ -8473,7 +8473,7 @@
     "desc": "知識グラフ推論の論文・コード・データセット集",
     "status": "ok",
     "canonical": "LIANGKE23/Awesome-Knowledge-Graph-Reasoning",
-    "stars": 22,
+    "stars": 24,
     "pushed": "2025-11-11T12:03:20Z",
     "archived": false
   },
@@ -8507,7 +8507,7 @@
     "status": "ok",
     "canonical": "Bigger-and-Stronger/direction-field-survey",
     "stars": 5,
-    "pushed": "2026-12-06T06:40:56Z",
+    "pushed": "2026-12-12T14:12:21Z",
     "archived": false
   },
   "Bigger-and-Stronger/offset-mesh-survey": {
@@ -8518,7 +8518,7 @@
     "status": "ok",
     "canonical": "Bigger-and-Stronger/offset-mesh-survey",
     "stars": 14,
-    "pushed": "2026-11-26T06:59:08Z",
+    "pushed": "2026-12-10T13:10:00Z",
     "archived": false
   },
   "Bigger-and-Stronger/parameterization-survey": {
@@ -8529,7 +8529,7 @@
     "status": "ok",
     "canonical": "Bigger-and-Stronger/parameterization-survey",
     "stars": 3,
-    "pushed": "2026-11-23T06:19:53Z",
+    "pushed": "2026-12-11T14:02:35Z",
     "archived": false
   },
   "Bigger-and-Stronger/awesome-brep-reconstruction": {
@@ -8583,7 +8583,7 @@
     "desc": "CVPR 2026の論文とオープンソースプロジェクトの大規模集約(定番)",
     "status": "ok",
     "canonical": "amusi/CVPR2026-Papers-with-Code",
-    "stars": 22984,
+    "stars": 22989,
     "pushed": "2026-03-08T07:27:34Z",
     "archived": false
   },
@@ -8605,7 +8605,7 @@
     "desc": "ECCV 2024の論文とオープンソースプロジェクト集",
     "status": "ok",
     "canonical": "amusi/ECCV2026-Papers-with-Code",
-    "stars": 2287,
+    "stars": 2288,
     "pushed": "2024-08-07T06:58:45Z",
     "archived": false
   },
@@ -8616,7 +8616,7 @@
     "desc": "車線検出(lane detection)の論文リスト",
     "status": "ok",
     "canonical": "amusi/awesome-lane-detection",
-    "stars": 3066,
+    "stars": 3067,
     "pushed": "2024-08-16T02:29:01Z",
     "archived": false
   },
@@ -8627,7 +8627,7 @@
     "desc": "AIに関するawesomeリストを集めた『awesomeのawesome』",
     "status": "ok",
     "canonical": "amusi/awesome-ai-awesomeness",
-    "stars": 1011,
+    "stars": 1009,
     "pushed": "2023-08-31T10:08:03Z",
     "archived": false
   },
@@ -8649,7 +8649,7 @@
     "desc": "微表情(micro-expression)認識・検出・スポッティングの論文集",
     "status": "ok",
     "canonical": "Vision-Intelligence-and-Robots-Group/awesome-micro-expression-recognition",
-    "stars": 193,
+    "stars": 194,
     "pushed": "2025-08-21T14:06:14Z",
     "archived": false
   },
@@ -8682,7 +8682,7 @@
     "desc": "プロンプト学習・知識グラフ関連の研究・ツール・論文ギャラリー",
     "status": "ok",
     "canonical": "zjunlp/PromptKG",
-    "stars": 734,
+    "stars": 735,
     "pushed": "2024-03-22T02:35:50Z",
     "archived": false
   },
@@ -8704,7 +8704,7 @@
     "desc": "事前学習モデルのプロンプトベースチューニングの必読論文集",
     "status": "ok",
     "canonical": "thunlp/PromptPapers",
-    "stars": 4325,
+    "stars": 4327,
     "pushed": "2023-07-17T09:54:36Z",
     "archived": false
   },
@@ -8737,7 +8737,7 @@
     "desc": "NLP・機械学習の中国語サーベイ文章リスト",
     "status": "ok",
     "canonical": "NiuTrans/CNSurvey",
-    "stars": 582,
+    "stars": 583,
     "pushed": "2023-05-26T03:40:56Z",
     "archived": false
   },
@@ -8814,8 +8814,8 @@
     "desc": "LLMエージェントの必読論文集",
     "status": "ok",
     "canonical": "zjunlp/LLMAgentPapers",
-    "stars": 3153,
-    "pushed": "2026-12-06T15:53:26Z",
+    "stars": 3155,
+    "pushed": "2026-12-14T12:18:54Z",
     "archived": false
   },
   "AGI-Edgerunners/LLM-Planning-Papers": {
@@ -8836,7 +8836,7 @@
     "desc": "Web/App/OSを横断するUIエージェント資源の継続更新リスト",
     "status": "ok",
     "canonical": "opendilab/awesome-ui-agents",
-    "stars": 325,
+    "stars": 326,
     "pushed": "2026-06-17T08:12:17Z",
     "archived": false
   },
@@ -8858,7 +8858,7 @@
     "desc": "時系列向けTransformerのリソース(論文・コード・データ)を専門的にまとめたレビュー",
     "status": "ok",
     "canonical": "qingsongedu/time-series-transformers-review",
-    "stars": 3031,
+    "stars": 3032,
     "pushed": "2024-08-08T15:03:54Z",
     "archived": false
   },
@@ -8869,7 +8869,7 @@
     "desc": "強化学習における拡散モデルの資源を継続更新するリスト",
     "status": "ok",
     "canonical": "opendilab/awesome-diffusion-model-in-rl",
-    "stars": 1660,
+    "stars": 1662,
     "pushed": "2026-05-30T00:33:27Z",
     "archived": false
   },
@@ -8880,7 +8880,7 @@
     "desc": "Decision Transformer資源の継続更新リスト",
     "status": "ok",
     "canonical": "opendilab/awesome-decision-transformer",
-    "stars": 920,
+    "stars": 921,
     "pushed": "2026-05-21T07:51:51Z",
     "archived": false
   },
@@ -8924,7 +8924,7 @@
     "desc": "マルチモーダルLLMの幻覚(hallucination)に関する資源の厳選リスト",
     "status": "ok",
     "canonical": "showlab/Awesome-MLLM-Hallucination",
-    "stars": 1047,
+    "stars": 1046,
     "pushed": "2025-09-27T11:45:33Z",
     "archived": false
   },
@@ -8957,7 +8957,7 @@
     "desc": "視覚言語ナビゲーション(VLN)のサーベイ用論文集",
     "status": "ok",
     "canonical": "KwanWaiPang/Awesome-VLN",
-    "stars": 193,
+    "stars": 194,
     "pushed": "2026-10-09T03:46:03Z",
     "archived": false
   },
@@ -8968,7 +8968,7 @@
     "desc": "Vision-Language-Action(VLA)のサーベイ用論文集",
     "status": "ok",
     "canonical": "KwanWaiPang/Awesome-VLA",
-    "stars": 104,
+    "stars": 105,
     "pushed": "2026-02-03T12:09:50Z",
     "archived": false
   },
@@ -8979,7 +8979,7 @@
     "desc": "脚式ロボットのSLAMに関するサーベイ用論文集",
     "status": "ok",
     "canonical": "KwanWaiPang/Awesome-Legged-Robot-Localization-and-Mapping",
-    "stars": 79,
+    "stars": 81,
     "pushed": "2026-12-06T05:05:13Z",
     "archived": false
   },
@@ -9001,7 +9001,7 @@
     "desc": "自動運転全般のawesomeリスト",
     "status": "ok",
     "canonical": "autodriving-heart/Awesome-Autonomous-Driving",
-    "stars": 1163,
+    "stars": 1162,
     "pushed": "2024-08-19T09:32:08Z",
     "archived": false
   },
@@ -9056,7 +9056,7 @@
     "desc": "AIベースのタンパク質設計の研究論文集",
     "status": "ok",
     "canonical": "opendilab/awesome-AI-based-protein-design",
-    "stars": 318,
+    "stars": 317,
     "pushed": "2024-05-13T05:37:22Z",
     "archived": false
   },
@@ -9232,7 +9232,7 @@
     "desc": "AAAI 2024の革新的研究論文を網羅したコレクション",
     "status": "ok",
     "canonical": "DmitryRyumin/AAAI-2024-Papers",
-    "stars": 589,
+    "stars": 590,
     "pushed": "2025-01-26T20:38:16Z",
     "archived": false
   },
@@ -9265,8 +9265,8 @@
     "desc": "Paper Copilotの整形済みデータ。主要会議を年度別JSONで横断網羅し継続更新(大型)",
     "status": "ok",
     "canonical": "papercopilot/paperlists",
-    "stars": 973,
-    "pushed": "2026-12-07T00:15:44Z",
+    "stars": 976,
+    "pushed": "2026-12-12T19:39:44Z",
     "archived": false
   },
   "Lionelsy/Conference-Accepted-Paper-List": {
@@ -9287,7 +9287,7 @@
     "desc": "主要AI会議(2017-)のPDF・著者・要旨等を会議×年度で取得するスクレイパ",
     "status": "ok",
     "canonical": "george-gca/ai_papers_scrapper",
-    "stars": 52,
+    "stars": 53,
     "pushed": "2026-09-15T02:21:40Z",
     "archived": false
   },
@@ -9342,7 +9342,7 @@
     "desc": "MICCAI 2019-2023のオープンソース論文をコードリンク付き表で整理",
     "status": "ok",
     "canonical": "JunMa11/MICCAI-OpenSourcePapers",
-    "stars": 1300,
+    "stars": 1301,
     "pushed": "2026-09-23T17:35:54Z",
     "archived": false
   },
@@ -9364,7 +9364,7 @@
     "desc": "トップ会議採択のEmbodied AI論文を継続収集(2026会議まで反映、活発)",
     "status": "ok",
     "canonical": "Songwxuan/Embodied-AI-Paper-TopConf",
-    "stars": 789,
+    "stars": 790,
     "pushed": "2026-05-20T04:47:12Z",
     "archived": false
   },
@@ -9386,7 +9386,7 @@
     "desc": "推薦システム必読論文を17カテゴリで整理、毎週更新(LLM/Agentic RS等も追加)",
     "status": "ok",
     "canonical": "hongleizhang/RSPapers",
-    "stars": 6515,
+    "stars": 6516,
     "pushed": "2026-10-26T06:43:11Z",
     "archived": false
   },
@@ -9408,8 +9408,8 @@
     "desc": "データサイエンスを学び実問題に適用するための定番リソース集",
     "status": "ok",
     "canonical": "academic/awesome-datascience",
-    "stars": 30391,
-    "pushed": "2026-12-04T20:01:11Z",
+    "stars": 30416,
+    "pushed": "2026-12-13T21:05:17Z",
     "archived": false
   },
   "ujjwalkarn/Machine-Learning-Tutorials": {
@@ -9419,7 +9419,7 @@
     "desc": "機械学習・深層学習のチュートリアル・記事・リソースの大規模集",
     "status": "ok",
     "canonical": "ujjwalkarn/Machine-Learning-Tutorials",
-    "stars": 18413,
+    "stars": 18431,
     "pushed": "2024-06-12T08:11:59Z",
     "archived": false
   },
@@ -9430,7 +9430,7 @@
     "desc": "Pythonのデータサイエンスソフトウェアを厳選したリスト",
     "status": "ok",
     "canonical": "krzjoa/awesome-python-data-science",
-    "stars": 3668,
+    "stars": 3675,
     "pushed": "2026-04-13T07:15:05Z",
     "archived": false
   },
@@ -9441,7 +9441,7 @@
     "desc": "異常検知の書籍・論文・動画・ツールボックスを網羅した定番リスト",
     "status": "ok",
     "canonical": "yzhao062/anomaly-detection-resources",
-    "stars": 9469,
+    "stars": 9473,
     "pushed": "2026-03-02T04:42:20Z",
     "archived": false
   },
@@ -9452,7 +9452,7 @@
     "desc": "AI研究の論文執筆・推敲を支援するツール・リソース集",
     "status": "ok",
     "canonical": "Leey21/awesome-ai-research-writing",
-    "stars": 36575,
+    "stars": 36746,
     "pushed": "2026-08-19T02:47:43Z",
     "archived": false
   },
@@ -9463,8 +9463,8 @@
     "desc": "Kaggleコンペの解法・アイデアを集めたコレクション",
     "status": "ok",
     "canonical": "faridrashidi/kaggle-solutions",
-    "stars": 6569,
-    "pushed": "2026-12-06T00:39:51Z",
+    "stars": 6578,
+    "pushed": "2026-12-11T01:15:09Z",
     "archived": false
   },
   "NirantK/awesome-project-ideas": {
@@ -9474,7 +9474,7 @@
     "desc": "ML/NLP/Vision/推薦のプロジェクトアイデアを集めたリスト",
     "status": "ok",
     "canonical": "NirantK/awesome-project-ideas",
-    "stars": 9397,
+    "stars": 9402,
     "pushed": "2023-03-13T16:28:22Z",
     "archived": false
   },
@@ -9485,7 +9485,7 @@
     "desc": "オープンソースの中文大規模言語モデル(底座/領域微調整/データ/教程)を整理",
     "status": "ok",
     "canonical": "AiHubCN/Awesome-Chinese-LLM",
-    "stars": 22791,
+    "stars": 22797,
     "pushed": "2026-05-10T05:03:06Z",
     "archived": false
   },
@@ -9496,8 +9496,8 @@
     "desc": "多モーダル生成・Agent・補助コーディング・データ処理・訓練・推論等のLLM資料総まとめ",
     "status": "ok",
     "canonical": "WangRongsheng/awesome-LLM-resources",
-    "stars": 9143,
-    "pushed": "2026-11-29T12:18:03Z",
+    "stars": 9206,
+    "pushed": "2026-12-12T10:35:42Z",
     "archived": false
   },
   "e2b-dev/awesome-ai-agents": {
@@ -9507,7 +9507,7 @@
     "desc": "AI自律エージェント(プロジェクト/フレームワーク)の大規模リスト",
     "status": "ok",
     "canonical": "e2b-dev/awesome-ai-agents",
-    "stars": 31227,
+    "stars": 31325,
     "pushed": "2026-12-05T18:29:00Z",
     "archived": false
   },
@@ -9518,7 +9518,7 @@
     "desc": "3D機械学習(点群/メッシュ/ボクセル/SDF等)のリソースリポジトリ",
     "status": "ok",
     "canonical": "timzhang642/3D-Machine-Learning",
-    "stars": 10237,
+    "stars": 10238,
     "pushed": "2024-07-04T19:13:09Z",
     "archived": false
   },
@@ -9551,7 +9551,7 @@
     "desc": "PyTorch関連のモデル・実装・ライブラリを網羅した大規模リスト",
     "status": "ok",
     "canonical": "bharathgs/Awesome-pytorch-list",
-    "stars": 16781,
+    "stars": 16789,
     "pushed": "2026-09-22T06:52:29Z",
     "archived": false
   },
@@ -9562,7 +9562,7 @@
     "desc": "現代の生成AIプロジェクト・サービスを厳選したリスト",
     "status": "ok",
     "canonical": "steven2358/awesome-generative-ai",
-    "stars": 12886,
+    "stars": 12906,
     "pushed": "2026-11-20T12:16:34Z",
     "archived": false
   },
@@ -9573,7 +9573,7 @@
     "desc": "LangChainフレームワークのツール・プロジェクトのリスト",
     "status": "ok",
     "canonical": "kyrolabs/awesome-langchain",
-    "stars": 9611,
+    "stars": 9614,
     "pushed": "2026-12-03T03:56:58Z",
     "archived": false
   },
@@ -9584,8 +9584,8 @@
     "desc": "生成AIアプリケーションを集めたランドスケープ",
     "status": "ok",
     "canonical": "ai-collection/ai-collection",
-    "stars": 9311,
-    "pushed": "2026-11-27T23:15:01Z",
+    "stars": 9313,
+    "pushed": "2026-12-11T10:28:43Z",
     "archived": false
   },
   "ikaijua/Awesome-AITools": {
@@ -9595,8 +9595,8 @@
     "desc": "AI関連の実用ツールを収集したコレクション(中英併記)",
     "status": "ok",
     "canonical": "ikaijua/Awesome-AITools",
-    "stars": 6414,
-    "pushed": "2026-12-05T19:09:22Z",
+    "stars": 6442,
+    "pushed": "2026-12-14T00:22:42Z",
     "archived": false
   },
   "mahseema/awesome-ai-tools": {
@@ -9606,7 +9606,7 @@
     "desc": "AIのトップツールを厳選したリスト",
     "status": "ok",
     "canonical": "mahseema/awesome-ai-tools",
-    "stars": 6685,
+    "stars": 6711,
     "pushed": "2025-12-31T14:46:19Z",
     "archived": false
   },
@@ -9617,8 +9617,8 @@
     "desc": "真にオープンソースなAIプロジェクト・モデル・ツール・基盤の厳選リスト",
     "status": "ok",
     "canonical": "tonyzedginidze/awesome-opensource-ai",
-    "stars": 5106,
-    "pushed": "2026-12-06T09:50:38Z",
+    "stars": 5118,
+    "pushed": "2026-12-13T22:56:34Z",
     "archived": false
   },
   "likedan/Awesome-CoreML-Models": {
@@ -9639,7 +9639,7 @@
     "desc": "異なる深層学習フレームワーク間のモデル変換ツールの一覧",
     "status": "ok",
     "canonical": "ysh329/deep-learning-model-convertor",
-    "stars": 3235,
+    "stars": 3232,
     "pushed": "2023-06-26T14:22:18Z",
     "archived": false
   },
@@ -9650,7 +9650,7 @@
     "desc": "データラベリングツールを厳選したリスト",
     "status": "ok",
     "canonical": "HumanSignal/awesome-data-labeling",
-    "stars": 4451,
+    "stars": 4454,
     "pushed": "2024-06-17T06:18:41Z",
     "archived": false
   },
@@ -9661,7 +9661,7 @@
     "desc": "ML研究コード公開のベストプラクティス(NeurIPS 2020公式推奨)",
     "status": "ok",
     "canonical": "paperswithcode/releasing-research-code",
-    "stars": 2975,
+    "stars": 2976,
     "pushed": "2023-05-19T13:22:56Z",
     "archived": false
   },
@@ -9672,7 +9672,7 @@
     "desc": "時系列データの異常検知ツール・データセットのリスト",
     "status": "ok",
     "canonical": "rob-med/awesome-TS-anomaly-detection",
-    "stars": 3165,
+    "stars": 3168,
     "pushed": "2024-10-21T16:22:32Z",
     "archived": false
   },
@@ -9683,7 +9683,7 @@
     "desc": "GPT-Image-2のAPIとプロンプト・作例集",
     "status": "ok",
     "canonical": "Evolink-AI/awesome-gpt-image-2-API-Prompts",
-    "stars": 17451,
+    "stars": 17476,
     "pushed": "2026-07-18T06:23:28Z",
     "archived": false
   },
@@ -9694,8 +9694,8 @@
     "desc": "ロボティクスのライブラリ・ソフトウェアを厳選したリスト",
     "status": "ok",
     "canonical": "jslee02/awesome-robotics-libraries",
-    "stars": 3133,
-    "pushed": "2026-12-06T08:30:00Z",
+    "stars": 3142,
+    "pushed": "2026-12-10T00:25:02Z",
     "archived": false
   },
   "Ly0n/awesome-robotic-tooling": {
@@ -9705,7 +9705,7 @@
     "desc": "C++/Python/ROSによるプロ向けロボット開発ツールの集約",
     "status": "ok",
     "canonical": "Ly0n/awesome-robotic-tooling",
-    "stars": 3936,
+    "stars": 3947,
     "pushed": "2023-11-20T07:13:29Z",
     "archived": false
   },
@@ -9716,7 +9716,7 @@
     "desc": "サーベイ「A Survey of Sim-to-Real Methods in RL」のcompanion",
     "status": "ok",
     "canonical": "LongchaoDa/AwesomeSim2Real",
-    "stars": 207,
+    "stars": 209,
     "pushed": "2025-09-05T09:32:26Z",
     "archived": false
   },
@@ -9738,7 +9738,7 @@
     "desc": "ACM CSUR「Self-Supervised Learning for Recommendation」サーベイのcompanion",
     "status": "ok",
     "canonical": "HKUDS/Awesome-SSLRec-Papers",
-    "stars": 125,
+    "stars": 124,
     "pushed": "2024-08-25T20:07:46Z",
     "archived": false
   },
@@ -9749,7 +9749,7 @@
     "desc": "TOIS 2023「Bias and Debias in Recommender System: A Survey」のバイアス除去手法集",
     "status": "ok",
     "canonical": "jiawei-chen/RecDebiasing",
-    "stars": 469,
+    "stars": 470,
     "pushed": "2024-02-19T12:24:02Z",
     "archived": false
   },
@@ -9782,8 +9782,8 @@
     "desc": "DBシステムをAIで強化する論文集(学習型インデックス・クエリ最適化)",
     "status": "ok",
     "canonical": "LumingSun/ML4DB-paper-list",
-    "stars": 795,
-    "pushed": "2026-11-30T10:01:24Z",
+    "stars": 796,
+    "pushed": "2026-12-07T09:47:46Z",
     "archived": false
   },
   "yqtianust/awesome-ml-testing": {
@@ -9804,7 +9804,7 @@
     "desc": "人文学者向けの定量的・計算的手法ソフト集(NLP・トピックモデル・テキスト解析)",
     "status": "ok",
     "canonical": "dh-tech/awesome-digital-humanities",
-    "stars": 439,
+    "stars": 442,
     "pushed": "2026-12-04T14:26:21Z",
     "archived": false
   },
@@ -9815,7 +9815,7 @@
     "desc": "ソースコードに適用した機械学習(MLonCode)の論文・リンク集",
     "status": "ok",
     "canonical": "src-d/awesome-machine-learning-on-source-code",
-    "stars": 6686,
+    "stars": 6692,
     "pushed": "2020-12-03T17:58:42Z",
     "archived": false
   },
@@ -9826,7 +9826,7 @@
     "desc": "機械学習に重点を置いたクオンツ/アルゴリズム取引のリソース集",
     "status": "ok",
     "canonical": "grananqvist/Awesome-Quant-Machine-Learning-Trading",
-    "stars": 4167,
+    "stars": 4177,
     "pushed": "2025-05-21T20:41:58Z",
     "archived": false
   },
@@ -9859,7 +9859,7 @@
     "desc": "アニメーション(2D/カートゥーン等)の研究論文・データセットを集めたリスト",
     "status": "ok",
     "canonical": "zhenglinpan/Awesome-Animation-Research",
-    "stars": 225,
+    "stars": 227,
     "pushed": "2026-11-28T08:02:18Z",
     "archived": false
   },
@@ -9881,7 +9881,7 @@
     "desc": "エッジ/輪郭/境界検出の論文・ツールボックス集",
     "status": "ok",
     "canonical": "MarkMoHR/Awesome-Edge-Detection-Papers",
-    "stars": 1568,
+    "stars": 1569,
     "pushed": "2024-12-19T07:11:01Z",
     "archived": false
   },
@@ -9892,8 +9892,8 @@
     "desc": "スケッチベースのアプリケーション論文集",
     "status": "ok",
     "canonical": "MarkMoHR/Awesome-Sketch-Based-Applications",
-    "stars": 718,
-    "pushed": "2026-11-16T07:49:32Z",
+    "stars": 719,
+    "pushed": "2026-12-10T02:55:40Z",
     "archived": false
   },
   "MarkMoHR/Awesome-Sketch-Synthesis": {
@@ -9903,8 +9903,8 @@
     "desc": "スケッチ合成(生成)に関する論文集",
     "status": "ok",
     "canonical": "MarkMoHR/Awesome-Sketch-Synthesis",
-    "stars": 586,
-    "pushed": "2026-11-18T02:38:02Z",
+    "stars": 587,
+    "pushed": "2026-12-10T03:42:28Z",
     "archived": false
   },
   "MarkMoHR/Awesome-2D-Animation": {
@@ -9914,8 +9914,8 @@
     "desc": "中割り(inbetweening)・2Dアニメーションのツール・データセット・論文集",
     "status": "ok",
     "canonical": "MarkMoHR/Awesome-2D-Animation",
-    "stars": 53,
-    "pushed": "2026-11-14T03:34:16Z",
+    "stars": 54,
+    "pushed": "2026-12-12T04:14:13Z",
     "archived": false
   }
 }
