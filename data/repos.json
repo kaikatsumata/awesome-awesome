@@ -4223,6 +4223,12 @@
     "subfield": "Grok",
     "desc": "Grok(xAI)向け高度プロンプト・テンプレート集"
   },
+  "dore202eth/awesome-kimi-k3.2-flash": {
+    "type": "model-collection",
+    "field": "model",
+    "subfield": "Kimi",
+    "desc": "Moonshot AIのKimi K3.2 Flashの作例・レビュー・Tips・価格・オープンウェイト追跡集"
+  },
   "ai-boost/Awesome-GPTs": {
     "type": "model-collection",
     "field": "model",
